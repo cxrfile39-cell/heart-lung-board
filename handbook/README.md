@@ -1,0 +1,19 @@
+# 心肺重點筆記
+
+個人整理，僅供參考；非任何學會或醫院的官方文件。
+
+- 心臟：https://cxrfile39-cell.github.io/heart-lung-board/handbook/heart.html （[Markdown](HANDBOOK_heart.md)）
+- 肺臟：https://cxrfile39-cell.github.io/heart-lung-board/handbook/lung.html （[Markdown](HANDBOOK_lung.md)）
+
+## 修改方式
+
+1. 內容寫在 `content_heart.py` 與 `content_lung.py`。每一條格式為 `("文字", "來源代號 來源代號")`，表格用 `T(欄名, 列, "來源", "說明")`。
+   多句條目逐句標示：來源以 `|` 分組，組數須等於句數；整條只有一筆來源時不必重複寫。
+2. 來源代號：純數字為 PubMed PMID（書目在 `refs.json`）；`W_` 開頭為網頁（`web_refs.json`）。
+3. 執行 `python3 handbook/build.py` 產生 `heart.html`、`lung.html` 與 Markdown。沒有來源、來源不存在、有未使用的來源，都會停止。
+
+- 只寫實際讀到的內容；數字、門檻、族群須與來源一致。`refs.json` 的 `lv` 是實際讀到的範圍（全文／摘要／僅書目）。
+- 內容用英文，句子要短；章名中英並列。各學會建議不同時要寫明是哪個學會。
+- `seen.json` 是已評估過的連結，避免每週更新重複處理。
+
+更新紀錄：2026-12-31 建立。

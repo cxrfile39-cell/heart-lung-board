@@ -1,0 +1,2851 @@
+{
+ "latest": "2026-12-31",
+ "updated": "2026-12-31 05:06",
+ "groups": [
+  [
+   "hmed",
+   "心臟內科 Cardiology"
+  ],
+  [
+   "hsurg",
+   "心臟外科 Cardiac Surgery"
+  ],
+  [
+   "hrad",
+   "心臟放射 Cardiac Imaging"
+  ],
+  [
+   "lmed",
+   "胸腔內科 Pulmonology"
+  ],
+  [
+   "lsurg",
+   "胸腔外科 Thoracic Surgery"
+  ],
+  [
+   "lrad",
+   "胸腔放射 Thoracic Imaging"
+  ]
+ ],
+ "gen": [
+  "N Engl J Med",
+  "Lancet",
+  "JAMA"
+ ],
+ "panels": [
+  {
+   "id": "acs",
+   "grp": "hmed",
+   "name": "Acute Coronary Syndrome 急性冠心症",
+   "q": "(\"acute coronary syndrome*\"[tiab] OR \"myocardial infarction\"[ti] OR STEMI[tiab] OR NSTEMI[tiab] OR \"cardiogenic shock\"[ti])",
+   "j": [
+    "Eur Heart J Acute Cardiovasc Care",
+    "JACC Cardiovasc Interv",
+    "EuroIntervention",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "Prasugrel versus Ticagrelor in Acute Coronary Syndromes",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42670968/",
+     "p": "瑞典 17,095 位 PCI 後 ACS 病人，以 prasugrel 或 ticagrelor 為預設用藥，1 年主要終點 11.1% vs 11.8%，未達較低。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "Aspirin Omission at the Time of Primary Percutaneous Coronary Intervention in STEMI",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42670955/",
+     "p": "STEMI 在 PCI 前就不給 aspirin、只用低劑量 prasugrel：12 個月死亡／中風／心肌梗塞 11.0% vs 8.5%，未達不劣性；大出血較少（5.6% vs 8.4%）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "ESC/ACC/AHA/WHF · Eur Heart J",
+     "t": "Fifth Universal Definition of Myocardial Infarction (2026)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42661425/",
+     "p": "第五版心肌梗塞通用定義（2026）；PubMed 未提供摘要，內容請看原文（重點筆記依期刊與學會說明整理：改為 primary、secondary、procedure-related 三類）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Guideline",
+     "o": "AABB · Ann Intern Med",
+     "t": "Red Cell Transfusion in Acute Myocardial Infarction: AABB International Clinical Practice Guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40825204/",
+     "p": "急性心肌梗塞住院病人 Hb <10 g/dL 時建議採寬鬆輸血（條件式建議、低確定性）；限制在 7–8 g/dL 可能增加死亡。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "Guideline",
+     "o": "ACC/AHA · Circulation",
+     "t": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40014670/",
+     "p": "2025 美國 ACS 指引，合併並取代 2013 STEMI 與 2014 NSTE-ACS 指引；摘要只列方法，建議細節請看原文（重點筆記依 AHA 官方重點頁整理）。"
+    }
+   ]
+  },
+  {
+   "id": "ccs",
+   "grp": "hmed",
+   "name": "Chronic Coronary Disease & PCI 慢性冠心病與 PCI",
+   "q": "(\"chronic coronary\"[tiab] OR \"stable angina\"[tiab] OR \"percutaneous coronary intervention\"[ti] OR PCI[ti] OR \"drug-eluting stent*\"[ti] OR \"intravascular imaging\"[tiab] OR \"fractional flow reserve\"[ti])",
+   "j": [
+    "JACC Cardiovasc Interv",
+    "EuroIntervention",
+    "Circ Cardiovasc Interv",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "RCT",
+     "o": "ISCHEMIA-EXTEND · JAMA",
+     "t": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42998244/",
+     "p": "中重度缺血的慢性冠心病追蹤中位數 9 年：常規侵入 vs 先保守治療，11 年總死亡 25.8% vs 26.9%，無顯著差異。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "ESC · Eur Heart J",
+     "t": "2026 ESC Guidelines on cardiac rehabilitation",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42661418/",
+     "p": "2026 歐洲心臟復健指引（首次發布）；PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Statement",
+     "o": "ACC · J Am Coll Cardiol",
+     "t": "Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC Scientific Statement: A Report of the American College of Cardiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42377293/",
+     "p": "2026 ACC 抗血小板聲明：不支持未篩選族群常規用 aspirin 做初級預防；整理 DAPT 長度、高出血風險與手術期間的用法。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "RCT",
+     "o": "AQUATIC · N Engl J Med",
+     "t": "Aspirin in Patients with Chronic Coronary Syndrome Receiving Oral Anticoagulation",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40888725/",
+     "p": "放過支架且長期吃口服抗凝血劑的高風險病人，加 aspirin 反而主要事件（16.9% vs 12.1%）、死亡（13.4% vs 8.4%）與大出血（10.2% vs 3.4%）都增加。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-01",
+     "k": "Guideline",
+     "o": "TSOC · Acta Cardiol Sin",
+     "t": "2023 Guidelines of the Taiwan Society of Cardiology on the Diagnosis and Management of Chronic Coronary Syndrome",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36685161/",
+     "p": "2023 台灣慢性冠心症指引：以危險因子控制為主，侵入治療保留給藥物難控制症狀、高缺血負荷或高風險解剖構造者。"
+    }
+   ]
+  },
+  {
+   "id": "hf",
+   "grp": "hmed",
+   "name": "Heart Failure & Cardiomyopathy 心衰竭與心肌病變",
+   "q": "(\"heart failure\"[ti] OR cardiomyopath*[ti] OR \"cardiac amyloidosis\"[tiab] OR \"transthyretin amyloid\"[ti])",
+   "j": [
+    "Eur J Heart Fail",
+    "JACC Heart Fail",
+    "Circ Heart Fail",
+    "J Card Fail",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "AHA/ACC · J Am Coll Cardiol",
+     "t": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43191139/",
+     "p": "2026 AHA/ACC 肥厚型心肌病變指引，更新 2020 版建議；摘要載明文獻檢索至 2023 年 5 月，之後的試驗（如 aficamten）請另外參考。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "ESC · Eur Heart J",
+     "t": "2026 ESC Guidelines for the management of heart failure",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42661420/",
+     "p": "2026 歐洲心衰竭指引；PubMed 未提供摘要，內容請看原文（重點筆記依 ESC 新聞稿整理：HFrEF 改為 LVEF <50%，MRA 不分 LVEF 為 Class I）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Consensus",
+     "o": "ACC · J Am Coll Cardiol",
+     "t": "Transthyretin Cardiac Amyloidosis Evaluation and Management: 2025 ACC Concise Clinical Guidance",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41171219/",
+     "p": "ATTR 心肌病變處置：整理 tafamidis、acoramidis（穩定劑）與 vutrisiran（基因沉默）的選擇，及心衰竭用藥。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "RCT",
+     "o": "DIGIT-HF · N Engl J Med",
+     "t": "Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40879434/",
+     "p": "HFrEF 在標準治療上加 digitoxin：死亡或心衰竭住院 39.5% vs 44.1%（HR 0.82）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-03",
+     "k": "Guideline",
+     "o": "TSOC · Acta Cardiol Sin",
+     "t": "2024 Guidelines of the Taiwan Society of Cardiology for the Diagnosis and Treatment of Heart Failure with Preserved Ejection Fraction",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38532817/",
+     "p": "2024 台灣 HFpEF 指引：LVEF ≥50% 的兩步驟診斷；建議用 empagliflozin 或 dapagliflozin 改善預後，並控制體重與規律運動。"
+    }
+   ]
+  },
+  {
+   "id": "af",
+   "grp": "hmed",
+   "name": "Atrial Fibrillation 心房顫動",
+   "q": "(\"atrial fibrillation\"[ti] OR \"atrial flutter\"[ti] OR \"left atrial appendage\"[ti] OR \"pulsed field ablation\"[tiab])",
+   "j": [
+    "Europace",
+    "Heart Rhythm",
+    "JACC Clin Electrophysiol",
+    "Circ Arrhythm Electrophysiol",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "RCT",
+     "o": "IDEAL-AF · JAMA",
+     "t": "Low-Voltage Ablation in Persistent Atrial Fibrillation: The IDEAL-AF Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42669133/",
+     "p": "持續性 AF 且有低電壓區：肺靜脈隔離加低電壓區消融，12 個月無心律不整 67.6% vs 37.4%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42663303/",
+     "p": "中度中風風險 AF（男 1 分、女 2 分）用 DOAC vs 不用：24 個月主要事件 0.5% vs 1.5%（HR 0.31）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Guideline",
+     "o": "STS · Ann Thorac Surg",
+     "t": "The Society of Thoracic Surgeons 2026 Clinical Practice Guidelines for the Prevention and Treatment of New-Onset Postoperative Atrial Fibrillation After Cardiac Surgery",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42009116/",
+     "p": "心臟手術後新發 AF 指引，15 條建議：Class I 為圍術期口服 amiodarone 與血行動力不穩時電擊；IIa 為後側心包切開與 β-blocker。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Statement",
+     "o": "EHRA/HRS/APHRS/LAHRS · Europace",
+     "t": "Pulsed field ablation for the interventional treatment of atrial fibrillation: a scientific statement of the European Heart Rhythm Association of the European Society of Cardiology, the Heart Rhythm Society, the Asia Pacific Heart Rhythm Society, the Latin American Heart Rhythm Society, and the Canadian Heart Rhythm Society",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41968953/",
+     "p": "脈衝場消融（PFA）聲明：療效與射頻、冷凍相當，安全性與效率較佳；提供操作與訓練建議。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "RCT",
+     "o": "OCEAN · N Engl J Med",
+     "t": "Antithrombotic Therapy after Successful Catheter Ablation for Atrial Fibrillation",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+     "p": "消融成功滿 1 年後 rivaroxaban vs aspirin：主要事件都很少，沒有顯著差異。"
+    }
+   ]
+  },
+  {
+   "id": "vt",
+   "grp": "hmed",
+   "name": "Ventricular Arrhythmia & Devices 心室心律不整與裝置",
+   "q": "(\"ventricular tachycardia\"[ti] OR \"ventricular arrhythmia*\"[ti] OR \"sudden cardiac death\"[ti] OR \"implantable cardioverter\"[tiab] OR pacemaker*[ti] OR \"cardiac resynchronization\"[ti] OR \"conduction system pacing\"[tiab] OR \"left bundle branch area pacing\"[tiab])",
+   "j": [
+    "Europace",
+    "Heart Rhythm",
+    "JACC Clin Electrophysiol",
+    "Circ Arrhythm Electrophysiol",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "CMR GUIDE · JAMA",
+     "t": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF of 36% to 50%: The CMR GUIDE Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42663169/",
+     "p": "LVEF 36–50% 且 CMR 有疤痕者植入 ICD：猝死或嚴重心室心律不整 7.8% vs 9.2%，主要終點沒有下降。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "RCT",
+     "o": "Lancet",
+     "t": "Targeted left ventricular lead placement in biventricular pacing for heart failure: a national, multicentre, double-blind, randomised controlled trial in Denmark",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42673980/",
+     "p": "CRT 左心室導線刻意放在最晚激動處，死亡或心衰竭住院 28% vs 26%，沒有好處。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Consensus",
+     "o": "HRS · Heart Rhythm",
+     "t": "2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on cardiovascular implantable electronic device lead management and extraction",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42034327/",
+     "p": "心臟植入式電子裝置導線處置與拔除共識更新（取代 2017 版）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Guideline",
+     "o": "CCS/CHRS · Can J Cardiol",
+     "t": "The Canadian Cardiovascular Society/Canadian Heart Rhythm Society Comprehensive Guidelines for the Selection, Implantation, and Management of Patients With Cardiac Implantable Electronic Devices",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41539743/",
+     "p": "加拿大植入式裝置完整指引：節律器、CRT、傳導系統節律、ICD、無導線裝置、導線拔除與術後追蹤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-02",
+     "k": "RCT",
+     "o": "VANISH2 · N Engl J Med",
+     "t": "Catheter Ablation or Antiarrhythmic Drugs for Ventricular Tachycardia",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39555820/",
+     "p": "缺血性心肌病變合併 VT：先做導管消融的主要終點較抗心律不整藥少（50.7% vs 60.6%，HR 0.75）。"
+    }
+   ]
+  },
+  {
+   "id": "valve",
+   "grp": "hmed",
+   "name": "Valve Disease & Endocarditis 瓣膜與心內膜炎",
+   "q": "(\"valvular heart disease\"[tiab] OR \"aortic stenosis\"[ti] OR \"mitral regurgitation\"[ti] OR \"tricuspid regurgitation\"[ti] OR endocarditis[ti] OR \"rheumatic heart disease\"[ti])",
+   "j": [
+    "JACC Cardiovasc Interv",
+    "EuroIntervention",
+    "Heart",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Statement",
+     "o": "AHA · Circulation",
+     "t": "Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement From the American Heart Association",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42708190/",
+     "p": "2026 AHA 感染性心內膜炎聲明：更新診斷、抗生素、部分口服治療、右側贅生物抽吸與心內膜炎團隊。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "JCS · Circ J",
+     "t": "JCS 2026 Guideline on the Management of Infective Endocarditis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41866179/",
+     "p": "2026 日本感染性心內膜炎指引；PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Guideline",
+     "o": "ESC/EACTS · Eur Heart J",
+     "t": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40878295/",
+     "p": "2025 歐洲瓣膜疾病指引；PubMed 未提供摘要，內容請看原文（重點筆記依 ESC 官方說明整理）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Review",
+     "o": "Eur J Cardiothorac Surg",
+     "t": "Surgical Implications of the 2023 ESC Endocarditis Guidelines Endorsed by EACTS: Bridging Guidelines and Practice",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40608489/",
+     "p": "2023 ESC 心內膜炎指引的外科重點：手術時機、合併中風時的考量、術後部分口服抗生素與裝置拔除。"
+    }
+   ]
+  },
+  {
+   "id": "htn",
+   "grp": "hmed",
+   "name": "Hypertension & Lipids 高血壓與血脂",
+   "q": "(hypertension[ti] OR \"blood pressure\"[ti] OR antihypertensive*[ti] OR dyslipid*[ti] OR hypercholesterol*[ti] OR \"LDL cholesterol\"[tiab] OR \"lipoprotein(a)\"[ti] OR \"PCSK9\"[ti])",
+   "j": [
+    "Hypertension",
+    "Eur J Prev Cardiol",
+    "J Clin Lipidol",
+    "Hypertens Res",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ACC/AHA · J Am Coll Cardiol",
+     "t": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43170459/",
+     "p": "2026 心血管疾病初級預防指引，取代 2019 版，涵蓋兒童到各年齡成人；摘要只列方法，建議細節請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "THS · J Formos Med Assoc",
+     "t": "2026 THS guidelines for the management of hypertension in older adults: Developed by the task force on the management of hypertension of the Taiwan Hypertension Society (THS) and endorsed by the Taiwan Society of Cardiology (TSOC), Taiwan Association of Gerontology and Geriatrics (TAGG), and Taiwan Society of Family Medicine (TSFM)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42926177/",
+     "p": "2026 台灣老年高血壓指引，63 條建議：重視標準化與居家量測，依年齡與共病訂目標，衰弱長者避免過度治療。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "AHA/ACC/ADA/ASN · Circulation",
+     "t": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42263157/",
+     "p": "2026 心血管－腎臟－代謝（CKM）症候群指引，取代並擴充 2013 肥胖指引；摘要只列方法，建議細節請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Guideline",
+     "o": "ACC/AHA · J Am Coll Cardiol",
+     "t": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41824590/",
+     "p": "2026 美國血脂異常指引，取代 2018 膽固醇指引；恢復 LDL-C 目標值，並涵蓋高三酸甘油脂與 Lp(a)。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Guideline",
+     "o": "AHA/ACC · Circulation",
+     "t": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40811497/",
+     "p": "2025 美國高血壓指引；摘要只列方法，建議細節請看原文（重點筆記依 AHA 官方重點頁整理）。"
+    }
+   ]
+  },
+  {
+   "id": "myoperi",
+   "grp": "hmed",
+   "name": "Myopericarditis & Cardio-oncology 心肌心包炎與腫瘤心臟",
+   "q": "(myocarditis[ti] OR pericarditis[ti] OR \"pericardial effusion\"[ti] OR cardio-oncology[tiab] OR cardiotoxicity[ti] OR \"cardiac sarcoidosis\"[ti])",
+   "j": [
+    "JACC CardioOncol",
+    "Eur J Heart Fail",
+    "J Am Heart Assoc",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Consensus",
+     "o": "EHRA/HFA · Eur J Heart Fail",
+     "t": "Workup and management of rhythm disorders in myocarditis and inflammatory cardiomyopathy: a clinical consensus statement of the European Heart Rhythm Association and the Heart Failure Association of the ESC, the ESC Working Group on Myocardial & Pericardial Diseases, the European Association of Preventive Cardiology of the ESC, the Heart Rhythm Society, the Asian Pacific Heart Rhythm Society, and the Latin American Heart Rhythm Society",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42663246/",
+     "p": "心肌炎與發炎性心肌病變的心律不整：依急性發炎、轉換、慢性三期決定用藥、裝置或消融。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Statement",
+     "o": "IC-OS · JAMA Oncol",
+     "t": "Immune Checkpoint Inhibitor-Associated Cardiovascular Toxic Effects: International Cardio-Oncology Society Position Statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41231466/",
+     "p": "免疫檢查點抑制劑心血管毒性聲明：心肌炎最受關注，致死率隨時間下降，處置依嚴重度分級。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Consensus",
+     "o": "HFA/EAPC · Eur J Heart Fail",
+     "t": "Prevention of cancer therapy-related cardiac dysfunction and heart failure in cancer patients and survivors. A Clinical Consensus Statement of the Heart Failure Association, the European Association of Preventive Cardiology of the ESC, and the ESC Council of Cardio-Oncology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40679941/",
+     "p": "癌症治療相關心臟功能異常的預防：危險分層、早期診斷、生活型態與藥物介入。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Guideline",
+     "o": "ESC · Eur Heart J",
+     "t": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40878297/",
+     "p": "2025 歐洲心肌炎與心包炎指引（首次合併）；PubMed 未提供摘要，內容請看原文。"
+    }
+   ]
+  },
+  {
+   "id": "cabg",
+   "grp": "hsurg",
+   "name": "CABG 冠狀動脈繞道",
+   "q": "(\"coronary artery bypass\"[tiab] OR CABG[ti] OR \"bypass graft*\"[ti] OR \"internal thoracic artery\"[ti])",
+   "j": [
+    "J Thorac Cardiovasc Surg",
+    "Ann Thorac Surg",
+    "Eur J Cardiothorac Surg",
+    "Interdiscip Cardiovasc Thorac Surg",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "RCT",
+     "o": "MIST · Lancet",
+     "t": "Multivessel coronary artery bypass grafting via small thoracotomy versus sternotomy (MIST): an investigator-initiated, international, open-label, randomised controlled trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42537680/",
+     "p": "小切口與胸骨切開多血管 CABG：1 個月身體功能分數較好（45.1 vs 42.2），12 個月安全性無明顯代價；僅 170 人隨機、由有經驗團隊執行。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Statement",
+     "o": "AHA · Circulation",
+     "t": "Secondary Prevention After Coronary Artery Bypass Graft Surgery: 2026 Update: A Scientific Statement From the American Heart Association",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42125794/",
+     "p": "CABG 術後次級預防 2026 更新，取代 2015 聲明，重點在維持繞道血管通暢與預防疾病進展。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Consensus",
+     "o": "ESC/EACTS · Eur Heart J",
+     "t": "Antithrombotic therapy after coronary artery bypass graft surgery: a Clinical Consensus Statement of the ESC Working Group on Cardiovascular Surgery, the ESC Working Group on Cardiovascular Pharmacotherapy, and the European Association for Cardio-Thoracic Surgery (EACTS)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40884067/",
+     "p": "CABG 術後抗血栓共識：aspirin 仍最常用；高風險者可考慮雙重抗血小板或合併抗凝血，但出血增加，需個別化並定期重新評估。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "RCT",
+     "o": "FAVOR IV-QVAS · Lancet",
+     "t": "Angiography-derived fractional flow reserve versus coronary angiography to guide coronary artery bypass grafting in patients undergoing surgical valve procedures with concomitant coronary artery disease in China (FAVOR IV-QVAS): a multicentre, triple-blind, randomised trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41864747/",
+     "p": "瓣膜手術合併冠心病：以血管攝影推算 FFR 決定是否 CABG，圍術期複合事件較少，且 56% 才需要 CABG（對照組 98%）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "RCT",
+     "o": "TACSI · N Engl J Med",
+     "t": "Ticagrelor and Aspirin or Aspirin Alone after Coronary Surgery for Acute Coronary Syndrome",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40888737/",
+     "p": "ACS 病人 CABG 後 ticagrelor 加 aspirin 對 aspirin 單用：1 年主要事件 4.8% vs 4.6%，沒有較好，大出血增加。"
+    }
+   ]
+  },
+  {
+   "id": "avr",
+   "grp": "hsurg",
+   "name": "Aortic Valve: SAVR & TAVI 主動脈瓣手術與 TAVI",
+   "q": "(\"aortic valve replacement\"[ti] OR \"aortic valve implantation\"[ti] OR TAVI[ti] OR TAVR[ti] OR SAVR[tiab] OR \"Ross procedure\"[tiab])",
+   "j": [
+    "J Thorac Cardiovasc Surg",
+    "Ann Thorac Surg",
+    "Eur J Cardiothorac Surg",
+    "JACC Cardiovasc Interv",
+    "EuroIntervention",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42670987/",
+     "p": "TAVI 合併冠心病：先做 TAVI 再 PCI 不劣於先 PCI（1 年主要終點 22.2% vs 24.2%）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "AATS/STS · Ann Thorac Surg",
+     "t": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43130529/",
+     "p": "主動脈根部過小（small aortic root）共識，13 條聲明：定義、影像、瓣膜選擇、根部擴大或置換、經導管與再次手術。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Statement",
+     "o": "JACC Cardiovasc Interv",
+     "t": "Procedural Strategies for Optimal Transcatheter Aortic Valve Replacement: An International Position Statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42442887/",
+     "p": "TAVR 操作策略國際立場聲明（TAVR CODE）：目標是最佳化首次植入的擴張、對位與耐久度。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "RCT",
+     "o": "RECOVERY · N Engl J Med",
+     "t": "Early Surgery or Conservative Care for Asymptomatic Aortic Stenosis at 10 Years",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41880613/",
+     "p": "無症狀極重度主動脈瓣狹窄 10 年：早期手術的主要事件 3% vs 保守 24%，總死亡 15% vs 32%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "RCT",
+     "o": "PARTNER 3 · N Engl J Med",
+     "t": "Transcatheter or Surgical Aortic-Valve Replacement in Low-Risk Patients at 7 Years",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41144631/",
+     "p": "低風險主動脈瓣狹窄 7 年結果：死亡／中風／再住院 TAVR 34.6% vs 手術 37.2%，兩者無顯著差異。"
+    }
+   ]
+  },
+  {
+   "id": "mvtv",
+   "grp": "hsurg",
+   "name": "Mitral & Tricuspid Valve 二尖瓣與三尖瓣",
+   "q": "(\"mitral valve\"[ti] OR \"tricuspid valve\"[ti] OR \"edge-to-edge repair\"[tiab] OR \"mitral regurgitation\"[ti] OR \"tricuspid regurgitation\"[ti] OR \"mitral annular calcification\"[tiab])",
+   "j": [
+    "J Thorac Cardiovasc Surg",
+    "Ann Thorac Surg",
+    "Eur J Cardiothorac Surg",
+    "JACC Cardiovasc Interv",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "CCS/CSCS/CAIC · Can J Cardiol",
+     "t": "Canadian Cardiovascular Society/Canadian Society of Cardiovascular Surgery/Canadian Association of Interventional Cardiology Clinical Practice Update on Transcatheter Mitral and Tricuspid Valve Intervention: Patient Evaluation and Management",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42862133/",
+     "p": "加拿大二尖瓣與三尖瓣逆流更新：病人選擇、多模式影像、經導管修補與置換，強調及早轉介。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "Tricuspid-Valve Intervention in Heart Failure",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42670975/",
+     "p": "有症狀重度三尖瓣逆流：經導管修補加藥物，3 年無死亡或心衰竭住院 52.4% vs 21.0%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Consensus",
+     "o": "ACC · J Am Coll Cardiol",
+     "t": "10 Issues for the Clinician in Tricuspid Regurgitation Evaluation and Management: 2025 ACC Expert Consensus Decision Pathway: A Report of the American College of Cardiology Solution Set Oversight Committee",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40981727/",
+     "p": "2025 ACC 三尖瓣逆流評估與處置決策路徑；PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-08",
+     "k": "Consensus",
+     "o": "AATS · J Thorac Cardiovasc Surg",
+     "t": "The American Association for Thoracic Surgery (AATS) 2025 Expert Consensus Document: Surgical management of mitral annular calcification",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40324748/",
+     "p": "二尖瓣環鈣化（MAC）手術共識，33 條建議：術前評估、標準手術、混合手術、經導管介入與併發症處理。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-11",
+     "k": "RCT",
+     "o": "MATTERHORN · N Engl J Med",
+     "t": "Transcatheter Repair versus Mitral-Valve Surgery for Secondary Mitral Regurgitation",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39216093/",
+     "p": "次發性二尖瓣逆流：TEER 不劣於手術，1 年主要終點 16.7% vs 22.5%。"
+    }
+   ]
+  },
+  {
+   "id": "aorta",
+   "grp": "hsurg",
+   "name": "Aortic Dissection & Aneurysm 主動脈剝離與動脈瘤",
+   "q": "(\"aortic dissection\"[ti] OR \"aortic aneurysm*\"[ti] OR \"acute aortic syndrome*\"[tiab] OR TEVAR[tiab] OR EVAR[ti] OR aortopath*[ti] OR \"aortic arch\"[ti])",
+   "j": [
+    "J Vasc Surg",
+    "Eur J Vasc Endovasc Surg",
+    "J Thorac Cardiovasc Surg",
+    "Ann Thorac Surg",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Review",
+     "o": "Rev Cardiovasc Med",
+     "t": "Guideline-Oriented Management of Acute Aortic Syndrome: An Integrated Review From Rapid Imaging-Based Phenotyping to Open and Endovascular Repair Strategies",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43256182/",
+     "p": "急性主動脈症候群處置整合回顧：影像分型、TEM 分類、急性期藥物目標與開放／血管內治療選擇。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Guideline",
+     "o": "SVS · J Vasc Surg",
+     "t": "The Society for Vascular Surgery clinical practice guideline on the management of blunt thoracic aortic injury: Focused update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41874481/",
+     "p": "鈍性胸主動脈損傷指引更新，修訂 2011 版：病人選擇、修補時機與方式、合併傷考量與追蹤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "ESVS · Eur J Vasc Endovasc Surg",
+     "t": "European Society for Vascular Surgery (ESVS) 2026 Clinical Practice Guidelines on the Management of Descending Thoracic and Thoraco-Abdominal Aortic Diseases - Editor's Choice",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41448425/",
+     "p": "2026 降主動脈與胸腹主動脈指引，129 條建議，涵蓋急性主動脈症候群、慢性 B 型剝離、動脈瘤、破裂與鈍傷。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Original",
+     "o": "Int J Surg",
+     "t": "Aortic root dilation in bicuspid aortic valve disease: impact on dissection risk and evaluation of guideline-based surgical thresholds - a retrospective cohort study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40479495/",
+     "p": "二葉式主動脈瓣 1,582 人：根部擴張者剝離風險超過兩倍；風險轉折點為根部 45 mm、升主動脈 50 mm（回溯性研究）。"
+    }
+   ]
+  },
+  {
+   "id": "htx",
+   "grp": "hsurg",
+   "name": "Heart Transplant & LVAD 心臟移植與心室輔助器",
+   "q": "(\"heart transplant*\"[tiab] OR \"cardiac transplant*\"[tiab] OR \"ventricular assist device*\"[tiab] OR LVAD[tiab] OR \"cardiac allograft\"[tiab])",
+   "j": [
+    "J Heart Lung Transplant",
+    "JACC Heart Fail",
+    "Am J Transplant",
+    "Circ Heart Fail",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "Eur J Heart Fail",
+     "t": "Update on heart transplantation: a consensus document",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42085519/",
+     "p": "心臟移植更新共識：候選人評估、排斥監測、個別化免疫抑制、移植心血管病變與長期追蹤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Consensus",
+     "o": "ISHLT · J Heart Lung Transplant",
+     "t": "Summary of the International Society for Heart and Lung Transplantation (ISHLT) Consensus Conference on Graft Dysfunction within the First 72 hours after Heart Transplantation: A 10-year Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41823895/",
+     "p": "移植後早期移植物功能異常：重新檢視原發性移植物失能的定義、分級、風險與治療。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Statement",
+     "o": "JACC Heart Fail · JACC Heart Fail",
+     "t": "Contemporary Antibody-Mediated Rejection in Heart Transplantation: JACC: Heart Failure Position Statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40848703/",
+     "p": "心臟移植抗體媒介性排斥：除組織外，加入供體特異抗體與分子檢測；整理補體、共刺激阻斷等新治療。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-06",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "Transplantation Outcomes with Donor Hearts after Circulatory Death",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37285526/",
+     "p": "循環死亡後捐心移植不劣於腦死捐心：風險校正 6 個月存活 94% vs 90%。"
+    }
+   ]
+  },
+  {
+   "id": "mcs",
+   "grp": "hsurg",
+   "name": "ECMO & Mechanical Support ECMO 與機械循環輔助",
+   "q": "(\"extracorporeal membrane oxygenation\"[tiab] OR ECMO[ti] OR \"extracorporeal life support\"[tiab] OR \"mechanical circulatory support\"[tiab] OR \"extracorporeal cardiopulmonary resuscitation\"[tiab] OR \"microaxial flow pump\"[tiab])",
+   "j": [
+    "ASAIO J",
+    "Crit Care",
+    "Intensive Care Med",
+    "J Thorac Cardiovasc Surg",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Original",
+     "o": "N Engl J Med",
+     "t": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43001740/",
+     "p": "荷蘭直升機到院前 ECPR（≤50 歲、非隨機）：出院存活 40% vs 20%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "EACTS/STS/AATS · Ann Thorac Surg",
+     "t": "EACTS/STS/AATS Guidelines on Temporary Mechanical Circulatory Support in Adult Cardiac Surgery",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41075999/",
+     "p": "成人心臟手術暫時性機械循環輔助指引；PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "Ann Intensive Care",
+     "t": "Experts' recommendations for the management of adult patients with cardiogenic shock",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41994317/",
+     "p": "成人心因性休克專家建議（法國）：norepinephrine 為第一線升壓劑、不用 dopamine；AMI 休克不常規使用 VA-ECMO。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Consensus",
+     "o": "EACTS · Eur J Cardiothorac Surg",
+     "t": "EACTS Expert Consensus Document on protected cardiac surgery: pre-emptive use of temporary mechanical circulatory support in adult cardiac surgery patients at high risk for perioperative low cardiac output syndrome",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41063414/",
+     "p": "高風險心臟手術預先放置暫時性循環輔助（protected surgery）的選擇、裝置與撤除建議。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Consensus",
+     "o": "Intensive Care Med",
+     "t": "A consensus of international experts on definition, sampling, treatment, and prevention of peripheral extracorporeal membrane oxygenation cannula-site infection obtained by the Delphi method: the SAVECMO study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41504890/",
+     "p": "周邊 ECMO 插管部位感染共識：定義須同時有局部採檢病原與膿性分泌物或局部發炎。"
+    }
+   ]
+  },
+  {
+   "id": "achd",
+   "grp": "hsurg",
+   "name": "Adult Congenital Heart Disease 成人先天性心臟病",
+   "q": "(\"congenital heart\"[ti] OR \"tetralogy of Fallot\"[ti] OR Fontan[ti] OR \"Ebstein\"[ti] OR \"atrial septal defect\"[ti] OR \"transposition of the great arteries\"[ti])",
+   "j": [
+    "World J Pediatr Congenit Heart Surg",
+    "Pediatr Cardiol",
+    "J Thorac Cardiovasc Surg",
+    "J Am Heart Assoc",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "STS/WSPCHS/ECHSA · Ann Thorac Surg",
+     "t": "The Society of Thoracic Surgeons/World Society for Pediatric and Congenital Heart Surgery/European Congenital Heart Surgeons Association 2026 Clinical Practice Guidelines on Indications and Timing of Pulmonary Valve Replacement in Repaired Tetralogy of Fallot",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42031156/",
+     "p": "法洛氏四重症修補後兒童的肺動脈瓣置換時機、適應症與選擇共識，並說明運動測試的角色。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Consensus",
+     "o": "Int J Cardiol",
+     "t": "Live(r) with a Fontan circulation: A European survey and a proposed expert consensus on liver surveillance in collaboration with the EuroFontan group",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41455559/",
+     "p": "Fontan 循環肝臟監測歐洲調查：多數中心每年評估肝臟，第一線為超音波。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "ACC/AHA · J Am Coll Cardiol",
+     "t": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41411480/",
+     "p": "2025 成人先天性心臟病指引，取代 2018 版；摘要只列方法，建議細節請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Consensus",
+     "o": "AATS · J Thorac Cardiovasc Surg",
+     "t": "The American Association for Thoracic Surgery (AATS) 2025 Expert Consensus Document: Management of Ebstein anomaly in children and adults",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40317284/",
+     "p": "Ebstein 異常（>1 歲與成人）：有症狀、活動耐力下降或發紺建議手術；建議以心臟 MRI 評估兩心室與三尖瓣逆流。"
+    }
+   ]
+  },
+  {
+   "id": "cperi",
+   "grp": "hsurg",
+   "name": "Perioperative Cardiac Surgery 心臟手術圍術期",
+   "q": "(\"cardiac surgery\"[ti] OR \"cardiopulmonary bypass\"[ti] OR cardioplegia[tiab] OR \"postoperative atrial fibrillation\"[tiab] OR \"heparin-induced thrombocytopenia\"[ti])",
+   "j": [
+    "J Cardiothorac Vasc Anesth",
+    "Ann Thorac Surg",
+    "J Thorac Cardiovasc Surg",
+    "Br J Anaesth",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "Ann Thorac Surg",
+     "t": "International Expert Consensus Statement on Contemporary Prevention and Management of Postoperative Delirium in Cardiac Surgery",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43057642/",
+     "p": "心臟手術後譫妄共識 14 條：術前建議 MoCA 與衰弱量表篩檢、多面向優化，並採減少鴉片類的多模式止痛。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "AATS · J Thorac Cardiovasc Surg",
+     "t": "2026 American Association for Thoracic Surgery Expert Consensus Document: Diagnosis and management of heparin-induced thrombocytopenia in patients who undergo cardiac surgery",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42092507/",
+     "p": "心臟手術與 HIT 共識，32 條建議：4Ts、血小板變化型態、免疫與功能檢測、非肝素抗凝血與手術時機。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Statement",
+     "o": "AHA · Circulation",
+     "t": "Perioperative Anemia and Patient Blood Management in Cardiac Surgery: A Scientific Statement From the American Heart Association",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42324995/",
+     "p": "心臟手術圍術期貧血：術前貧血可達 50%，缺鐵是最常見且可矯正的原因。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Consensus",
+     "o": "SCA/STS · Ann Thorac Surg",
+     "t": "Management of Direct Oral Anticoagulants in Adult Patients Undergoing Cardiac Surgery: A Joint Consensus Statement by the Society of Cardiovascular Anesthesiologists and The Society of Thoracic Surgeons",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41609547/",
+     "p": "心臟手術病人的 DOAC 處置：術前停藥、監測、橋接、反轉劑與術後重新開始。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "Guideline",
+     "o": "EACTS/EACTAIC/EBCP · Br J Anaesth",
+     "t": "2024 EACTS/EACTAIC/EBCP Guidelines on cardiopulmonary bypass in adult cardiac surgery",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39955230/",
+     "p": "2024 成人體外循環指引：不建議常規用升壓劑拉高 MAP 來預防 AKI；圍術期胺基酸輸注應考慮。"
+    }
+   ]
+  },
+  {
+   "id": "ccta",
+   "grp": "hrad",
+   "name": "Coronary CT Angiography 冠狀動脈 CT",
+   "q": "(\"coronary CT\"[tiab] OR CCTA[tiab] OR \"coronary computed tomography\"[tiab] OR \"CT-FFR\"[tiab] OR \"CAD-RADS\"[tiab])",
+   "j": [
+    "J Cardiovasc Comput Tomogr",
+    "JACC Cardiovasc Imaging",
+    "Radiology",
+    "Eur Radiol",
+    "Radiol Cardiothorac Imaging",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "TARGET-CTCA · N Engl J Med",
+     "t": "Targeted Use of Computed Tomographic Coronary Angiography in Acute Chest Pain",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42670980/",
+     "p": "急診已排除心肌梗塞、hs-cTn 中度風險者常規做冠脈 CT：中位數 3 年事件 7.1% vs 7.3%，沒有減少。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "SCCT · J Cardiovasc Comput Tomogr",
+     "t": "Interpretation and reporting of coronary computed tomographic angiography (2026 update): An expert consensus document of the Society of Cardiovascular Computed Tomography (SCCT)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42864251/",
+     "p": "2026 冠狀動脈 CT 判讀與報告更新；PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "SCCT · J Cardiovasc Comput Tomogr",
+     "t": "Fractional flow reserve in coronary computed tomography angiography: An expert consensus document of the society of cardiovascular computed tomography (SCCT) and the society for cardiovascular angiography and interventions (SCAI). Endorsed by the American college of cardiology (ACC)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42236373/",
+     "p": "冠脈 CT 之 FFR（CT-FFR）專家共識；PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "RCT",
+     "o": "SCOT-HEART · Lancet",
+     "t": "Coronary CT angiography-guided management of patients with stable chest pain: 10-year outcomes from the SCOT-HEART randomised controlled trial in Scotland",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39863372/",
+     "p": "穩定胸痛 10 年追蹤：加做冠脈 CT 的冠心病死亡或心肌梗塞 6.6% vs 8.2%（HR 0.79）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2022-11",
+     "k": "RADS",
+     "o": "CAD-RADS 2.0 · JACC Cardiovasc Imaging",
+     "t": "CAD-RADS™ 2.0 - 2022 Coronary Artery Disease-Reporting and Data System: An Expert Consensus Document of the Society of Cardiovascular Computed Tomography (SCCT), the American College of Cardiology (ACC), the American College of Radiology (ACR), and the North America Society of Cardiovascular Imaging (NASCI)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36115815/",
+     "p": "CAD-RADS 2.0：以最嚴重狹窄分 0–5，加上斑塊負荷 P1–P4 與缺血等修飾符號。"
+    }
+   ]
+  },
+  {
+   "id": "cac",
+   "grp": "hrad",
+   "name": "Calcium Score & Plaque 鈣化分數與斑塊",
+   "q": "(\"coronary artery calcium\"[tiab] OR \"coronary calcium\"[tiab] OR \"calcium score\"[tiab] OR \"coronary plaque\"[tiab] OR \"plaque burden\"[ti])",
+   "j": [
+    "J Cardiovasc Comput Tomogr",
+    "JACC Cardiovasc Imaging",
+    "Circ Cardiovasc Imaging",
+    "Radiology",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Original",
+     "o": "MESA · JAMA",
+     "t": "Predictive Utility of Coronary Artery Calcium Score Added to the PREVENT Atherosclerotic Cardiovascular Disease Equations",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42647022/",
+     "p": "PREVENT-ASCVD 加入鈣化分數後鑑別力小幅提升（C 統計量 +0.02，NRI 0.095）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Statement",
+     "o": "ACC · JACC Cardiovasc Imaging",
+     "t": "Quantitative Coronary Plaque Analysis in Clinical Practice: 2025 ACC Scientific Statement: A Report of the American College of Cardiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41405512/",
+     "p": "冠脈斑塊定量分析（QCPA）臨床使用聲明：適應症、連續追蹤、判讀報告與標準化。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "RCT",
+     "o": "CAUGHT-CAD · JAMA",
+     "t": "Effects of Combining Coronary Calcium Score With Treatment on Plaque Progression in Familial Coronary Artery Disease: A Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40042839/",
+     "p": "早發冠心病家族史且 CAC 1–399：依分數積極預防，3 年斑塊進展較少，LDL 降幅較大。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-05",
+     "k": "Original",
+     "o": "MESA／Rotterdam · JAMA",
+     "t": "Coronary Artery Calcium Score and Polygenic Risk Score for the Prediction of Coronary Heart Disease Events",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37219552/",
+     "p": "鈣化分數對冠心病預測優於多基因風險分數（C 統計量 0.76 vs 0.69，MESA）。"
+    }
+   ]
+  },
+  {
+   "id": "cmr",
+   "grp": "hrad",
+   "name": "Cardiac MRI 心臟 MRI",
+   "q": "(\"cardiac magnetic resonance\"[tiab] OR \"cardiovascular magnetic resonance\"[tiab] OR \"cardiac MRI\"[tiab] OR \"late gadolinium\"[tiab])",
+   "j": [
+    "J Cardiovasc Magn Reson",
+    "JACC Cardiovasc Imaging",
+    "Radiology",
+    "Eur Heart J Cardiovasc Imaging",
+    "J Magn Reson Imaging",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "SCMR · J Cardiovasc Magn Reson",
+     "t": "Cardiovascular magnetic resonance imaging in cardio-oncology: An expert consensus statement from the Society for Cardiovascular Magnetic Resonance. Endorsed by the International Cardio-Oncology Society (ICOS)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42906855/",
+     "p": "腫瘤心臟學 CMR 共識：ICI 心肌炎以 CMR 為首選非侵入影像，但 CMR 正常不能排除，也不應延誤治療。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Original",
+     "o": "Eur Heart J",
+     "t": "Prediction of ventricular arrhythmic outcomes in suspected cardiac sarcoidosis: a comparison of cardiovascular magnetic resonance phenotyping vs. societal recommendations for implantable cardioverter-defibrillator placement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40400457/",
+     "p": "疑似心臟類肉瘤 1,514 人：CMR 高風險型 5 年心室心律不整事件 24.0%，低風險型 0.7%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-08",
+     "k": "Consensus",
+     "o": "SCMR · J Cardiovasc Magn Reson",
+     "t": "Society for cardiovascular magnetic resonance expert consensus statement on quantitative myocardial perfusion cardiovascular magnetic resonance imaging",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40784605/",
+     "p": "定量心肌灌注 CMR 的取像與分析標準化建議。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-02",
+     "k": "Review",
+     "o": "SCMR · J Cardiovasc Magn Reson",
+     "t": "Society for Cardiovascular Magnetic Resonance reference values (\"normal values\") in cardiovascular magnetic resonance: 2025 update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39914499/",
+     "p": "CMR 正常參考值 2025 更新，依年齡與族群細分，並含 T1、T2 等組織參數。"
+    }
+   ]
+  },
+  {
+   "id": "cmp",
+   "grp": "hrad",
+   "name": "Cardiomyopathy Imaging 心肌病變影像",
+   "q": "((cardiomyopath*[ti] OR myocarditis[ti] OR amyloid*[ti] OR sarcoid*[ti]) AND (imaging[tiab] OR magnetic[tiab] OR scintigraphy[tiab] OR echocardiograph*[tiab] OR mapping[tiab]))",
+   "j": [
+    "JACC Cardiovasc Imaging",
+    "Eur Heart J Cardiovasc Imaging",
+    "J Cardiovasc Magn Reson",
+    "Radiology",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ASE · J Am Soc Echocardiogr",
+     "t": "Guidelines for the Multimodality Cardiovascular Imaging of Adult Patients with Genetic Cardiomyopathies: Recommendations from the American Society of Echocardiography in Collaboration with the Cardiovascular Imaging Society of the Inter-American Society of Cardiology and the Department of Cardiovascular Imaging of the Brazilian Society of Cardiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43132478/",
+     "p": "遺傳性心肌病變多模式影像指引：HCM、Fabry、變異型 ATTR 類澱粉等的診斷、危險分層與治療監測。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Consensus",
+     "o": "EACVI · Eur Heart J Cardiovasc Imaging",
+     "t": "Role of multi-modality cardiac imaging in the management of patients with hypertrophic cardiomyopathy in 2025. A Clinical Consensus Statement of the European Association of Cardiovascular Imaging (EACVI) of the ESC",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41184097/",
+     "p": "肥厚型心肌病變多模式影像共識：說明超音波、CMR、CT、核醫各自角色。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Meta-analysis",
+     "o": "J Mol Cell Cardiol Plus",
+     "t": "Cardiac magnetic resonance imaging and cardiac scintigraphy in the diagnosis of cardiac amyloidosis: A meta-analysis of 4866 patients",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41159134/",
+     "p": "心臟類澱粉診斷統合：骨掃描敏感度最高 0.93（DPD）、特異度最高 1.00（HMDP）；CMR 為 0.83／0.53。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "Meta-analysis",
+     "o": "J Cardiovasc Imaging",
+     "t": "Diagnostic performance of cardiovascular magnetic resonance parametric mapping as per modified Lake Louise Criteria in acute myocarditis: an updated systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40462222/",
+     "p": "急性心肌炎 mapping：native T1 敏感度 83%、特異度 86%；T2 為 81%／86%；ECV 為 71%／81%。"
+    }
+   ]
+  },
+  {
+   "id": "vct",
+   "grp": "hrad",
+   "name": "Valve & TAVI Imaging 瓣膜與 TAVI 影像",
+   "q": "((valve[ti] OR valvular[ti] OR TAVI[ti] OR TAVR[ti] OR \"edge-to-edge\"[ti] OR leaflet[ti]) AND (\"computed tomography\"[tiab] OR CT[ti] OR imaging[ti] OR echocardiograph*[ti] OR \"magnetic resonance\"[ti]))",
+   "j": [
+    "J Cardiovasc Comput Tomogr",
+    "JACC Cardiovasc Imaging",
+    "Radiol Cardiothorac Imaging",
+    "J Am Soc Echocardiogr",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Meta-analysis",
+     "o": "J Cardiovasc Comput Tomogr",
+     "t": "Clinical significance of CT-detected hypoattenuated leaflet thickening after transcatheter aortic valve replacement: A systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42816231/",
+     "p": "TAVR 後 HALT：59 篇研究、16,269 人，發生率 11.0%；與瓣膜種類及抗凝血有關，未見主要臨床事件明顯增加。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "ASE · J Am Soc Echocardiogr",
+     "t": "Guidelines for the Intraprocedural Imaging for Mitral Valve Transcatheter Edge-to-Edge Repair (M-TEER): Recommendations from the American Society of Echocardiography",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42242827/",
+     "p": "二尖瓣 TEER 術中影像指引：標準影像切面、步驟與 2D／雙平面／3D 需傳達的內容。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "Consensus",
+     "o": "SCCT/RSNA 等 · Radiol Cardiothorac Imaging",
+     "t": "Cardiac Computed Tomography for Prosthetic Heart Valve Assessment. An Expert Consensus Document of the Society of Cardiovascular Computed Tomography (SCCT), the American College of Cardiology (ACC), the European Society of Cardiovascular Radiology (ESCR), the North American Society of Cardiovascular Imaging (NASCI), the Radiological Society of North America (RSNA), the Society for Cardiovascular Angiography & Interventions (SCAI), and Society of Thoracic Surgeons (STS)1,2",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40526484/",
+     "p": "人工瓣膜心臟 CT 共識：適應症、取像、測量與各類失能的判讀報告方式。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-03",
+     "k": "Meta-analysis",
+     "o": "Eur Radiol",
+     "t": "Coronary CTA and CT-FFR in trans-catheter aortic valve implantation candidates: a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39738560/",
+     "p": "TAVI 候選人冠脈 CT：敏感度 94.0%、特異度 72.4%，陰性可排除冠心病，但偽陽性多。"
+    }
+   ]
+  },
+  {
+   "id": "aoct",
+   "grp": "hrad",
+   "name": "Aortic Imaging 主動脈影像",
+   "q": "((aort*[ti]) AND (\"computed tomography\"[tiab] OR CT[ti] OR \"magnetic resonance\"[tiab] OR ultrasound[ti] OR imaging[ti] OR endoleak[ti]))",
+   "j": [
+    "Radiology",
+    "Eur Radiol",
+    "J Vasc Interv Radiol",
+    "Cardiovasc Intervent Radiol",
+    "Eur J Vasc Endovasc Surg",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Meta-analysis",
+     "o": "Eur J Radiol",
+     "t": "Deep learning versus radiologists for acute aortic dissection on CT: A systematic review and network meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42679415/",
+     "p": "深度學習於非顯影 CT 偵測急性主動脈剝離：敏感度 0.91、特異度 0.90；證據等級低，適合輔助分流。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Systematic Review",
+     "o": "Ann Thorac Surg",
+     "t": "Real-World Adherence to Guideline-Directed Imaging Surveillance in Chronic Aortic Dissection and Thoracic Aortic Aneurysm: A Scoping Review",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42722267/",
+     "p": "慢性剝離與胸主動脈瘤影像追蹤的遵循率普遍偏低，追蹤間隔定義不一。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Guideline",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Abdominal Aortic Aneurysm or Dissection-Interventional Planning and Follow-Up: Update 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41837923/",
+     "p": "ACR 適當性準則：腹主動脈瘤或剝離介入規劃與追蹤（2025 更新）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Meta-analysis",
+     "o": "Ann Vasc Surg",
+     "t": "Three-Dimensional Ultrasound for Abdominal Aortic Aneurysm Surveillance: Diagnostic Accuracy, Reproducibility, and Agreement With Computed Tomography. A Systematic Review and Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41724429/",
+     "p": "3D 超音波追蹤腹主動脈瘤：與 CT 平均差 0.45 mm，敏感度 0.92、特異度 0.90。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Thoracic Aortic Aneurysm or Dissection-Treatment Planning and Follow-Up: 2024 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409894/",
+     "p": "ACR 適當性準則：胸主動脈瘤或剝離治療規劃與追蹤（2024 更新）。"
+    }
+   ]
+  },
+  {
+   "id": "nuc",
+   "grp": "hrad",
+   "name": "Nuclear Cardiology & PET 核醫與 PET",
+   "q": "(\"myocardial perfusion imaging\"[tiab] OR \"nuclear cardiology\"[tiab] OR ((PET[ti] OR SPECT[ti] OR scintigraphy[ti]) AND (cardiac[tiab] OR myocardial[tiab] OR endocarditis[tiab])))",
+   "j": [
+    "J Nucl Cardiol",
+    "J Nucl Med",
+    "Eur J Nucl Med Mol Imaging",
+    "JACC Cardiovasc Imaging",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ASNC/SNMMI · J Nucl Cardiol",
+     "t": "2026 American Society of Nuclear Cardiology guideline/Society of Nuclear Medicine & Molecular Imaging procedure standard for positron emission tomography radiotracers and protocols in nuclear cardiology procedures",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43126707/",
+     "p": "2026 心肌灌注 PET 指引：各示蹤劑流程與血流定量標準化；判讀部分另訂。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Meta-analysis",
+     "o": "Clin Radiol",
+     "t": "Diagnostic value of SPECT for endocarditis: a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41187698/",
+     "p": "SPECT 診斷心內膜炎：敏感度 75.8%、特異度 87.4%；白血球 SPECT 用於裝置感染 82.9%／91.4%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Guideline",
+     "o": "SNMMI/EANM/ASNC/ACNM · J Nucl Cardiol",
+     "t": "SNMMI/EANM/ASNC/ACNM procedure standard/practice guideline for 18F-Flurpiridaz PET myocardial perfusion imaging and blood flow quantitation",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41086188/",
+     "p": "F-18 flurpiridaz PET 心肌灌注與血流定量的操作標準。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "Consensus",
+     "o": "EACVI · Eur Heart J Imaging Methods Pract",
+     "t": "Patient centric performance and interpretation of SPECT and SPECT/CT myocardial perfusion imaging: a clinical consensus statement of the European Association of Cardiovascular Imaging of the ESC",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40405965/",
+     "p": "SPECT 心肌灌注的執行與判讀共識，以病人為中心整理壓力測試、示蹤劑與後處理。"
+    }
+   ]
+  },
+  {
+   "id": "echo",
+   "grp": "hrad",
+   "name": "Echocardiography & AI 心臟超音波與 AI",
+   "q": "(echocardiograph*[ti] OR \"strain imaging\"[tiab] OR \"intracardiac echo*\"[tiab] OR ((\"artificial intelligence\"[ti] OR \"deep learning\"[ti]) AND (cardiac[ti] OR heart[ti] OR echocardiogra*[ti] OR coronary[ti])))",
+   "j": [
+    "J Am Soc Echocardiogr",
+    "Eur Heart J Cardiovasc Imaging",
+    "JACC Cardiovasc Imaging",
+    "Eur Heart J Digit Health",
+    "Circulation",
+    "Eur Heart J",
+    "J Am Coll Cardiol",
+    "JAMA Cardiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Guideline",
+     "o": "ASE · J Am Soc Echocardiogr",
+     "t": "Recommendations for the Identification and Mitigation of Cardiac Ultrasound Artifacts: A Guideline from the American Society of Echocardiography",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42070896/",
+     "p": "心臟超音波假影辨識與處理指引，含 2D、頻譜、彩色與 3D。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Statement",
+     "o": "AHA · Circulation",
+     "t": "Speckle-Tracking Strain Echocardiography for the Assessment of Left Ventricular Structure and Function: A Scientific Statement From the American Heart Association",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40765507/",
+     "p": "斑點追蹤應變超音波聲明：心衰竭、心肌病變、缺血、瓣膜與腫瘤心臟學的應用。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Guideline",
+     "o": "ASE · J Am Soc Echocardiogr",
+     "t": "Recommendations for the Evaluation of Left Ventricular Diastolic Function by Echocardiography and for Heart Failure With Preserved Ejection Fraction Diagnosis: An Update From the American Society of Echocardiography",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40617625/",
+     "p": "左心室舒張功能與 HFpEF 超音波建議 2025 更新，含左心房壓估計流程與特殊族群。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-03",
+     "k": "Guideline",
+     "o": "ASE · J Am Soc Echocardiogr",
+     "t": "Guidelines for the Echocardiographic Assessment of the Right Heart in Adults and Special Considerations in Pulmonary Hypertension: Recommendations from the American Society of Echocardiography",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40044341/",
+     "p": "成人右心超音波指引，配合肺高壓新定義（mPAP >20 mmHg）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "Statement",
+     "o": "RSNA/SCCT/SCMR 等 · Radiology",
+     "t": "Use of AI in Cardiac CT and MRI: A Scientific Statement from the ESCR, EuSoMII, NASCI, SCCT, SCMR, SIIM, and RSNA",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39873607/",
+     "p": "心臟 CT 與 MRI 的 AI 聲明：以技術成熟度 1–9 級整理各工作步驟。"
+    }
+   ]
+  },
+  {
+   "id": "asthma",
+   "grp": "lmed",
+   "name": "Asthma 氣喘",
+   "q": "(asthma[ti] OR asthmatic*[ti])",
+   "j": [
+    "J Allergy Clin Immunol",
+    "J Allergy Clin Immunol Pract",
+    "Allergy",
+    "Thorax",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2027-01",
+     "k": "Guideline",
+     "o": "ATS · Am J Respir Crit Care Med",
+     "t": "As-needed inhaled corticosteroids in asthma: an official American Thoracic Society Clinical Practice Guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42974958/",
+     "p": "2026 ATS 緩解用吸入類固醇指引：第 1–2 階強烈建議需要時使用 ICS-formoterol 或 ICS-SABA 取代單用 SABA；第 3–5 階強烈建議 ICS-formoterol 維持兼緩解。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "RCT",
+     "o": "SUNRISE · Lancet Respir Med",
+     "t": "Efficacy and safety of tezepelumab versus placebo in reducing oral corticosteroid use in adults with severe, oral corticosteroid-dependent asthma (SUNRISE): a multicentre, placebo-controlled, double-blind, phase 3 trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42150582/",
+     "p": "口服類固醇依賴的嚴重氣喘：tezepelumab 有助減少類固醇劑量（OR 2.93）；試驗因收案困難提早結束。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "RCT",
+     "o": "KALOS／LOGOS · Lancet Respir Med",
+     "t": "Budesonide-glycopyrronium-formoterol fumarate dihydrate in uncontrolled asthma (KALOS and LOGOS): twin multicentre, double-blind, double-dummy, parallel-group, randomised, phase 3 trials",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41692019/",
+     "p": "控制不佳氣喘用三合一（budesonide-glycopyrronium-formoterol）改善肺功能並減少嚴重發作。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "CHEST · Chest",
+     "t": "Biologic Management in Severe Asthma for Adults: An American College of Chest Physicians Clinical Practice Guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41005695/",
+     "p": "成人嚴重氣喘生物製劑選擇，7 條建議：依發作次數、肺功能、口服類固醇、生物標記與共病決定。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "RCT",
+     "o": "BATURA · N Engl J Med",
+     "t": "As-Needed Albuterol-Budesonide in Mild Asthma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40388330/",
+     "p": "輕度氣喘需要時用 albuterol-budesonide，嚴重發作 5.1% vs 單用 albuterol 9.1%（HR 0.53）。"
+    }
+   ]
+  },
+  {
+   "id": "copd",
+   "grp": "lmed",
+   "name": "COPD 慢性阻塞性肺病",
+   "q": "(COPD[ti] OR \"chronic obstructive pulmonary disease\"[ti] OR emphysema[ti])",
+   "j": [
+    "Int J Chron Obstruct Pulmon Dis",
+    "Thorax",
+    "Respir Med",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "GOLD · Lancet Respir Med",
+     "t": "2027 GOLD COPD report",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43063959/",
+     "p": "GOLD 2027 COPD 報告；PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "Ann Am Thorac Soc",
+     "t": "A Proposed Consensus Definition of Severe COPD: a modified Delphi Study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42885566/",
+     "p": "「重度 COPD」定義提案：最佳治療後仍有症狀或功能受損，並至少有一項臨床特徵。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Guideline",
+     "o": "JRS · Respir Investig",
+     "t": "The JRS guideline for the management of chronic obstructive pulmonary disease 7th edition 2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42447589/",
+     "p": "2026 日本 COPD 指引第 7 版：納入黏液栓塞與病因分型，強調惡化後的心血管風險管理。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Review",
+     "o": "GOLD 2026 · Drugs",
+     "t": "GOLD 2026: Transforming COPD Management with Early Intervention, Multi-dimensional Assessment, and Personalized Care",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41806208/",
+     "p": "GOLD 2026 重點：前一年只要 1 次中度惡化就歸 E 組；依嗜酸性球調整三合一吸入劑，特定病人用 dupilumab 或 mepolizumab。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "RCT",
+     "o": "MATINEE · N Engl J Med",
+     "t": "Mepolizumab to Prevent Exacerbations of COPD with an Eosinophilic Phenotype",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40305712/",
+     "p": "嗜酸性 COPD（≥300/µL）加 mepolizumab：年惡化率 0.80 vs 1.01。"
+    }
+   ]
+  },
+  {
+   "id": "ild",
+   "grp": "lmed",
+   "name": "Interstitial Lung Disease 間質性肺病",
+   "q": "(\"interstitial lung\"[ti] OR \"pulmonary fibrosis\"[ti] OR \"hypersensitivity pneumonitis\"[ti] OR \"pulmonary sarcoidosis\"[tiab])",
+   "j": [
+    "Thorax",
+    "Respir Res",
+    "ERJ Open Res",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "ERS · Eur Respir J",
+     "t": "ERS clinical practice guidelines for the management of patients with idiopathic pulmonary fibrosis and lung cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43057869/",
+     "p": "特發性肺纖維化合併肺癌：早期可手術者建議切除；局部晚期建議不要同步化放療（急性惡化率很高）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "RCT",
+     "o": "TETON-1 · N Engl J Med",
+     "t": "Phase 3 Trials of Inhaled Treprostinil for Idiopathic Pulmonary Fibrosis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42149993/",
+     "p": "IPF 吸入 treprostinil：52 週 FVC 下降較少（−43.3 vs −196.2 mL），臨床惡化也較少。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Guideline",
+     "o": "ERS/EULAR · Eur Respir J",
+     "t": "ERS/EULAR clinical practice guidelines for connective tissue disease-associated interstitial lung disease",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40907995/",
+     "p": "結締組織病相關 ILD：篩檢以 HRCT 為主，不以肺功能或肺超音波取代；早期瀰漫性硬皮症 ILD 建議 tocilizumab。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Statement",
+     "o": "ERS/ATS · Eur Respir J",
+     "t": "Update of the international multidisciplinary classification of the interstitial pneumonias: an ERS/ATS statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40774805/",
+     "p": "2025 間質性肺炎分類更新：納入次發性原因，分纖維化與非纖維化，新增 bronchiolocentric 型態，並改用診斷信心分級。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "RCT",
+     "o": "FIBRONEER-IPF · N Engl J Med",
+     "t": "Nerandomilast in Patients with Idiopathic Pulmonary Fibrosis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40387033/",
+     "p": "IPF 用 nerandomilast 18 mg：52 週 FVC 下降比安慰劑少 68.8 mL。"
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "grp": "lmed",
+   "name": "Pneumonia & Bronchiectasis 肺炎與支氣管擴張",
+   "q": "(pneumonia[ti] OR bronchiectasis[ti] OR \"ventilator-associated pneumonia\"[tiab])",
+   "j": [
+    "Clin Infect Dis",
+    "Thorax",
+    "Lancet Infect Dis",
+    "Crit Care",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "CHEST · Chest",
+     "t": "Management of Adult Bronchiectasis: An American College of Chest Physicians Clinical Practice Guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42480819/",
+     "p": "成人支氣管擴張指引，13 條建議：經常惡化者可用長期 macrolide、吸入抗生素或 brensocatib；全為條件式建議。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Statement",
+     "o": "IDSA · Clin Infect Dis",
+     "t": "Infectious Diseases Society of America (IDSA) Position Statement: Why IDSA Did Not Endorse the Community-Acquired Pneumonia Guidelines 2025 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41340493/",
+     "p": "IDSA 說明為何不背書 ATS 指引：不同意病毒陽性者一律給抗生素，主張非重症可先短暫觀察。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Guideline",
+     "o": "ATS · Am J Respir Crit Care Med",
+     "t": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40679934/",
+     "p": "2025 ATS 社區型肺炎指引：涵蓋肺超音波、病毒陽性時的抗生素、療程長度與全身性類固醇。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "A Pragmatic Trial of Glucocorticoids for Community-Acquired Pneumonia",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41159889/",
+     "p": "肯亞社區型肺炎實用性試驗：加類固醇 30 天死亡 22.6% vs 26.0%（HR 0.84）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "RCT",
+     "o": "ASPEN · N Engl J Med",
+     "t": "Phase 3 Trial of the DPP-1 Inhibitor Brensocatib in Bronchiectasis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40267423/",
+     "p": "支氣管擴張用 brensocatib：年惡化率 1.02（10 mg）、1.04（25 mg）vs 安慰劑 1.29。"
+    }
+   ]
+  },
+  {
+   "id": "tb",
+   "grp": "lmed",
+   "name": "Tuberculosis & NTM 結核與 NTM",
+   "q": "(tuberculosis[ti] OR \"nontuberculous mycobacteri*\"[tiab] OR \"Mycobacterium avium\"[ti] OR \"Mycobacterium abscessus\"[ti])",
+   "j": [
+    "Int J Tuberc Lung Dis",
+    "Clin Infect Dis",
+    "Lancet Infect Dis",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42341301/",
+     "p": "南非 rifampicin 抗藥結核：6 個月策略不劣於標準治療（成功率 86.1% vs 86.0%）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "RCT",
+     "o": "endTB-Q · Lancet Respir Med",
+     "t": "Bedaquiline, delamanid, linezolid, and clofazimine for rifampicin-resistant and fluoroquinolone-resistant tuberculosis (endTB-Q): an open-label, multicentre, stratified, non-inferiority, randomised, controlled, phase 3 trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40683298/",
+     "p": "對 fluoroquinolone 也抗藥的結核：縮短療程的 BDLC 策略未達不劣性。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "Guideline",
+     "o": "ATS/CDC/ERS/IDSA · Am J Respir Crit Care Med",
+     "t": "Updates on the Treatment of Drug-Susceptible and Drug-Resistant Tuberculosis: An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40693952/",
+     "p": "結核治療更新：≥12 歲藥敏肺結核可用 4 個月 rifapentine-moxifloxacin 處方；抗藥性結核採全口服 BPaL(M)。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2020-07",
+     "k": "Guideline",
+     "o": "ATS/ERS/ESCMID/IDSA · Eur Respir J",
+     "t": "Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/32636299/",
+     "p": "非結核分枝桿菌肺病治療指引，31 條建議；macrolide 與 amikacin 感受性和療效相關。"
+    }
+   ]
+  },
+  {
+   "id": "pe",
+   "grp": "lmed",
+   "name": "Pulmonary Embolism & Hypertension 肺栓塞與肺高壓",
+   "q": "(\"pulmonary embolism\"[ti] OR \"pulmonary hypertension\"[ti] OR \"pulmonary arterial hypertension\"[ti] OR \"venous thromboembolism\"[ti] OR CTEPH[tiab])",
+   "j": [
+    "J Thromb Haemost",
+    "Circulation",
+    "Eur Heart J",
+    "J Heart Lung Transplant",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "RCT",
+     "o": "PEITHO-3 · Lancet",
+     "t": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43186684/",
+     "p": "中度風險肺栓塞用低劑量靜脈 alteplase：主要終點 4% vs 5%，沒有顯著好處。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "ERS · Eur Respir J",
+     "t": "European Respiratory Society clinical practice guidelines update for the treatment of pulmonary arterial hypertension",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42705705/",
+     "p": "2026 肺動脈高壓治療更新：中低、中高或高風險且已用藥者，建議加上 sotatercept（高確定性證據）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "PRAGUE-26 · N Engl J Med",
+     "t": "Catheter-Directed Thrombolysis in Intermediate-High-Risk Pulmonary Embolism",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42678032/",
+     "p": "中高風險肺栓塞用導管溶栓：7 天主要事件 0.7% vs 6.8%，臨床相關出血相近。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "RCT",
+     "o": "Hydra · JAMA",
+     "t": "YEARS Algorithm for Diagnosis of Suspected Pulmonary Embolism in Patients With Cancer: A Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42437322/",
+     "p": "癌症病人用 YEARS 流程排除肺栓塞和直接做 CTPA 一樣安全，22% 不需 CTPA。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "AHA/ACC · Circulation",
+     "t": "2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41712677/",
+     "p": "2026 急性肺栓塞指引，首次提出 A–E 臨床分類；摘要只列方法（重點筆記依 AHA 官方重點頁整理）。"
+    }
+   ]
+  },
+  {
+   "id": "lcmed",
+   "grp": "lmed",
+   "name": "Lung Cancer: Systemic Therapy 肺癌藥物治療",
+   "q": "((\"lung cancer\"[ti] OR NSCLC[ti] OR SCLC[ti]) AND (advanced[tiab] OR metastatic[tiab] OR \"extensive-stage\"[tiab] OR EGFR[ti] OR ALK[ti] OR immunotherapy[ti] OR inhibitor*[ti]))",
+   "j": [
+    "J Thorac Oncol",
+    "J Clin Oncol",
+    "Lancet Oncol",
+    "Ann Oncol",
+    "Lung Cancer",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2027-01",
+     "k": "Guideline",
+     "o": "台灣 · J Formos Med Assoc",
+     "t": "2025 Taiwan guidelines on the drug therapy of lung cancer: Advanced non-squamous cell carcinoma with actionable oncogenic drivers",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41708470/",
+     "p": "2025 台灣肺癌用藥指引：有可用藥驅動基因的晚期非鱗狀 NSCLC，依證據等級列第一、二線。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "ASCO · J Clin Oncol",
+     "t": "Therapy for Stage IV Non-Small Cell Lung Cancer With Driver Alterations: ASCO Living Guideline, Version 2026.3.4",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42956324/",
+     "p": "有驅動基因的第四期 NSCLC living guideline（2026.3.4 版），持續更新。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "RCT",
+     "o": "JAMA",
+     "t": "Osimertinib With or Without Chemotherapy in Advanced Non-Small Cell Lung Cancer With EGFR and Concurrent TP53 Mutations: A Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42574006/",
+     "p": "EGFR 合併 TP53 突變：osimertinib 加化療 PFS 34.0 vs 15.6 個月（HR 0.44）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "RCT",
+     "o": "HARMONi-6 · Lancet",
+     "t": "Ivonescimab plus chemotherapy versus tislelizumab plus chemotherapy in advanced squamous non-small-cell lung cancer (HARMONi-6): interim overall survival analysis of a randomised, double-blind, phase 3 trial in China",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42218899/",
+     "p": "晚期鱗狀 NSCLC 第一線 ivonescimab 加化療 vs tislelizumab 加化療：總存活中位數 27.9 vs 23.7 個月。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "RCT",
+     "o": "DeLLphi-304 · N Engl J Med",
+     "t": "Tarlatamab in Small-Cell Lung Cancer after Platinum-Based Chemotherapy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40454646/",
+     "p": "復發小細胞肺癌第二線 tarlatamab vs 化療：總存活中位數 13.6 vs 8.3 個月（HR 0.60）。"
+    }
+   ]
+  },
+  {
+   "id": "rf",
+   "grp": "lmed",
+   "name": "Respiratory Failure & Sleep 呼吸衰竭與睡眠呼吸",
+   "q": "(\"respiratory failure\"[ti] OR ARDS[ti] OR \"acute respiratory distress\"[ti] OR \"mechanical ventilation\"[ti] OR \"high-flow nasal\"[ti] OR \"sleep apnea\"[ti] OR \"sleep apnoea\"[ti])",
+   "j": [
+    "Intensive Care Med",
+    "Crit Care Med",
+    "Crit Care",
+    "J Clin Sleep Med",
+    "Sleep",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "RCT",
+     "o": "SAVE-ICU · JAMA",
+     "t": "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42872958/",
+     "p": "插管低血氧病人用 isoflurane 吸入鎮靜，未降低住院死亡，無譫妄昏迷天數較少。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ERS/ESRS · Eur Respir J",
+     "t": "ERS/ESRS clinical practice guideline for continuous positive airway pressure for the treatment of adult obstructive sleep apnoea",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42860272/",
+     "p": "成人睡眠呼吸中止 CPAP：有過度嗜睡者強烈建議；沒有嗜睡、心房顫動或血糖異常者可用可不用。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "ATTAIN-OSA · JAMA",
+     "t": "Orforglipron for Obstructive Sleep Apnea: Results From 2 Randomized Clinical Trials (ATTAIN-OSA)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43002161/",
+     "p": "口服 orforglipron 用於肥胖合併睡眠呼吸中止，52 週 AHI 下降幅度大於安慰劑。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Guideline",
+     "o": "ATS · Am J Respir Crit Care Med",
+     "t": "Noninvasive respiratory support for adult patients with acute respiratory failure: an official American Thoracic Society Clinical Practice Guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42371750/",
+     "p": "急性呼吸衰竭非侵入支持：低血氧型強烈建議高流量鼻導管；高碳酸型強烈建議 NIV。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "High-Flow or Standard Oxygen in Acute Hypoxemic Respiratory Failure",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41841715/",
+     "p": "低血氧呼吸衰竭高流量 vs 標準氧氣：28 天死亡同為 14.6%，插管 42.4% vs 48.4%。"
+    }
+   ]
+  },
+  {
+   "id": "elc",
+   "grp": "lsurg",
+   "name": "Early Lung Cancer Surgery 早期肺癌切除",
+   "q": "((segmentectomy[tiab] OR lobectomy[ti] OR \"sublobar\"[tiab] OR \"wedge resection\"[tiab] OR VATS[tiab] OR \"lung resection\"[ti]) AND lung[tiab])",
+   "j": [
+    "J Thorac Cardiovasc Surg",
+    "Ann Thorac Surg",
+    "Eur J Cardiothorac Surg",
+    "Lung Cancer",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "AATS · J Thorac Cardiovasc Surg",
+     "t": "2026 Revised recommendations of the American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: Staging and multidisciplinary management of patients with early-stage non-small cell lung cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42790620/",
+     "p": "早期肺癌分期與多專科處置 2026 修訂：納入術前或圍術期化免、術後標靶與免疫的新證據。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "STS · Ann Thorac Surg",
+     "t": "The Society of Thoracic Surgeons Expert Consensus Document (2026) on Addressing Definition and Practices of Sublobar Resection in Non-Small Cell Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42320552/",
+     "p": "次肺葉切除的定義與做法共識，21 條聲明，協助早期肺癌適當選用。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Guideline",
+     "o": "CHEST · Chest",
+     "t": "Management of Patients With Early-Stage Non-Small Cell Lung Cancer: An American College of Chest Physicians Clinical Practice Guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40562304/",
+     "p": "第一、二期 NSCLC 指引，17 條建議：一般風險者以手術切除為首選，偏好微創。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-02",
+     "k": "RCT",
+     "o": "CALGB 140503 · N Engl J Med",
+     "t": "Lobar or Sublobar Resection for Peripheral Stage IA Non-Small-Cell Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36780674/",
+     "p": "≤2 cm 且淋巴結陰性：次肺葉切除的無病存活不劣於肺葉切除（HR 1.01）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2022-04",
+     "k": "RCT",
+     "o": "JCOG0802 · Lancet",
+     "t": "Segmentectomy versus lobectomy in small-sized peripheral non-small-cell lung cancer (JCOG0802/WJOG4607L): a multicentre, open-label, phase 3, randomised, controlled, non-inferiority trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/35461558/",
+     "p": "≤2 cm 周邊型：肺節切除 5 年存活 94.3% vs 肺葉切除 91.1%。"
+    }
+   ]
+  },
+  {
+   "id": "adj",
+   "grp": "lsurg",
+   "name": "Perioperative Systemic Therapy 術前術後輔助治療",
+   "q": "((neoadjuvant[tiab] OR adjuvant[tiab] OR perioperative[ti]) AND (\"lung cancer\"[ti] OR NSCLC[ti]))",
+   "j": [
+    "J Thorac Oncol",
+    "J Clin Oncol",
+    "Lancet Oncol",
+    "Ann Oncol",
+    "Ann Thorac Surg",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "KEYNOTE-671 · Ann Oncol",
+     "t": "Five-year outcomes of perioperative pembrolizumab for early-stage non-small-cell lung cancer from the randomized KEYNOTE-671 study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42628840/",
+     "p": "圍術期 pembrolizumab 5 年結果：無事件存活 49.9% vs 26.5%，總存活 64.6% vs 53.6%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Consensus",
+     "o": "AATS · J Thorac Cardiovasc Surg",
+     "t": "The 2026 American Association for Thoracic Surgery Expert Consensus Document: Evaluation and management of N2+ non-small cell lung cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42081972/",
+     "p": "N2 肺癌評估與處置共識，13 條聲明：分期、不可切除條件、化免或標靶、再分期與術後安全。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "RCT",
+     "o": "LIBRETTO-432 · N Engl J Med",
+     "t": "Selpercatinib in Early-Stage RET Fusion-Positive Non-Small-Cell Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42223087/",
+     "p": "RET 融合早期 NSCLC 用 selpercatinib：II–IIIA 期 2 年無事件存活 92% vs 61%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "Ensartinib in Resected ALK-Positive Non-Small-Cell Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42418775/",
+     "p": "切除後 ALK 陽性用 ensartinib：II–IIIB 期 2 年無病存活 86.4% vs 53.5%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-08",
+     "k": "RCT",
+     "o": "CheckMate 816 · N Engl J Med",
+     "t": "Overall Survival with Neoadjuvant Nivolumab plus Chemotherapy in Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40454642/",
+     "p": "術前 nivolumab 加化療 5 年總存活 65.4% vs 55.0%（HR 0.72）。"
+    }
+   ]
+  },
+  {
+   "id": "medi",
+   "grp": "lsurg",
+   "name": "Mediastinal Staging & Nodes 縱膈分期與淋巴結",
+   "q": "(EBUS[tiab] OR endobronchial[ti] OR mediastinoscopy[tiab] OR \"mediastinal staging\"[tiab] OR \"mediastinal lymph node*\"[tiab] OR \"lymph node dissection\"[ti])",
+   "j": [
+    "J Bronchology Interv Pulmonol",
+    "Respiration",
+    "Ann Thorac Surg",
+    "J Thorac Oncol",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Respiration",
+     "t": "Rates of Nodal Upstaging following Systematic Endobronchial Ultrasound Lymph Node Staging in Non-Metastatic Non-Small Cell Lung Cancer: A Systematic Review and Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43194618/",
+     "p": "PET 陰性但 EBUS 找到淋巴結轉移的比例 8.6%，約每 12 人 1 位。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Guideline",
+     "o": "ERS/ESGE/ESTS · Eur Respir J",
+     "t": "ERS/ESGE/ESTS clinical practice guidelines on endobronchial and oesophageal endosonography for the diagnosis and staging of lung cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42167778/",
+     "p": "肺癌內視鏡超音波分期：縱膈淋巴結採檢建議 EBUS 等優先於縱膈鏡；陰性後不建議再加做縱膈鏡。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Consensus",
+     "o": "EORTC · Lancet Respir Med",
+     "t": "Consensus definition of stage III non-small-cell lung cancer technical resectability to standardise inclusion criteria for clinical trials: a multisocietal EORTC-Lung Cancer Group collaboration",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41895314/",
+     "p": "第三期 NSCLC 技術可切除性定義：單站 N2 多可切除，多站或巨大 N2 多不可切除，N3 不可切除。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Guideline",
+     "o": "AABIP · J Bronchology Interv Pulmonol",
+     "t": "American Association for Bronchology and Interventional Pulmonology (AABIP) Evidence-Based Guidelines on Bronchoscopic Diagnosis and Staging of Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41024606/",
+     "p": "支氣管鏡診斷與分期 9 條建議：周邊病灶與經胸穿刺比較、多種採樣工具、現場細胞判讀、EBUS 分期。"
+    }
+   ]
+  },
+  {
+   "id": "thym",
+   "grp": "lsurg",
+   "name": "Mediastinal & Thymic Tumors 縱膈與胸腺腫瘤",
+   "q": "(thymoma*[ti] OR thymic[ti] OR thymectomy[ti] OR \"mediastinal mass*\"[tiab] OR \"mediastinal tumor*\"[tiab])",
+   "j": [
+    "J Thorac Oncol",
+    "Ann Thorac Surg",
+    "Eur J Cardiothorac Surg",
+    "Lung Cancer",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ESMO · ESMO Open",
+     "t": "Thymic epithelial tumours: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43165941/",
+     "p": "2026 胸腺上皮腫瘤指引；PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Meta-analysis",
+     "o": "JTO Clin Res Rep",
+     "t": "Oncological Outcomes of Complete Versus Limited Thymectomy in Early Stage Thymic Epithelial Tumors: A Systematic Review and Individual Patient Data Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41938082/",
+     "p": "早期胸腺腫瘤完整 vs 部分胸腺切除：10 年無復發 90.2% vs 92.1%，沒有證據支持部分切除較好。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Meta-analysis",
+     "o": "World J Surg Oncol",
+     "t": "Comparative meta-analysis of robot- and video-assisted surgery for thymoma: efficacy, learning curve, and economic burden in 7347 patients",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41318539/",
+     "p": "胸腺瘤機器人 vs 胸腔鏡（7,347 人）：轉開胸、出血與併發症較少，費用較高。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "Guideline",
+     "o": "NCCN · J Natl Compr Canc Netw",
+     "t": "Thymomas and Thymic Carcinomas, Version 2.2025, NCCN Clinical Practice Guidelines In Oncology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40499586/",
+     "p": "胸腺瘤與胸腺癌指引（2025 v2）：診斷、治療與追蹤，建議有經驗的多專科團隊處理。"
+    }
+   ]
+  },
+  {
+   "id": "pleura",
+   "grp": "lsurg",
+   "name": "Pleural Disease 氣胸、膿胸與肋膜",
+   "q": "(pneumothorax[ti] OR empyema[ti] OR \"pleural infection\"[tiab] OR \"pleural effusion\"[ti] OR mesothelioma[ti] OR pleurodesis[tiab])",
+   "j": [
+    "Thorax",
+    "Chest",
+    "Ann Thorac Surg",
+    "Respirology",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Guideline",
+     "o": "NCCN · J Natl Compr Canc Netw",
+     "t": "Mesothelioma: Pleural, Version 3.2026, NCCN Clinical Practice Guidelines In Oncology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42607715/",
+     "p": "肋膜間皮瘤 NCCN 指引 2026 v3：評估與治療建議，每年更新。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "RCT",
+     "o": "SCOPE · Eur Respir J",
+     "t": "Saline lavage alone prolongs drainage compared with intrapleural enzyme therapy in pleural infection: the SCOPE randomised controlled trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41713953/",
+     "p": "肋膜感染只用生理食鹽水灌洗，引流天數比酵素治療長（4 vs 3 天）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "RCT",
+     "o": "TACTIC · Lancet Respir Med",
+     "t": "Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus medical thoracoscopy with talc poudrage alone for patients with symptomatic malignant pleural effusion (TACTIC): a randomised, controlled phase 3 trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41763237/",
+     "p": "惡性積液在胸腔鏡滑石粉後同時放留置導管：住院 1 vs 2 天（無顯著差異），呼吸困難相近，但後續肋膜處置較少（3% vs 34%）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "JACS · Gen Thorac Cardiovasc Surg",
+     "t": "Guidelines for the treatment of empyema (The Japanese Association for Chest Surgery)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39969668/",
+     "p": "日本膿胸治療指引：分急性、慢性與術後膿胸，分別列手術建議。"
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "grp": "lsurg",
+   "name": "Chest Wall, Trauma & Airway 胸壁、外傷與氣道",
+   "q": "(\"rib fracture*\"[tiab] OR \"chest wall\"[ti] OR \"flail chest\"[tiab] OR \"pectus\"[ti] OR \"tracheal stenosis\"[tiab] OR \"airway stenosis\"[tiab] OR \"airway stent*\"[tiab] OR \"chest trauma\"[tiab])",
+   "j": [
+    "J Trauma Acute Care Surg",
+    "Ann Thorac Surg",
+    "Eur J Cardiothorac Surg",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "WTA · J Trauma Acute Care Surg",
+     "t": "Western Trauma Association critical decisions in trauma: Lung injury",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42441866/",
+     "p": "西部創傷學會外傷性肺損傷處置流程。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Consensus",
+     "o": "AAST/ACS-COT · J Trauma Acute Care Surg",
+     "t": "American Association for the Surgery of Trauma/American College of Surgeons-Committee on Trauma Clinical Consensus Statement on the management of patients with rib fractures",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42138302/",
+     "p": "肋骨骨折病人處置臨床共識；PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Meta-analysis",
+     "o": "J Trauma Acute Care Surg",
+     "t": "Noninvasive respiratory support strategies in chest trauma: A systematic review and network meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41989256/",
+     "p": "胸部外傷低血氧：NIV 升級呼吸支持的機率低於標準氧氣（OR 0.42）與高流量（OR 0.72）；研究僅 4 篇。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Guideline",
+     "o": "CWIS · J Trauma Acute Care Surg",
+     "t": "Chest Wall Injury Society guidelines for surgical stabilization of rib fractures: Indications, contraindications, and timing",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40802491/",
+     "p": "肋骨骨折手術固定的適應症、禁忌與時機；PubMed 未提供摘要，內容請看原文。"
+    }
+   ]
+  },
+  {
+   "id": "ltx",
+   "grp": "lsurg",
+   "name": "Lung Transplant & Volume Reduction 肺移植與肺減容",
+   "q": "(\"lung transplant*\"[tiab] OR \"lung volume reduction\"[tiab] OR \"endobronchial valve*\"[tiab] OR \"chronic lung allograft\"[tiab])",
+   "j": [
+    "J Heart Lung Transplant",
+    "Am J Transplant",
+    "Ann Thorac Surg",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "ISHLT · J Heart Lung Transplant",
+     "t": "Assessing and Addressing Frailty in Candidates for Lung Transplantation: An ISHLT Consensus Statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42622599/",
+     "p": "肺移植候選人衰弱評估：該用哪些工具、結果如何處理。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Guideline",
+     "o": "ESOT · Transpl Int",
+     "t": "European society for organ transplantation clinical practice guideline on prevention and treatment of chronic lung allograft dysfunction",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42827470/",
+     "p": "慢性肺移植失能（CLAD）指引：預防偏好 tacrolimus 勝過 cyclosporine，並用 azithromycin；抗纖維化藥不建議用於 BOS。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Consensus",
+     "o": "Respiration",
+     "t": "Bronchoscopic Lung Volume Reduction with Endobronchial Valves: A Consensus Statement on Practical Aspects of Patient Selection and Periprocedural Management",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40952939/",
+     "p": "支氣管內活瓣肺減容：病人選擇與術中術後處理，21 條建議。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "Consensus",
+     "o": "Pulm Circ",
+     "t": "Approach to Lung Transplantation in Pulmonary Arterial Hypertension: A Delphi Consensus on Behalf of the Transplant Task Force of the Pulmonary Vascular Research Institute",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40276473/",
+     "p": "肺動脈高壓的肺移植共識：多數採雙肺移植，右心嚴重失能者可用 VA-ECMO 銜接。"
+    }
+   ]
+  },
+  {
+   "id": "tperi",
+   "grp": "lsurg",
+   "name": "Perioperative Care & ERAS 圍手術期與 ERAS",
+   "q": "((\"thoracic surgery\"[tiab] OR thoracoscop*[ti] OR \"lung resection\"[tiab] OR thoracotomy[tiab] OR \"one-lung ventilation\"[tiab]) AND (perioperative[tiab] OR postoperative[tiab] OR \"enhanced recovery\"[tiab] OR analgesia[tiab] OR \"air leak\"[tiab] OR \"chest tube*\"[tiab]))",
+   "j": [
+    "J Cardiothorac Vasc Anesth",
+    "Ann Thorac Surg",
+    "Eur J Cardiothorac Surg",
+    "Br J Anaesth",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "Br J Anaesth",
+     "t": "Risk assessment and prevention of postoperative and postprocedural respiratory failure: recommendations from an international expert panel",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42538259/",
+     "p": "術後呼吸衰竭的預測與預防：13 條建議、15 條提議。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "RCT",
+     "o": "SNaPP · Lancet Respir Med",
+     "t": "Sugammadex versus neostigmine for reversal of neuromuscular blockade and postoperative pulmonary complications (SNaPP): an international, randomised, controlled, phase 4 trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42263720/",
+     "p": "sugammadex vs neostigmine：術後肺部併發症或死亡 19.0% vs 21.5%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Consensus",
+     "o": "Eur J Cardiothorac Surg",
+     "t": "Standardized Recommendations for the Implementation of Enhanced Recovery Protocols in Thoracic Surgery in Spain: A Delphi Consensus Study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41701146/",
+     "p": "西班牙胸腔外科 ERAS 共識：術前復健、多模式止痛、微創、早期拔管與早期活動。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "RCT",
+     "o": "PROTHOR · Lancet Respir Med",
+     "t": "Effects of intraoperative higher versus lower positive end-expiratory pressure during one-lung ventilation for thoracic surgery on postoperative pulmonary complications (PROTHOR): a multicentre, international, randomised, controlled, phase 3 trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41240959/",
+     "p": "單肺通氣高 PEEP vs 低 PEEP：術後肺部併發症 53.6% vs 56.4%，沒有差異。"
+    }
+   ]
+  },
+  {
+   "id": "ldct",
+   "grp": "lrad",
+   "name": "Lung Cancer Screening LDCT 肺癌篩檢",
+   "q": "(\"lung cancer screening\"[tiab] OR (LDCT[tiab] AND lung[tiab]) OR (\"low-dose\"[ti] AND \"lung\"[ti]))",
+   "j": [
+    "Radiology",
+    "Eur Radiol",
+    "J Thorac Oncol",
+    "Lung Cancer",
+    "J Am Coll Radiol",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "澳洲 · Med J Aust",
+     "t": "Program Guidelines for the National Lung Cancer Screening Program: Targeted Lung Cancer Screening in High-Risk Individuals in Australia",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42438375/",
+     "p": "澳洲全國肺癌篩檢計畫指引（2025 年 7 月啟動）：以風險決定資格，對象 50–70 歲。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Guideline",
+     "o": "ESTI · Eur Radiol",
+     "t": "Lung cancer screening with low-dose CT: definition of positive, indeterminate, and negative screen results. A nodule management recommendation from the European Society of Thoracic Imaging",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40593170/",
+     "p": "歐洲篩檢結節處置：以體積與倍增時間為主，實心結節 <100 mm³ 為陰性，>500 mm³ 進一步檢查。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Original",
+     "o": "HANSE · Lancet Oncol",
+     "t": "Effectiveness of NELSON versus PLCOm2012 lung cancer screening eligibility criteria in Germany (HANSE): a prospective cohort study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41232542/",
+     "p": "德國比較 NELSON 與 PLCOm2012 資格標準：PLCOm2012 肺癌檢出率 2.59% vs 2.17%，找到 1 例所需篩檢人數較少。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-02",
+     "k": "Original",
+     "o": "TALENT · Lancet Respir Med",
+     "t": "Low-dose CT screening among never-smokers with or without a family history of lung cancer in Taiwan: a prospective cohort study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38042167/",
+     "p": "台灣不吸菸者 LDCT：12,011 人中 2.6% 診斷肺癌；有家族史者侵襲性肺癌較多。"
+    }
+   ]
+  },
+  {
+   "id": "nodule",
+   "grp": "lrad",
+   "name": "Pulmonary Nodule & Lung-RADS 肺結節",
+   "q": "(\"pulmonary nodule*\"[tiab] OR \"lung nodule*\"[tiab] OR \"Lung-RADS\"[tiab] OR \"ground-glass nodule*\"[tiab] OR \"subsolid nodule*\"[tiab])",
+   "j": [
+    "Radiology",
+    "Eur Radiol",
+    "J Thorac Oncol",
+    "J Thorac Imaging",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Indolent Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42573542/",
+     "p": "ACR 適當性準則：惰性肺癌（持續或緩慢長大的次實質結節、非典型囊腫）的影像監測。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Review",
+     "o": "N Engl J Med",
+     "t": "Pulmonary Nodules",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42685318/",
+     "p": "NEJM 肺結節綜述：低風險 CT 追蹤，中風險 PET-CT 或切片，特定高風險者手術。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Guideline",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Radiologic Management of Pulmonary Nodules and Masses: Update 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41721805/",
+     "p": "ACR 適當性準則：肺結節與腫塊的放射處置（2025 更新）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Review",
+     "o": "Clin Imaging",
+     "t": "Comparative analysis of lung-RADS 2022 and Fleischner's 2017 guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41570629/",
+     "p": "Lung-RADS 2022 與 Fleischner 2017 比較：≤5 mm 大致相同，>8 mm 時 Lung-RADS 較早建議 PET-CT。"
+    }
+   ]
+  },
+  {
+   "id": "stage",
+   "grp": "lrad",
+   "name": "Staging & PET 分期與 PET",
+   "q": "((\"lung cancer\"[ti] OR NSCLC[ti] OR mesothelioma[ti] OR thymic[ti]) AND (staging[ti] OR TNM[tiab] OR \"PET/CT\"[tiab] OR FDG[tiab]))",
+   "j": [
+    "J Thorac Oncol",
+    "J Nucl Med",
+    "Eur J Nucl Med Mol Imaging",
+    "Radiology",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Meta-analysis",
+     "o": "Chest",
+     "t": "Systematic Review and Meta-Analysis of 2-[18F]Fluoro-2-Deoxy-d-Glucose PET-CT Imaging for Nodal Staging of Part-Solid Lung Adenocarcinomas",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42556560/",
+     "p": "部分實質肺腺癌用 PET-CT 看淋巴結：敏感度只有 28%，淋巴轉移本來就少見。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Review",
+     "o": "Radiol Cardiothorac Imaging",
+     "t": "Pleural Mesothelioma: Ninth Edition of the TNM Staging Classification",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41165441/",
+     "p": "第九版肋膜間皮瘤 TNM：T 分期首次納入大小標準，N 與 M 不變。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Lung Cancer-Surveillance After Therapy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409885/",
+     "p": "ACR 適當性準則：肺癌治療後的影像追蹤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-07",
+     "k": "Consensus",
+     "o": "IASLC · J Thorac Oncol",
+     "t": "The International Association for the Study of Lung Cancer Lung Cancer Staging Project: Proposals for Revision of the TNM Stage Groups in the Forthcoming (Ninth) Edition of the TNM Classification for Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38447919/",
+     "p": "第九版肺癌 TNM 分期組別：T1N1 為 IIA、T1N2a 為 IIB、T3N2a 為 IIIA、T2N2b 為 IIIB。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-05",
+     "k": "Consensus",
+     "o": "IASLC · J Thorac Oncol",
+     "t": "The International Association for the Study of Lung Cancer Staging Project for Lung Cancer: Proposals for the Revision of the N Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37866624/",
+     "p": "第九版 N 分期：N2 再分為單站 N2a 與多站 N2b，預後不同。"
+    }
+   ]
+  },
+  {
+   "id": "ildct",
+   "grp": "lrad",
+   "name": "ILD Imaging 間質性肺病影像",
+   "q": "((\"interstitial lung\"[tiab] OR \"pulmonary fibrosis\"[ti] OR \"usual interstitial\"[tiab]) AND (CT[ti] OR \"computed tomography\"[tiab] OR HRCT[tiab] OR imaging[ti] OR quantitative[ti]))",
+   "j": [
+    "Radiology",
+    "Eur Radiol",
+    "J Thorac Imaging",
+    "Eur Respir J",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Review",
+     "o": "Radiology",
+     "t": "Updated European Respiratory Society-American Thoracic Society (ERS-ATS) Classification of Interstitial Pneumonias: The Radiologic Perspective",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42808894/",
+     "p": "2025 ERS/ATS 分類的放射科重點：UIP、NSIP、bronchiolocentric 三種間質型態，並要寫出診斷信心。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Original",
+     "o": "Am J Respir Crit Care Med",
+     "t": "Deep learning classification of radiologic pattern is associated with progression of interstitial lung abnormalities and with survival",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42811099/",
+     "p": "深度學習判讀 UIP 樣型態可預測 ILA 纖維化進展與死亡。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Statement",
+     "o": "ATS · Am J Respir Crit Care Med",
+     "t": "Approach to the Evaluation and Management of Interstitial Lung Abnormalities: An Official American Thoracic Society Clinical Statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40387336/",
+     "p": "肺間質異常（ILA）定義更新：雙側、非重力依賴、≥5% 肺區；建議 2–3 年追蹤 CT。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "Meta-analysis",
+     "o": "Eur Radiol",
+     "t": "Prevalence and progression rate of interstitial lung abnormalities detected on thoracic CT: a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39026064/",
+     "p": "ILA 合併盛行率 9.7%，約半數（47.1%）影像會進展。"
+    }
+   ]
+  },
+  {
+   "id": "infct",
+   "grp": "lrad",
+   "name": "Chest Infection Imaging 感染影像",
+   "q": "((pneumonia[ti] OR tuberculosis[ti] OR aspergillosis[ti] OR fungal[ti] OR \"chest radiograph*\"[ti]) AND (CT[ti] OR imaging[ti] OR radiograph*[ti] OR ultrasound[ti] OR \"computed tomography\"[ti]))",
+   "j": [
+    "Radiology",
+    "Eur Radiol",
+    "J Thorac Imaging",
+    "Radiographics",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Meta-analysis",
+     "o": "J Med Imaging Radiat Sci",
+     "t": "Lung ultrasound for pneumonia diagnosis: A systematic review and meta-analysis of diagnostic performance",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42330564/",
+     "p": "肺超音波診斷肺炎：敏感度 93.9%、特異度 84.9%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Meta-analysis",
+     "o": "Eur J Radiol Open",
+     "t": "Diagnostic accuracy of AI in chest radiography for pneumonia and lung cancer: A meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41278429/",
+     "p": "AI 判讀胸部 X 光：肺炎敏感度 88%、特異度 90%；肺結節敏感度約 72%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Meta-analysis",
+     "o": "Respir Med Res",
+     "t": "Pulmonary ultrasound versus chest radiography in the diagnosis of community-acquired pneumonia in adults: an updated systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40934635/",
+     "p": "社區型肺炎以 CT 為標準：超音波敏感度 90.0% vs 胸部 X 光 72.6%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Meta-analysis",
+     "o": "J Thorac Dis",
+     "t": "A systematic review and meta-analysis of artificial intelligence software for tuberculosis diagnosis using chest X-ray imaging",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40529749/",
+     "p": "五種 AI 軟體以胸部 X 光篩結核，敏感度約 86–90%，特異度差異大。"
+    }
+   ]
+  },
+  {
+   "id": "pect",
+   "grp": "lrad",
+   "name": "Pulmonary Vascular Imaging 肺血管影像",
+   "q": "((\"pulmonary embolism\"[ti] OR \"pulmonary hypertension\"[ti] OR \"pulmonary angiography\"[tiab] OR CTEPH[tiab]) AND (CT[tiab] OR imaging[ti] OR \"dual-energy\"[tiab] OR perfusion[tiab]))",
+   "j": [
+    "Radiology",
+    "Eur Radiol",
+    "J Thorac Imaging",
+    "Eur Respir J",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RADS",
+     "o": "PE-RADS v2026 · Chest",
+     "t": "Pulmonary Embolism Reporting and Data System (PE-RADS™) v2026 for the Diagnosis of Acute Pulmonary Embolism on CT and MR Angiography",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42479001/",
+     "p": "急性肺栓塞 CT／MR 血管攝影報告系統：統一用詞、血栓位置與右心徵象。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Meta-analysis",
+     "o": "Clin Imaging",
+     "t": "The diagnostic performance of dual-energy CT in detecting chronic thromboembolic pulmonary hypertension: A systematic-review and Meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40544642/",
+     "p": "雙能量 CT 偵測慢性血栓性肺高壓：敏感度 87.5%、特異度 91.2%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "Consensus",
+     "o": "ESC/Fleischner · Radiology",
+     "t": "Optimal Approach to Performing and Reporting Computed Tomography Angiography for Suspected Acute Pulmonary Embolism: A Clinical Consensus Statement of the ESC Working Group on Pulmonary Circulation & Right Ventricular Function, the Fleischner Society, the Association for Acute Cardiovascular Care (ACVC) and the European Association of Cardiovascular Imaging (EACVI) of the ESC, Endorsed by European Respiratory Society (ERS), Asian Society of Thoracic Radiology (ASTR), European Society of Thoracic Imaging (ESTI), and Society of Thoracic Radiology (STR)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40459417/",
+     "p": "疑似急性肺栓塞 CTA 的掃描與報告共識，附圖譜與名詞定義。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Imaging for Pulmonary Embolism, Known Clot",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409881/",
+     "p": "ACR 適當性準則：已知肺栓塞的影像檢查。"
+    }
+   ]
+  },
+  {
+   "id": "biopsy",
+   "grp": "lrad",
+   "name": "Lung Biopsy & Ablation 切片與消融",
+   "q": "(((biopsy[ti] OR ablation[ti] OR cryoablation[ti] OR microwave[ti] OR localization[ti]) AND (lung[ti] OR pulmonary[ti] OR thoracic[ti])) OR \"transthoracic needle\"[tiab])",
+   "j": [
+    "J Vasc Interv Radiol",
+    "Cardiovasc Intervent Radiol",
+    "Radiology",
+    "Eur Radiol",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "RCT",
+     "o": "Cryo-RCT · Lancet Respir Med",
+     "t": "Cryobiopsy versus conventional bronchoscopic sampling for peripheral pulmonary lesions (Cryo-RCT): an open-label, parallel-group, randomised trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42526470/",
+     "p": "周邊病灶冷凍切片的組織診斷率高於傳統採樣，但中度出血與氣胸較多。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Meta-analysis",
+     "o": "J Thorac Dis",
+     "t": "Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42306754/",
+     "p": "早期肺癌冷凍消融：7 個單臂研究、353 人，3 年存活 90%，局部復發約 7%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "RCT",
+     "o": "Int J Surg",
+     "t": "Three-dimensionally printed navigational template technology for lung biopsy: a noninferiority, randomized trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40928365/",
+     "p": "3D 列印導板輔助肺切片不劣於 CT 導引（91.7% vs 94.4%），時間與輻射較少；對象為 ≥30 mm 腫塊。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "RCT",
+     "o": "VERITAS · N Engl J Med",
+     "t": "Navigational Bronchoscopy or Transthoracic Needle Biopsy for Lung Nodules",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40387025/",
+     "p": "10–30 mm 肺結節：導航支氣管鏡診斷率 79.0% 不劣於經胸穿刺 73.6%，氣胸 3.3% vs 28.3%。"
+    }
+   ]
+  },
+  {
+   "id": "rtai",
+   "grp": "lrad",
+   "name": "Radiotherapy & AI 放射治療與 AI",
+   "q": "(((\"stereotactic\"[ti] OR SBRT[tiab] OR SABR[tiab] OR radiotherapy[ti]) AND lung[ti]) OR ((\"artificial intelligence\"[ti] OR \"deep learning\"[ti]) AND (chest[ti] OR lung[ti] OR pulmonary[ti])))",
+   "j": [
+    "Int J Radiat Oncol Biol Phys",
+    "Radiother Oncol",
+    "J Thorac Oncol",
+    "Radiol Artif Intell",
+    "Radiology",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "RCT",
+     "o": "KEYNOTE-867 · J Clin Oncol",
+     "t": "KEYNOTE-867: A Phase III, Randomized, Double-Blind Study of Stereotactic Body Radiotherapy With Pembrolizumab for Unresected Stage I or II Non-Small Cell Lung Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42950173/",
+     "p": "SBRT 加 pembrolizumab：無事件存活 31.2 vs 28.3 個月（HR 0.92），沒有改善。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "RCT",
+     "o": "SWOG/NRG S1914 · Lancet",
+     "t": "Induction and consolidation atezolizumab with stereotactic body radiation therapy versus radiation alone in high-risk, early-stage non-small-cell lung cancer (SWOG/NRG S1914): a multicentre, open-label, superiority, phase 3, randomised controlled trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42702214/",
+     "p": "不可手術早期 NSCLC 在 SBRT 加 atezolizumab：總存活未改善（HR 1.04），3 級以上不良事件 12% vs 3%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Guideline",
+     "o": "ESTRO · Radiother Oncol",
+     "t": "ESTRO clinical practice guideline on high-dose thoracic reirradiation for non-small cell lung cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42468604/",
+     "p": "NSCLC 高劑量胸部再照射，42 條共識：病人選擇、累積劑量與影像導引。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "ESTRO/EORTC · Radiother Oncol",
+     "t": "ESTRO-EORTC expert guideline on target delineation and radiotherapy details for stage I-III small cell lung cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41932500/",
+     "p": "I–III 期小細胞肺癌放療靶區與技術指引：治療有反應後預防性全腦照射仍是標準做法，MRI 監測仍在研究。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-09",
+     "k": "RCT",
+     "o": "I-SABR · Lancet",
+     "t": "Stereotactic ablative radiotherapy with or without immunotherapy for early-stage or isolated lung parenchymal recurrent node-negative non-small-cell lung cancer: an open-label, randomised, phase 2 trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37478883/",
+     "p": "早期或單獨復發 NSCLC 之 SABR 加 nivolumab：4 年無事件存活 77% vs 53%；第二期試驗，後續第三期結果為陰性。"
+    }
+   ]
+  }
+ ]
+}

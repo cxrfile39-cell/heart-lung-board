@@ -1,0 +1,29 @@
+{
+  "name": "Heart & Lung Guideline Board",
+  "short_name": "心肺指引",
+  "description": "心臟與肺臟（內科、外科、放射）的最新指引與期刊文章",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfbfe",
+  "theme_color": "#ffe3e3",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
