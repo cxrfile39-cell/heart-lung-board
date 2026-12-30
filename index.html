@@ -6,9 +6,9 @@
 <title>Heart & Lung Guideline Board</title>
 <meta name="description" content="心臟與肺臟（內科、外科、放射）的最新指引與期刊文章">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=2">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
-<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=3">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=3">
+<meta name="theme-color" content="#dde7f3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="心肺指引">
@@ -19,7 +19,7 @@
   --bg:#0f1316; --panel:#161b1f; --line:#262d33; --ink:#e6e9eb; --mut:#8a959e; --dim:#5d6870;
   --acc:#f09a9f; --acc2:#e3b26b; --new:#e3b26b;
 }
-html:not(.dk){--bg:#fbfbfe;--panel:#ffffff;--line:#e3e4ee;--ink:#25272e;--mut:#5c606c;--dim:#7d818e;--acc:#b9263f;--acc2:#a85c07;--new:#c26a00;}
+html:not(.dk){--bg:#eef3f9;--head:#dde7f3;--panel:#ffffff;--line:#d3dce8;--ink:#25272e;--mut:#525c6c;--dim:#6b7584;--acc:#b9263f;--acc2:#a85c07;--new:#c26a00;}
 
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "IBM Plex Sans","Noto Sans TC",system-ui,sans-serif}
@@ -292,7 +292,7 @@ html:not(.dk) .panel{box-shadow:0 2px 10px -6px rgba(60,70,120,.22)}
 @media (min-width:1100px){.mg{padding:8px 6px 8px 8px}.pg{gap:3px 4px}.pk{font-size:13px;min-height:32px;padding:4px 5px;gap:6px}}
 
 /* 頁首：白底、單一深藍按鍵，紅藍只用在心臟／肺臟切換 */
-header{background:var(--panel)}
+header{background:var(--head,var(--panel))}
 .topband,html:not(.dk) .topband,html.dk .topband{background:none;margin:0;padding:0;align-items:center;gap:11px;flex-wrap:nowrap}
 .topband::after{display:none}
 .logo{width:44px;height:44px;border-radius:11px;flex:none}
@@ -329,13 +329,14 @@ header:not(.ctl) .ctrl{display:none}
 .big a.nh,html.dk .big a.nh{background:none;color:var(--ink);border:1px solid var(--line);font-size:14px;font-weight:500}
 @media (max-width:700px){.big a.nh svg{display:none}}
 @media (min-width:1100px){.big{grid-template-columns:1fr 1fr 1fr}#themeBtn span{display:none}#themeBtn{padding:6px 8px}.big a.nh{font-size:13.5px!important}}
+.orgs{background:color-mix(in srgb,var(--ink) 9%,var(--head,var(--panel)))}html:not(.dk) .big a.nh{background:var(--panel)}html:not(.dk) .tbtn,html:not(.dk) header input[type=text],html:not(.dk) header .seg,html:not(.dk) header select{background:var(--panel)}
 </style>
 <script>try{if(localStorage.getItem("hl_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="open ctl">
-  <div class="topband"><img class="logo" src="icons/icon-192.png?v=2" alt="" width="44" height="44"><div class="tb-main"><h1>心肺指引<span class="en">Heart &amp; Lung Guideline Board</span></h1></div><button id="themeBtn" class="tbtn" type="button">🌙 深色</button></div>
+  <div class="topband"><img class="logo" src="icons/icon-192.png?v=3" alt="" width="44" height="44"><div class="tb-main"><h1>心肺指引<span class="en">Heart &amp; Lung Guideline Board</span></h1></div><button id="themeBtn" class="tbtn" type="button">🌙 深色</button></div>
   <nav class="big" aria-label="重點筆記與健保給付"><a class="hh" href="handbook/heart.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>心臟筆記</span></a><a class="hl2" href="handbook/lung.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>肺臟筆記</span></a><a class="nh" href="nhi.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9.200 9.200l5.600 5.600"/></svg><span>健保給付</span></a></nav>
   <nav class="orgs" id="orgs" aria-label="心臟或肺臟"></nav>
   <nav class="parts" id="parts" aria-label="科別"></nav>
@@ -776,7 +777,7 @@ try{if(localStorage.getItem("hl_hdr2")==="0")document.querySelector("header").cl
   tip.addEventListener("click",e=>{ if(e.target===tip||e.target.id==="iosTipClose") tip.hidden=true; });
 })();
 {const h=document.documentElement,b=document.getElementById("themeBtn"),m=document.querySelector('meta[name="theme-color"]'),
-  f=()=>{const d=h.classList.contains("dk"); b.innerHTML=d?"☀️<span> 淺色</span>":"🌙<span> 深色</span>"; b.setAttribute("aria-label",d?"切換為淺色":"切換為深色"); m.content=d?"#161b1f":"#ffffff";};
+  f=()=>{const d=h.classList.contains("dk"); b.innerHTML=d?"☀️<span> 淺色</span>":"🌙<span> 深色</span>"; b.setAttribute("aria-label",d?"切換為淺色":"切換為深色"); m.content=d?"#161b1f":"#dde7f3";};
   b.onclick=()=>{h.classList.toggle("dk"); try{localStorage.setItem("hl_theme",h.classList.contains("dk")?"dark":"light")}catch(e){} f();}; f();}
 readHash();
 Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; if(!state.sel){ state.part="h"; state.sel=D.panels.filter(s=>s.grp[0]==="h").map(s=>s.id); } /* 第一次打開先顯示心臟，之後記住上次選擇 */ render();
@@ -794,6 +795,7 @@ Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.jso
 .pwa-share{bottom:calc(76px + env(safe-area-inset-bottom));background:#b9263f}
 .pwa-share:focus-visible{outline-color:#b9263f}
 @media print{.pwa-reload{display:none!important}}
+.orgs{background:color-mix(in srgb,var(--ink) 9%,var(--head,var(--panel)))}html:not(.dk) .big a.nh{background:var(--panel)}html:not(.dk) .tbtn,html:not(.dk) header input[type=text],html:not(.dk) header .seg,html:not(.dk) header select{background:var(--panel)}
 </style>
 <button class="pwa-reload pwa-share" id="pwaShare" type="button" title="分享" aria-label="分享此畫面"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
 <button class="pwa-reload" id="pwaReload" type="button" title="重新整理" aria-label="重新整理"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
