@@ -1,0 +1,18 @@
+{
+ "heart": {
+  "files": [
+   "content_heart.py"
+  ],
+  "chapters": [
+   "cv"
+  ]
+ },
+ "lung": {
+  "files": [
+   "content_lung.py"
+  ],
+  "chapters": [
+   "ch"
+  ]
+ }
+}
