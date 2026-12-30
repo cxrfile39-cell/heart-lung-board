@@ -17,6 +17,7 @@
 - `seen.json` 是已評估過的連結，避免每週更新重複處理。
 
 - 兩本筆記以放射科為主：章節順序為「先看這裡」→ 放射（hr-、lr- 開頭）→ 內科 → 外科；「先看這裡」的 Imaging 表放在臨床表之前。
+- 每週更新時，影像相關的候選先評估、先收錄（ACR 適用性準則、Lung-RADS／CAD-RADS／PE-RADS、SCCT、SCMR、ASE、ASNC、ESCR、Fleischner、ESTI、STR、CIRSE／SIR 等），再處理內外科。臨床指引若含影像建議，寫進對應的 hr-／lr- 章節。
 
 更新紀錄：2026-12-31 建立；同日改版頁首。
 
