@@ -10,7 +10,7 @@ const GAP = KEY ? 120 : 400;              // 有 key 每秒 10 次，沒有 key 
 
 // 與 index.html 的 loadFeed() 相同的查詢邏輯
 const GUIDE = '(guideline[pt] OR practice guideline[pt] OR consensus[ti] OR "appropriateness criteria"[ti] OR recommendation*[ti] OR "reporting and data system"[ti] OR statement[ti])';
-const IMG = '(heart[tiab] OR cardiac[tiab] OR cardio*[tiab] OR coronary[tiab] OR aort*[tiab] OR valv*[tiab] OR atrial[tiab] OR ventricular[tiab] OR myocard*[tiab] OR hypertension[tiab] OR lung[tiab] OR pulmonary[tiab] OR thora*[tiab] OR respiratory[tiab] OR pleur*[tiab] OR chest[tiab] OR airway*[tiab] OR asthma[tiab] OR COPD[tiab] OR pneumonia[tiab] OR tuberculosis[tiab] OR sleep[tiab] OR bronch*[tiab] OR mediastin*[tiab] OR thym*[tiab])';   // 心肺限定詞
+const IMG = '(heart[tiab] OR cardiac[tiab] OR cardio*[tiab] OR coronary[tiab] OR aort*[tiab] OR valv*[tiab] OR atrial[tiab] OR ventricular[tiab] OR myocard*[tiab] OR hypertension[tiab] OR lung[tiab] OR pulmonary[tiab] OR thora*[tiab] OR respiratory[tiab] OR pleur*[tiab] OR chest[tiab] OR airway*[tiab] OR asthma[tiab] OR COPD[tiab] OR pneumonia[tiab] OR tuberculosis[tiab] OR sleep[tiab] OR bronch*[tiab] OR mediastin*[tiab] OR thym*[tiab] OR esophag*[tiab] OR oesophag*[tiab])';   // 心肺限定詞
 const EX = '(review[pt] OR meta-analysis[pt] OR systematic review[pt] OR guideline[pt] OR practice guideline[pt] OR consensus statement[pt] OR editorial[pt] OR comment[pt] OR letter[pt])';
 const jq = arr => "(" + arr.map(j => `"${j}"[ta]`).join(" OR ") + ")";
 

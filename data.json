@@ -2131,6 +2131,70 @@
    ]
   },
   {
+   "id": "eso",
+   "grp": "lsurg",
+   "name": "Esophageal Cancer 食道癌",
+   "q": "(\"esophageal cancer\"[tiab] OR \"oesophageal cancer\"[tiab] OR \"esophageal carcinoma\"[tiab] OR \"oesophageal carcinoma\"[tiab] OR \"esophageal squamous\"[tiab] OR \"oesophageal squamous\"[tiab] OR \"esophageal adenocarcinoma\"[tiab] OR \"oesophageal adenocarcinoma\"[tiab] OR esophagectomy[tiab] OR oesophagectomy[tiab] OR \"esophagogastric junction\"[ti])",
+   "j": [
+    "Ann Surg",
+    "J Clin Oncol",
+    "Lancet Oncol",
+    "Ann Thorac Surg",
+    "Dis Esophagus",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ESMO · Ann Oncol",
+     "t": "Gastric and oesophageal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42880714/",
+     "p": "胃癌與食道癌的診斷、治療與追蹤指引。PubMed 未提供摘要，內容請看原文。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "ISDE · Dis Esophagus",
+     "t": "ISDE guidelines on the management of cT2N0 esophageal cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41785274/",
+     "p": "cT2N0 食道癌：條件式建議術前治療後手術，優於直接手術；分期不確定性高，僅少數極低風險或無法接受術前治療者可直接手術。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Guideline",
+     "o": "SEOM-GEMCAD-TTD · Clin Transl Oncol",
+     "t": "SEOM-GEMCAD-TTD clinical guideline for the diagnosis and treatment of esophageal cancer (update 2025)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41784706/",
+     "p": "西班牙 2025 更新：鱗狀細胞癌與腺癌分開治療。局部晚期腺癌首選圍術期 FLOT，鱗癌為術前化放療；術前化放療後仍有殘餘腫瘤者輔助 nivolumab。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Consensus",
+     "o": "AATS · J Thorac Cardiovasc Surg",
+     "t": "The 2025 American Association for Thoracic Surgery (AATS) expert consensus document: Surgical management of esophageal and gastroesophageal junction cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40328426/",
+     "p": "食道與食道胃接合部癌手術共識，23 項建議：早期腺癌、局部晚期腺癌與鱗狀細胞癌的手術角色。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "RCT",
+     "o": "ESOPEC · N Engl J Med",
+     "t": "Perioperative Chemotherapy or Preoperative Chemoradiotherapy in Esophageal Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39842010/",
+     "p": "可切除食道腺癌：圍術期 FLOT 的 3 年總存活 57.4%，術前化放療 50.7%（HR 0.70）。"
+    }
+   ]
+  },
+  {
    "id": "thym",
    "grp": "lsurg",
    "name": "Mediastinal & Thymic Tumors 縱膈與胸腺腫瘤",

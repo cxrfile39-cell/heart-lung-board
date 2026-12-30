@@ -362,7 +362,7 @@ header:not(.ctl) .ctrl{display:none}
 <footer><h3>搜尋邏輯說明</h3><ul>
 <li><b>💊 健保給付</b>：從「健保藥品給付規定 每日追蹤」網站即時讀取，分心臟、肺臟篩出相關條文與近一年異動；各面板的「查詢連結」也有對應連結。非官方整理，請以健保署公告原文為準。</li>
 <li><b>心臟／肺臟</b>：先按上方「心臟」或「肺臟」，再選內科、外科或放射；例如「心臟」加「心臟外科」，選單就只列那 8 個主題。第一次打開先顯示心臟，之後會記住你上次的選擇。要跨部分自行組合，先按「全部」。</li><li><b>肺栓塞與肺高壓</b>放在肺臟區，心臟內科的「查詢連結」有捷徑。</li>
-<li><b>重點指引</b>：每週一 08:23（台北時間）由 Claude 自動搜尋近兩週新發布的 guideline、consensus、學會聲明、影像報告系統（CAD-RADS、Lung-RADS 等）與重要試驗（ESC、AHA/ACC、EACTS、STS、AATS、SCCT、SCMR、ASE、ATS、ERS、CHEST、GOLD、GINA、ESTS、IASLC、Fleischner、ACR、台灣各學會等）；第一批另收錄 2025–2026 年的重要指引與較早的關鍵試驗。每條須在 PubMed 查到文章編號並核對標題，或有 DOI／學會官網，查不到不收；一句重點依 PubMed 摘要撰寫，沒有摘要的會註明。面板預設顯示近一個月（31 天）內整理的所有項目，本週新加的標示「本週新增」；按 ☆ 收藏的項目超過一個月也會一直留著（存在你的瀏覽器）。更早的月份可用上方「範圍」選單切換查看（保留最近 12 週）。</li>
+<li><b>重點指引</b>：每週一 08:23（台北時間）由 Claude 自動搜尋近兩週新發布的 guideline、consensus、學會聲明、影像報告系統（CAD-RADS、Lung-RADS 等）與重要試驗（ESC、AHA/ACC、EACTS、STS、AATS、SCCT、SCMR、ASE、ATS、ERS、CHEST、GOLD、GINA、ESTS、IASLC、ISDE、ESMO、Fleischner、ACR、台灣各學會等）；第一批另收錄 2025–2026 年的重要指引與較早的關鍵試驗。每條須在 PubMed 查到文章編號並核對標題，或有 DOI／學會官網，查不到不收；一句重點依 PubMed 摘要撰寫，沒有摘要的會註明。面板預設顯示近一個月（31 天）內整理的所有項目，本週新加的標示「本週新增」；按 ☆ 收藏的項目超過一個月也會一直留著（存在你的瀏覽器）。更早的月份可用上方「範圍」選單切換查看（保留最近 12 週）。</li>
 <li><b>最新文章</b>：每天 05:17（台北時間）由 GitHub Actions 以 NCBI API key 向 PubMed 查詢並存成 feed.json，網頁直接讀取（網頁本身不含 key）；分四區各取最新 10 篇，依發表日期排序：
 <br>· Consensus / Guideline：主題關鍵字 + 心肺限定詞 + 文獻類型為 guideline／practice guideline／consensus statement，或標題含 consensus、recommendation、appropriateness criteria、reporting and data system、statement；不限期刊。
 <br>· Meta-analysis：主題關鍵字 + 心肺限定詞 + 文獻類型為 meta-analysis 或 systematic review；不限期刊。
@@ -373,7 +373,7 @@ header:not(.ctl) .ctrl{display:none}
 <li><b>期間</b>：7d／30d／90d／365d／all 以 PubMed 收錄日期（Entrez date）篩選，影響「最新文章」與「查詢連結」，不影響「重點指引」。</li>
 <li><b>查詢連結</b>：三個按鈕用相同條件在 PubMed 網站開啟完整結果（最新期刊文章、新指引／共識、最新 review），另有單一期刊最新文章捷徑。</li>
 <li><b>IF</b>：期刊的 Clarivate Journal Impact Factor，優先採用 JCR 2026 年版公布的 2025 IF，數值取自期刊、出版社或學會官方公告（如 NEJM、Nature、Springer、Elsevier、ASCO、ESMO、RSNA、ESR、ACC、ESC、CHEST、IASLC），或圖書館整理的 JCR 2026 年版清單；非 2025 年的數值在括號註明年份。重點指引依刊登期刊標示，最新文章依 PubMed 期刊名比對；名單內沒有的期刊不標示。「無 IF」表示期刊未被 JCR 收錄；查不到可靠官方數值者不標示。</li>
-<li><b>心肺限定詞</b>：標題或摘要含 heart、cardiac、coronary、lung、pulmonary、respiratory、thorac* 等字。自訂主題也會加上這個條件。</li>
+<li><b>心肺限定詞</b>：標題或摘要含 heart、cardiac、coronary、lung、pulmonary、respiratory、thorac*、esophag* 等字。自訂主題也會加上這個條件。</li>
 <li><b>主題關鍵字</b>：每個面板有預設關鍵字（例如肺栓塞為 pulmonary embolism、venous thromboembolism、CTEPH）；點「查詢連結」裡的按鈕，可在 PubMed 搜尋框看到完整條件。</li>
 <li><b>文章類別標籤</b>：依 PubMed 的 Publication Type 判定，優先順序 Guideline → Consensus → Meta-analysis → Systematic Review → RCT → Clinical Trial → Review → Case Report → Commentary → Original；只標為一般期刊文章、但標題含 consensus、recommendations、practice parameter、position statement 者改標 Consensus。非 PubMed 文章（RADS、學會官網、FDA 通報）由人工判定。</li>
 <li><b>四區分組</b>：Original 區含 Original、RCT、Clinical Trial、Case Report、Commentary、News；Review 區為 Review；Meta-analysis 區含 Meta-analysis、Systematic Review；Consensus / Guideline 區含 Guideline、Consensus、RADS、Statement、FDA 通報。每區先顯示 2 篇與篇數，點擊展開。</li>
@@ -443,7 +443,7 @@ function blocksHTML(pid,items,kOf,row){
 
 const PM = t => "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(t) + "&sort=date";
 const GUIDE = '(guideline[pt] OR practice guideline[pt] OR consensus[ti] OR "appropriateness criteria"[ti] OR recommendation*[ti] OR "reporting and data system"[ti] OR statement[ti])';
-const IMG = '(heart[tiab] OR cardiac[tiab] OR cardio*[tiab] OR coronary[tiab] OR aort*[tiab] OR valv*[tiab] OR atrial[tiab] OR ventricular[tiab] OR myocard*[tiab] OR hypertension[tiab] OR lung[tiab] OR pulmonary[tiab] OR thora*[tiab] OR respiratory[tiab] OR pleur*[tiab] OR chest[tiab] OR airway*[tiab] OR asthma[tiab] OR COPD[tiab] OR pneumonia[tiab] OR tuberculosis[tiab] OR sleep[tiab] OR bronch*[tiab] OR mediastin*[tiab] OR thym*[tiab])';   // 心肺限定詞
+const IMG = '(heart[tiab] OR cardiac[tiab] OR cardio*[tiab] OR coronary[tiab] OR aort*[tiab] OR valv*[tiab] OR atrial[tiab] OR ventricular[tiab] OR myocard*[tiab] OR hypertension[tiab] OR lung[tiab] OR pulmonary[tiab] OR thora*[tiab] OR respiratory[tiab] OR pleur*[tiab] OR chest[tiab] OR airway*[tiab] OR asthma[tiab] OR COPD[tiab] OR pneumonia[tiab] OR tuberculosis[tiab] OR sleep[tiab] OR bronch*[tiab] OR mediastin*[tiab] OR thym*[tiab] OR esophag*[tiab] OR oesophag*[tiab])';   // 心肺限定詞
 const EU = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
 let AB = null;   // abstracts.json：PMID → 摘要（首頁顯示後才在背景載入）
 const absHTML = id => { const t = AB && AB[id]; if(!t) return "";
@@ -604,7 +604,7 @@ function readHash(){
 }
 
 /* 科別選單：每部分一張卡片，兩欄勾選清單；選單用短名，完整名稱在提示與面板標題。同一部分有兩個以上 par 時加小標 */
-const SHORT={"acs":"急性冠心症","ccs":"慢性冠心病","hf":"心衰竭","af":"心房顫動","vt":"心律與裝置","valve":"瓣膜與心內膜炎","htn":"高血壓血脂","myoperi":"心肌心包炎","cabg":"冠脈繞道","avr":"主動脈瓣","mvtv":"二、三尖瓣","aorta":"主動脈疾病","htx":"移植與 LVAD","mcs":"ECMO 循環輔助","achd":"先天性心臟病","cperi":"圍術期照護","ccta":"冠脈 CT","cac":"鈣化與斑塊","cmr":"心臟 MRI","cmp":"心肌病變影像","vct":"瓣膜影像","aoct":"主動脈影像","nuc":"核醫與 PET","echo":"超音波與 AI","asthma":"氣喘","copd":"COPD","ild":"間質性肺病","cap":"肺炎支擴","tb":"結核與 NTM","pe":"肺栓塞肺高壓","lcmed":"肺癌藥物","rf":"呼吸衰竭睡眠","elc":"早期肺癌","adj":"輔助治療","medi":"縱膈分期","thym":"胸腺縱膈","pleura":"氣胸與膿胸","wall":"胸壁與氣道","ltx":"肺移植減容","tperi":"圍術期 ERAS","ldct":"肺癌篩檢","nodule":"肺結節","stage":"分期與 PET","ildct":"ILD 影像","infct":"感染影像","pect":"肺血管影像","biopsy":"切片與消融","rtai":"放療與 AI"};
+const SHORT={"acs":"急性冠心症","ccs":"慢性冠心病","hf":"心衰竭","af":"心房顫動","vt":"心律與裝置","valve":"瓣膜與心內膜炎","htn":"高血壓血脂","myoperi":"心肌心包炎","cabg":"冠脈繞道","avr":"主動脈瓣","mvtv":"二、三尖瓣","aorta":"主動脈疾病","htx":"移植與 LVAD","mcs":"ECMO 循環輔助","achd":"先天性心臟病","cperi":"圍術期照護","ccta":"冠脈 CT","cac":"鈣化與斑塊","cmr":"心臟 MRI","cmp":"心肌病變影像","vct":"瓣膜影像","aoct":"主動脈影像","nuc":"核醫與 PET","echo":"超音波與 AI","asthma":"氣喘","copd":"COPD","ild":"間質性肺病","cap":"肺炎支擴","tb":"結核與 NTM","pe":"肺栓塞肺高壓","lcmed":"肺癌藥物","rf":"呼吸衰竭睡眠","elc":"早期肺癌","adj":"輔助治療","medi":"縱膈分期","eso":"食道癌","thym":"胸腺縱膈","pleura":"氣胸與膿胸","wall":"胸壁與氣道","ltx":"肺移植減容","tperi":"圍術期 ERAS","ldct":"肺癌篩檢","nodule":"肺結節","stage":"分期與 PET","ildct":"ILD 影像","infct":"感染影像","pect":"肺血管影像","biopsy":"切片與消融","rtai":"放療與 AI"};
 const pickBtn = s => {const on=state.sel.includes(s.id); return `<button class="pk${on?' on':''}" data-id="${s.id}" aria-pressed="${on}" title="${esc(s.name)}"><i aria-hidden="true"></i><span>${esc(SHORT[s.id]||s.name)}</span></button>`;};
 /* 兩層選單：器官（h 心臟、l 肺臟、all）→ 科別（hmed、hsurg、hrad、lmed、lsurg、lrad）；科別代號第一個字母就是器官 */
 const ORG={h:"心臟",l:"肺臟"};
@@ -647,10 +647,10 @@ const LINKS={
   hsurg:[["STS","https://www.sts.org/"],["EACTS","https://www.eacts.org/"],["AATS","https://www.aats.org/"]],
   hrad:[["SCCT","https://scct.org/"],["SCMR","https://scmr.org/"],["ACR Appropriateness Criteria","https://acsearch.acr.org/list"],["放射科指引面板","https://cxrfile39-cell.github.io/radiology-board/"]],
   lmed:[["GOLD","https://goldcopd.org/"],["GINA","https://ginasthma.org/"],["ATS","https://www.thoracic.org/"],["ERS","https://www.ersnet.org/"],["血液腫瘤每週期刊","https://cxrfile39-cell.github.io/hemaonco/"]],
-  lsurg:[["ESTS","https://www.ests.org/"],["STS","https://www.sts.org/"],["AATS","https://www.aats.org/"],["IASLC","https://www.iaslc.org/"]],
+  lsurg:[["ESTS","https://www.ests.org/"],["STS","https://www.sts.org/"],["AATS","https://www.aats.org/"],["IASLC","https://www.iaslc.org/"],["ISDE 食道疾病","https://isde.net/"]],
   lrad:[["Fleischner Society","https://fleischnersociety.org/"],["ESTI","https://www.myesti.org/"],["ACR Appropriateness Criteria","https://acsearch.acr.org/list"],["放射科指引面板","https://cxrfile39-cell.github.io/radiology-board/"]]};
 /* 面板 → 健保給付頁的對應段落（nhi.html 的分類代號） */
-const NHI={acs:["h-thr","抗血小板與抗凝血"],ccs:["h-thr","抗血小板與抗凝血"],hf:["h-hf","心衰竭與心肌病變用藥"],af:["h-thr","口服抗凝血劑"],vt:["h-hf","心衰竭與抗心律不整藥"],htn:["h-lip","降血脂藥物"],htx:["h-tx","移植用藥"],asthma:["l-air","氣喘生物製劑與吸入劑"],copd:["l-air","吸入劑與生物製劑"],ild:["l-ild","抗肺纖維化藥物"],cap:["l-inf","抗感染藥物"],tb:["l-inf","結核用藥"],pe:["l-ph","肺動脈高壓用藥"],lcmed:["l-onc","肺癌用藥"],adj:["l-onc","肺癌用藥"],pleura:["l-onc","肺癌與間皮瘤用藥"],ltx:["h-tx","移植用藥"]};
+const NHI={acs:["h-thr","抗血小板與抗凝血"],ccs:["h-thr","抗血小板與抗凝血"],hf:["h-hf","心衰竭與心肌病變用藥"],af:["h-thr","口服抗凝血劑"],vt:["h-hf","心衰竭與抗心律不整藥"],htn:["h-lip","降血脂藥物"],htx:["h-tx","移植用藥"],asthma:["l-air","氣喘生物製劑與吸入劑"],copd:["l-air","吸入劑與生物製劑"],ild:["l-ild","抗肺纖維化藥物"],cap:["l-inf","抗感染藥物"],tb:["l-inf","結核用藥"],pe:["l-ph","肺動脈高壓用藥"],lcmed:["l-onc","肺癌用藥"],adj:["l-onc","肺癌用藥"],eso:["l-onc","食道癌用藥"],pleura:["l-onc","肺癌與間皮瘤用藥"],ltx:["h-tx","移植用藥"]};
 function linksHTML(s){
   const latest = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))}${winQ()}`), guide = PM(`${s.q} AND ${IMG} AND ${GUIDE}${winQ()}`), rev = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))} AND review[pt]${winQ()}`);
   const w = state.win ? `近 ${state.win} 天` : "不限期間";

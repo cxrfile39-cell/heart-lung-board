@@ -11,7 +11,8 @@ chap("l-new", "先看這裡 What changed in 2025–2026", "Changes most likely t
    ["ILD names", "ERS/ATS 2025: adds BIP; DIP is now alveolar macrophage pneumonia"],
    ["Pulmonary embolism", "PE-RADS v2026 and an ESC–Fleischner consensus on CTPA reporting"],
    ["Lung cancer TNM", "Ninth edition: N2a/N2b and M1c1/M1c2"],
-   ["Biopsy", "Navigational bronchoscopy matches needle biopsy with less pneumothorax"]], "W_lr26 W_lr26b 40387336 40774805 41742658 42479001 40459417 37866624 38447919 40387025"),
+   ["Biopsy", "Navigational bronchoscopy matches needle biopsy with less pneumothorax"],
+   ["Esophageal cancer", "Neither CT, PET/CT nor EUS reliably confirms complete response; MRI is emerging"]], "40282527 W_lr26 W_lr26b 40387336 40774805 41742658 42479001 40459417 37866624 38447919 40387025"),
  ]),
  ("Clinical: medicine and surgery", [
   T(["Topic", "What is new"], [
@@ -24,9 +25,10 @@ chap("l-new", "先看這裡 What changed in 2025–2026", "Changes most likely t
    ["Pneumonia", "ATS and IDSA disagree on antibiotics when a virus is found"],
    ["TB", "4-month rifapentine–moxifloxacin regimen; all-oral regimens for resistant TB"],
    ["Early lung cancer", "Sublobar resection accepted for selected tumors ≤2 cm; 5-year survival gain with neoadjuvant or perioperative immunotherapy"],
+   ["Esophageal cancer", "Perioperative FLOT is preferred for locally advanced adenocarcinoma; neoadjuvant therapy is favored for cT2N0"],
    ["Staging", "TNM ninth edition: N2a and N2b"],
    ["Nodule biopsy", "Navigational bronchoscopy matches needle biopsy with less pneumothorax"]],
-   "42974958 41806208 W_pe 43186684 41910345 42678032 42705705 42371750 40774805 40387336 41340493 40693952 35461558 36780674 40454642 42628840 37866624 40387025"),
+   "39842010 39986705 41785274 42974958 41806208 W_pe 43186684 41910345 42678032 42705705 42371750 40774805 40387336 41340493 40693952 35461558 36780674 40454642 42628840 37866624 40387025"),
  ]),
 ])
 
@@ -382,6 +384,55 @@ chap("lr-med", "胸腔放射｜縱膈與胸腺 Mediastinum and thymus", "", [
  ]),
 ])
 
+chap("lr-eso", "胸腔放射｜食道癌影像 Esophageal cancer imaging", "", [
+ ("T and N category (AJCC/UICC eighth edition)", [
+  T(["Category", "Definition"], [
+   ["T1a", "Lamina propria or muscularis mucosae"],
+   ["T1b", "Submucosa"],
+   ["T2", "Muscularis propria"],
+   ["T3", "Adventitia"],
+   ["T4a", "Pleura, pericardium, azygos vein, diaphragm or peritoneum"],
+   ["T4b", "Other structures such as aorta, vertebral body or airway"],
+   ["N1 / N2 / N3", "1–2 / 3–6 / ≥7 regional nodes"]], "35671095"),
+  ("T4a organs are resectable; T4b organs are unresectable.", "40282527"),
+  ("Junction tumors: Siewert 1 and 2 are staged as esophageal cancer, Siewert 3 (epicenter 2–5 cm into the stomach) as gastric cancer.", "35671095"),
+  ("Lymphatic drainage runs both ways along the esophagus, so nodes and satellite nodules can appear anywhere along its length.", "35671095"),
+ ]),
+ ("Which test for which question", [
+  T(["Test", "Strength", "Limit"], [
+   ["EUS", "T1a vs T1b; nodes 80% sensitive, 70% specific; allows FNA", "Impassable stricture in 20–30%"],
+   ["CT", "Aortic and airway invasion, distant spread", "Cannot show wall layers; nodes 50% sensitive, 83% specific (1 cm short axis)"],
+   ["FDG PET/CT", "Distant metastases: 71% sensitive vs 52% for CT", "Nodes beside the tumor: 57% sensitive, 85% specific"],
+   ["MRI", "T2 or less vs T3 or more: 86% sensitive, 86% specific", "Nodes 71% sensitive, 72% specific"]], "35671095 33145093 33787334"),
+  ("CT signs: fat infiltration around the esophagus suggests T3; loss of the fat plane with a mediastinal structure suggests T4.", "33145093"),
+  ("Pitfall: fat planes are also lost after surgery or radiotherapy and in cachexia.", "33145093"),
+  ("CT is close to 100% sensitive for aortic or airway invasion, but specificity is only 52–97%.", "33145093"),
+  ("Add bronchoscopy for upper thoracic tumors. For distal adenocarcinoma that is cT3–4 or node-positive, add laparoscopy with peritoneal cytology (SEOM 2025).", "41784706 | 41784706"),
+  ("cT2N0 is often wrong: upstaging after resection ranged from 21.4% to 63.4% across studies.", "41785274"),
+ ]),
+ ("MRI technique", [
+  ("T2-weighted imaging separates the wall layers and shows fat invasion (T3). Do not use fat saturation routinely, because it hides fat infiltration.", "40282527 | 40282527"),
+  ("Diffusion b-values used in studies: 600–1000.", "40282527"),
+  ("Protocols take about 30 minutes. Motion from breathing, heart and aorta is the main problem.", "40282527 | 35671095"),
+ ]),
+ ("After neoadjuvant therapy", [
+  ("Main purpose of restaging: exclude progression. Up to 10% of patients develop metastases during neoadjuvant chemotherapy.", "35671095 | 35671095"),
+  T(["Test", "Sensitivity for complete response", "Specificity"], [
+   ["CT", "35%", "83%"], ["FDG PET/CT", "62%", "73%"], ["EUS", "1%", "99%"]], "40282527", "Pooled values: none is reliable alone"),
+  ("Inflammation and fibrosis look like residual tumor on EUS.", "35671095"),
+  ("PET/CT plus diffusion MRI is more accurate than PET/CT alone for primary tumor response.", "40282527"),
+ ]),
+ ("After esophagectomy", [
+  ("Ivor Lewis: the most serious complications are anastomotic leak, conduit necrosis and pleuropulmonary complications. CT with oral contrast is preferred, but its sensitivity for leak is limited; combine it with early endoscopy.", "34654670 | 34654670"),
+  T(["CT scoring for leak", "Findings", "Performance"], [
+   ["Ivor Lewis (chest anastomosis)", "Extraluminal oral contrast; air at the anastomosis; fluid at the anastomosis; pneumothorax; loculated effusion", "≥3 of 5: PPV 83.3%; <3: NPV 84.4%"],
+   ["Cervical anastomosis", "Mediastinal air; mediastinal fluid; wall discontinuity; fistula", "80% sensitive, 84% specific"]], "33447407 28357496"),
+  ("A normal early esophagram does not exclude a leak: 27 of 55 leaks were missed at first (sensitivity 51%).", "35618049"),
+  ("Recurrence at the anastomosis (7–12%): nodular or concentric wall thickening.", "35671095"),
+  ("FDG PET/CT is the most sensitive test for recurrence (89–100%), but local inflammation causes false positives. Confirm with endoscopy.", "35671095 | 35671095"),
+ ]),
+])
+
 chap("lr-pl", "胸腔放射｜肋膜與胸部外傷 Pleura and chest trauma", "", [
  ("Pleural effusion and infection", [
   ("About 175 mL of fluid blunts the costophrenic angle on a PA radiograph; the lateral view shows less.", "38482187"),
@@ -667,6 +718,66 @@ chap("ls-lung", "胸外｜肺癌手術與輔助治療 Lung cancer surgery and pe
   ("Systematic EBUS finds nodal disease missed by PET in 8.6%, about 1 in 12 patients.", "43194618"),
   ("EORTC resectability: single-station N2 is mostly resectable; multistation or bulky N2 is mostly not; invasive N2 and N3 are not.", "41895314"),
   ("AATS published 13 statements on N2 disease and a revised early-stage consensus in 2026.", "42081972 42790620"),
+ ]),
+])
+
+chap("ls-eso", "胸外｜食道癌手術與綜合治療 Esophageal cancer surgery and multimodality therapy", "Approvals and NHI coverage differ from trial populations", [
+ ("First-choice treatment by stage", [
+  T(["Stage", "Adenocarcinoma", "Squamous cell carcinoma"], [
+   ["T1a, low risk", "Endoscopic resection", "Endoscopic resection"],
+   ["T1b", "sm1 low risk: endoscopic; sm2–3 or high risk: surgery", "Surgery"],
+   ["cT2N0", "Neoadjuvant therapy, then surgery (ISDE, conditional)", "Same"],
+   ["Locally advanced", "Perioperative FLOT + surgery", "Neoadjuvant chemoradiotherapy + surgery"],
+   ["Cervical esophagus", "Definitive chemoradiotherapy", "Definitive chemoradiotherapy"]], "41784706 41785274", "SEOM-GEMCAD-TTD 2025 unless stated"),
+  ("High-risk features include vascular invasion, ulceration, grade 3 and a positive margin.", "41784706"),
+  ("ISDE exceptions for cT2N0: primary surgery only if the tumor is small, well differentiated, without lymphovascular invasion and confidently staged.", "41785274"),
+  ("ESMO 2025 also prefers perioperative FLOT for locally advanced adenocarcinoma. Neoadjuvant chemoradiotherapy may be considered if FLOT is unsuitable.", "39986705 | 39986705"),
+ ]),
+ ("Key neoadjuvant and perioperative trials", [
+  T(["Trial", "Comparison", "Overall survival"], [
+   ["CROSS, both histologies", "CRT + surgery vs surgery", "10-y 38% vs 25%; HR 0.70"],
+   ["NEOCRTEC5010, SCC", "CRT + surgery vs surgery", "5-y 59.9% vs 49.1%; HR 0.74"],
+   ["ESOPEC, adenocarcinoma", "FLOT vs CRT","3-y 57.4% vs 50.7%; HR 0.70"],
+   ["JCOG1109 NExT, SCC", "DCF vs CF","3-y 72.1% vs 62.6%; HR 0.68"],
+   ["MATTERHORN, gastric and junction", "FLOT ± durvalumab", "HR 0.78 with durvalumab"]], "33891478 34160577 39842010 38876133 42716074", "CRT: chemoradiotherapy. CF: cisplatin–fluorouracil. DCF: CF plus docetaxel"),
+  ("CROSS regimen: weekly carboplatin–paclitaxel for five cycles with 41.4 Gy in 23 fractions.", "33891478"),
+  ("ESOPEC: FLOT cut distant recurrence (3-year 31.5% vs 47.2%); locoregional recurrence was similar.", "40632972"),
+  ("NExT: adding radiotherapy to cisplatin–fluorouracil did not significantly improve survival (3-year 68.3% vs 62.6%). The triplet caused more febrile neutropenia (16% vs 1%).", "38876133 | 38876133"),
+  ("ESCORT-NEO, SCC: camrelizumab plus chemotherapy raised pathologic complete response to 28.0% and 15.4%, vs 4.7% with chemotherapy. Event-free survival was not yet mature.", "38956195 | 38956195"),
+ ]),
+ ("Residual tumor, complete response and unresectable disease", [
+  ("CheckMate 577: residual tumor after chemoradiotherapy and resection. Adjuvant nivolumab for up to 1 year doubled median disease-free survival (22.4 vs 11.0 months; HR 0.69).", "33789008 | 33789008"),
+  ("A matched Dutch cohort found better 2-year survival with adjuvant nivolumab (66.8% vs 58.8%); this is observational.", "40985858"),
+  ("SANO: with clinical complete response after chemoradiotherapy, active surveillance was non-inferior to surgery at 2 years (survival 74% vs 71%). Longer follow-up is still needed.", "40112851 | 40112851"),
+  ("After definitive chemoradiotherapy without surgery: endoscopy, biopsy and PET/CT every 3 months; salvage surgery is for selected patients (SEOM 2025).", "41784706"),
+  ("Definitive chemoradiotherapy dose for SCC: a phase 3 trial supports 50 Gy, not routine escalation to 60 Gy.", "42442129"),
+  ("SKYSCRAPER-07, unresectable SCC after definitive chemoradiotherapy: the primary endpoint was not met with atezolizumab plus tiragolumab. Atezolizumab alone vs placebo gave OS HR 0.69 (descriptive).", "42628839 | 42628839"),
+ ]),
+ ("First-line therapy for advanced SCC", [
+  T(["Trial", "Regimen vs chemotherapy", "Overall survival"], [
+   ["CheckMate 648, 5 years", "Nivolumab + chemotherapy", "HR 0.77 all; 0.62 if PD-L1 ≥1%"],
+   ["CheckMate 648, 5 years", "Nivolumab + ipilimumab", "HR 0.77 all; 0.62 if PD-L1 ≥1%"],
+   ["KEYNOTE-590, SCC subgroup", "Pembrolizumab + chemotherapy", "12.6 vs 9.8 mo; HR 0.72"],
+   ["SKYSCRAPER-08", "Tiragolumab + atezolizumab + chemotherapy", "15.7 vs 11.1 mo; HR 0.70"]], "42575473 34454674 41449142"),
+  ("KEYNOTE-590: the gain was largest in SCC with PD-L1 CPS ≥10 (13.9 vs 8.8 months; HR 0.57).", "34454674"),
+  ("ESMO 2025: tislelizumab plus chemotherapy is also a first-line option when PD-L1 TAP is ≥5%. After platinum–fluoropyrimidine, tislelizumab or nivolumab alone is recommended.", "39986705 | 39986705"),
+ ]),
+ ("Operation", [
+  ("Ivor Lewis (chest anastomosis) suits middle and distal tumors. McKeown (cervical anastomosis) suits upper thoracic tumors.", "41784706 | 41784706"),
+  T(["Trial", "Comparison", "Result"], [
+   ["MIRO", "Hybrid vs open", "Major complications 36% vs 64%; major pulmonary 18% vs 30%"],
+   ["ROBOT", "Robotic vs open", "Surgery-related complications 59% vs 80%"],
+   ["RAMIE, SCC", "Robotic vs thoracoscopic", "5-y OS 69.4% vs 56.2%; non-inferior"],
+   ["Robotic vs MIE, adenocarcinoma", "Robotic vs conventional minimally invasive", "Median 36 vs 32 nodes; similar complications"]], "30625052 30308612 41932350 42814447"),
+  ("ICG fluorescence to check conduit perfusion was linked to fewer leaks and less graft necrosis (OR 0.30).", "31080655"),
+  ("Pyloroplasty: pneumonia or leak needing surgery within 30 days was 18% with vs 27% without; the trial stopped early.", "41413794"),
+ ]),
+ ("Recovery and palliation", [
+  ("After McKeown minimally invasive surgery, oral feeding from day 1 was non-inferior to day 7 for complications (30.0% vs 32.9%).", "28549015"),
+  ("Pain control: paravertebral block was not superior to epidural for recovery on day 3. Epidural needed more vasopressor support on day 1 (38.3% vs 13.3%).", "39360422 | 39360422"),
+  ("Malignant dysphagia: partially or fully covered metal stents are recommended; brachytherapy is a valid alternative when longer survival is expected (ESGE 2021).", "33930932"),
+  ("ESGE advises against stenting as a bridge to surgery or before chemoradiotherapy. A feeding tube is preferable.", "33930932 | 33930932"),
+  ("Malignant fistula to the airway: seal with an esophageal metal stent (ESGE).", "33930932"),
  ]),
 ])
 
