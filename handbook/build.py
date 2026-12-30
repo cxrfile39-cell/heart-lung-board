@@ -22,8 +22,8 @@ for k, v in json.loads((D / "web_refs.json").read_text("utf-8")).items():
     R[k] = dict(v, lv="網頁")
 UPDATED = "2026-12-31"
 PAGES = {
- "heart": {"{{TITLE}}": "心臟重點筆記", "{{ORG}}": "heart", "{{PARTS}}": "心臟內科、心臟外科、心臟放射", "{{OTHER}}": "lung.html", "{{OTHERN}}": "🫁 肺臟重點筆記", "{{NHI}}": "../nhi.html#heart", "{{NHIN}}": "心臟用藥健保給付規定", "{{HINT}}": "TAVI、SGLT2、CAD-RADS、AF", "{{TC}}": "#ffe1e1"},
- "lung": {"{{TITLE}}": "肺臟重點筆記", "{{ORG}}": "lung", "{{PARTS}}": "胸腔內科、胸腔外科、胸腔放射", "{{OTHER}}": "heart.html", "{{OTHERN}}": "🫀 心臟重點筆記", "{{NHI}}": "../nhi.html#lung", "{{NHIN}}": "肺臟用藥健保給付規定", "{{HINT}}": "COPD、PE、Lung-RADS、EGFR", "{{TC}}": "#dcebff"},
+ "heart": {"{{TITLE}}": "心臟重點筆記", "{{ORG}}": "heart", "{{PARTS}}": "心臟內科、心臟外科、心臟放射", "{{OTHER}}": "lung.html", "{{OTHERN}}": "肺臟重點筆記", "{{NHI}}": "../nhi.html#heart", "{{NHIN}}": "心臟用藥健保給付規定", "{{HINT}}": "TAVI、SGLT2、CAD-RADS、AF", "{{TC}}": "#ffffff"},
+ "lung": {"{{TITLE}}": "肺臟重點筆記", "{{ORG}}": "lung", "{{PARTS}}": "胸腔內科、胸腔外科、胸腔放射", "{{OTHER}}": "heart.html", "{{OTHERN}}": "心臟重點筆記", "{{NHI}}": "../nhi.html#lung", "{{NHIN}}": "肺臟用藥健保給付規定", "{{HINT}}": "COPD、PE、Lung-RADS、EGFR", "{{TC}}": "#ffffff"},
 }
 USED = set()
 def make(key0, P):

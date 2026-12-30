@@ -8,7 +8,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="theme-color" content="#ffe3e3">
+<meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="心肺指引">
@@ -291,27 +291,67 @@ html:not(.dk) .panel{box-shadow:0 2px 10px -6px rgba(60,70,120,.22)}
 .pk:focus-visible,.ma:focus-visible{outline:2px solid var(--gc,var(--acc));outline-offset:1px}
 @media (min-width:701px) and (max-width:1099px){header.open #chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}.mt{grid-column:1/-1}.mg{padding:8px 6px 8px 8px}.pk{font-size:12.5px;padding:4px 5px;gap:5px}.pg{gap:3px 4px}.mg:only-child{grid-column:1/-1}.mg:only-child .pg{grid-template-columns:repeat(4,minmax(0,1fr))}.mg:only-child .pk{font-size:13.5px}}
 @media (min-width:1100px){.mg{padding:8px 6px 8px 8px}.pg{gap:3px 4px}.pk{font-size:13px;min-height:32px;padding:4px 5px;gap:6px}}
+
+/* 頁首：白底、單一深藍按鍵，紅藍只用在心臟／肺臟切換 */
+header{background:var(--panel)}
+.topband,html:not(.dk) .topband,html.dk .topband{background:none;margin:0;padding:0;align-items:center;gap:11px;flex-wrap:nowrap}
+.topband::after{display:none}
+.logo{width:44px;height:44px;border-radius:11px;flex:none}
+.topband h1,html:not(.dk) .topband h1{color:var(--ink);font-size:21px;font-weight:700;line-height:1.2;letter-spacing:.02em}
+.topband h1 .en{display:block;margin-top:2px;font-size:12.5px;font-weight:400;letter-spacing:0;color:var(--mut);white-space:nowrap}
+#themeBtn{flex:none;border-radius:999px;padding:6px 11px;font:inherit;font-size:12.5px;color:var(--mut);white-space:nowrap}
+.big{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.big a,.big a.hh,.big a.hl2,.big a.nh,html.dk .big a.hh,html.dk .big a.hl2,html.dk .big a.nh{grid-column:auto;background:#22314f;color:#fff;min-height:50px;font-size:15.5px;font-weight:600;gap:7px;border-radius:12px;padding:6px 4px}
+html.dk .big a.hh,html.dk .big a.hl2,html.dk .big a.nh{background:#2c3d60}
+.big svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;opacity:.85}
+.orgs{gap:0;margin-top:14px;padding:4px;border-radius:13px;background:color-mix(in srgb,var(--ink) 7%,var(--panel))}
+.orgs button{border:0;background:none;color:var(--mut);min-height:42px;border-radius:10px;font-weight:600}
+.orgs button.on{background:var(--gc,#5c606c);color:#fff;box-shadow:0 1px 4px rgba(20,30,60,.22)}
+.parts{margin-top:8px;gap:4px}
+.parts button{border:0;background:none;border-radius:10px;padding:8px 2px;font-size:14px;font-weight:500;color:var(--mut)}
+.parts button small{display:none}
+.parts button.on{background:color-mix(in srgb,var(--gc,var(--mut)) 12%,var(--panel));color:var(--gc,var(--ink));font-weight:700}
+.tgl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+#chipToggle,#ctlBtn{display:block;width:100%;margin:0;min-height:40px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;padding:6px 8px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ctlBtn:focus-visible,#chipToggle:focus-visible,#themeBtn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+header:not(.ctl) .ctrl{display:none}
+.ctrl{margin-top:12px;gap:12px 14px}
+.stat{display:flex;flex-wrap:wrap;gap:2px 12px;margin:10px 0 0;font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}
+.gsec::before{display:none}.gsec{font-family:inherit;font-size:13.5px;letter-spacing:.02em;text-transform:none}
+@media (max-width:700px){header{padding:14px 12px 12px}.parts button{font-size:14px}.topband{margin:0!important;padding:0!important}}
+@media (max-width:360px){.big svg{display:none}}
+@media (min-width:1100px){
+ .topband h1{font-size:19px}.topband h1 .en{font-size:11.5px}
+ #themeBtn{padding:5px 9px;font-size:12px}
+ .big a{flex-direction:column;gap:3px;font-size:14px!important;min-height:60px!important}
+ .tgl{display:none}
+ header:not(.ctl) .ctrl{display:flex}
+}
+.big{grid-template-columns:1.25fr 1.25fr 1fr}
+.big a.nh,html.dk .big a.nh{background:none;color:var(--ink);border:1px solid var(--line);font-size:14px;font-weight:500}
+@media (max-width:700px){.big a.nh svg{display:none}}
+@media (min-width:1100px){.big{grid-template-columns:1fr 1fr 1fr}#themeBtn span{display:none}#themeBtn{padding:6px 8px}.big a.nh{font-size:13.5px!important}}
 </style>
 <script>try{if(localStorage.getItem("hl_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header>
-  <div class="topband"><svg class="gantry" viewBox="0 0 32 28" aria-hidden="true"><path d="M16 25.5C8 19.5 3 15.2 3 9.6 3 6 5.7 3.3 9.1 3.3c2.7 0 5.2 1.6 6.9 4.4 1.7-2.8 4.2-4.4 6.9-4.4 3.4 0 6.1 2.7 6.1 6.3 0 5.6-5 9.9-13 15.9z"/><path d="M5 14h6l2-4.5 3.4 9 2.4-6 1.4 1.5H27" class="tk"/></svg><div class="tb-main"><h1><span class="t1">Heart & Lung</span> <span class="t2">Guideline Board</span><small id="sub">loading…</small></h1>
-  <div class="credit">製作者：JHC · Claude Opus 5.6</div><div class="credit views" id="views" hidden></div></div><div class="dcm" aria-hidden="true"><div>Chest · Cardiac</div><div>100 kVp · ECG-gated</div><div class="lutrow"><span class="lut"></span><span id="seim">Se 3 · Im 24</span></div><div class="scale"><span class="ticks"></span>5 cm</div></div></div>
-  <nav class="big" aria-label="重點筆記與健保給付"><a class="hh" href="handbook/heart.html">📖 心臟重點筆記</a><a class="hl2" href="handbook/lung.html">📖 肺臟重點筆記</a><a class="nh" href="nhi.html">💊 健保給付</a></nav>
+  <div class="topband"><img class="logo" src="icons/icon-192.png" alt="" width="44" height="44"><div class="tb-main"><h1>心肺指引<span class="en">Heart &amp; Lung Guideline Board</span></h1></div><button id="themeBtn" class="tbtn" type="button">🌙 深色</button></div>
+  <nav class="big" aria-label="重點筆記與健保給付"><a class="hh" href="handbook/heart.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>心臟筆記</span></a><a class="hl2" href="handbook/lung.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>肺臟筆記</span></a><a class="nh" href="nhi.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9.200 9.200l5.600 5.600"/></svg><span>健保給付</span></a></nav>
   <nav class="orgs" id="orgs" aria-label="心臟或肺臟"></nav>
   <nav class="parts" id="parts" aria-label="科別"></nav>
-  <button id="chipToggle" type="button"></button>
+  <div class="tgl"><button id="chipToggle" type="button"></button><button id="ctlBtn" type="button" aria-expanded="false" aria-controls="ctl">篩選與工具 ▾</button></div>
   <div class="bar" id="chips"></div>
-  <div class="ctrl">
+  <div class="ctrl" id="ctl">
     <span>期間 <span class="seg" id="win"></span></span>
     <span>範圍 <select id="wk"></select></span>
     <span class="colsw">欄數 <span class="seg" id="cols"></span></span>
     <span>標示 IF≥ <span class="seg" id="hiif"></span> <label class="onlyhi"><input type="checkbox" id="onlyHi">只看標示</label></span>
-    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="themeBtn" class="tbtn" type="button">🌙 深色</button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button><button id="appReload" class="tbtn" type="button" hidden>↻ 重新整理</button></span>
+    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button><button id="appReload" class="tbtn" type="button" hidden>↻ 重新整理</button></span>
     <span class="custom"><input id="kw" placeholder="自訂主題，如 sarcoidosis"><button id="add">+ 面板</button></span>
   </div>
+  <p class="stat"><span id="sub">讀取中…</span><span>製作者：JHC · Claude Opus 5.6</span><span id="views" class="views" hidden></span></p>
 </header>
 <main id="grid"></main>
 <div id="iosTip" hidden><div class="box"><b>📱 把網站加到主畫面，像 App 一樣使用</b>
@@ -322,7 +362,7 @@ html:not(.dk) .panel{box-shadow:0 2px 10px -6px rgba(60,70,120,.22)}
 <button class="tbtn" id="iosTipClose" type="button">知道了</button></div></div>
 <footer><h3>搜尋邏輯說明</h3><ul>
 <li><b>💊 健保給付</b>：從「健保藥品給付規定 每日追蹤」網站即時讀取，分心臟、肺臟篩出相關條文與近一年異動；各面板的「查詢連結」也有對應連結。非官方整理，請以健保署公告原文為準。</li>
-<li><b>心臟／肺臟</b>：先按上方「🫀 心臟」或「🫁 肺臟」，再選內科、外科或放射；例如「心臟」加「心臟外科」，選單就只列那 8 個主題。第一次打開先顯示心臟，之後會記住你上次的選擇。要跨部分自行組合，先按「全部」。</li><li><b>肺栓塞與肺高壓</b>放在肺臟區，心臟內科的「查詢連結」有捷徑。</li>
+<li><b>心臟／肺臟</b>：先按上方「心臟」或「肺臟」，再選內科、外科或放射；例如「心臟」加「心臟外科」，選單就只列那 8 個主題。第一次打開先顯示心臟，之後會記住你上次的選擇。要跨部分自行組合，先按「全部」。</li><li><b>肺栓塞與肺高壓</b>放在肺臟區，心臟內科的「查詢連結」有捷徑。</li>
 <li><b>重點指引</b>：每週一 08:23（台北時間）由 Claude 自動搜尋近兩週新發布的 guideline、consensus、學會聲明、影像報告系統（CAD-RADS、Lung-RADS 等）與重要試驗（ESC、AHA/ACC、EACTS、STS、AATS、SCCT、SCMR、ASE、ATS、ERS、CHEST、GOLD、GINA、ESTS、IASLC、Fleischner、ACR、台灣各學會等）；第一批另收錄 2025–2026 年的重要指引與較早的關鍵試驗。每條須在 PubMed 查到文章編號並核對標題，或有 DOI／學會官網，查不到不收；一句重點依 PubMed 摘要撰寫，沒有摘要的會註明。面板預設顯示近一個月（31 天）內整理的所有項目，本週新加的標示「本週新增」；按 ☆ 收藏的項目超過一個月也會一直留著（存在你的瀏覽器）。更早的月份可用上方「範圍」選單切換查看（保留最近 12 週）。</li>
 <li><b>最新文章</b>：每天 05:17（台北時間）由 GitHub Actions 以 NCBI API key 向 PubMed 查詢並存成 feed.json，網頁直接讀取（網頁本身不含 key）；分四區各取最新 10 篇，依發表日期排序：
 <br>· Consensus / Guideline：主題關鍵字 + 心肺限定詞 + 文獻類型為 guideline／practice guideline／consensus statement，或標題含 consensus、recommendation、appropriateness criteria、reporting and data system、statement；不限期刊。
@@ -568,7 +608,7 @@ function readHash(){
 const SHORT={"acs":"急性冠心症","ccs":"慢性冠心病","hf":"心衰竭","af":"心房顫動","vt":"心律與裝置","valve":"瓣膜與心內膜炎","htn":"高血壓血脂","myoperi":"心肌心包炎","cabg":"冠脈繞道","avr":"主動脈瓣","mvtv":"二、三尖瓣","aorta":"主動脈疾病","htx":"移植與 LVAD","mcs":"ECMO 循環輔助","achd":"先天性心臟病","cperi":"圍術期照護","ccta":"冠脈 CT","cac":"鈣化與斑塊","cmr":"心臟 MRI","cmp":"心肌病變影像","vct":"瓣膜影像","aoct":"主動脈影像","nuc":"核醫與 PET","echo":"超音波與 AI","asthma":"氣喘","copd":"COPD","ild":"間質性肺病","cap":"肺炎支擴","tb":"結核與 NTM","pe":"肺栓塞肺高壓","lcmed":"肺癌藥物","rf":"呼吸衰竭睡眠","elc":"早期肺癌","adj":"輔助治療","medi":"縱膈分期","thym":"胸腺縱膈","pleura":"氣胸與膿胸","wall":"胸壁與氣道","ltx":"肺移植減容","tperi":"圍術期 ERAS","ldct":"肺癌篩檢","nodule":"肺結節","stage":"分期與 PET","ildct":"ILD 影像","infct":"感染影像","pect":"肺血管影像","biopsy":"切片與消融","rtai":"放療與 AI"};
 const pickBtn = s => {const on=state.sel.includes(s.id); return `<button class="pk${on?' on':''}" data-id="${s.id}" aria-pressed="${on}" title="${esc(s.name)}"><i aria-hidden="true"></i><span>${esc(SHORT[s.id]||s.name)}</span></button>`;};
 /* 兩層選單：器官（h 心臟、l 肺臟、all）→ 科別（hmed、hsurg、hrad、lmed、lsurg、lrad）；科別代號第一個字母就是器官 */
-const ORG={h:"🫀 心臟",l:"🫁 肺臟"};
+const ORG={h:"心臟",l:"肺臟"};
 const orgOf = p => p==="all"?"all":p[0];
 const inPart = (k,p) => p==="all"||k===p||(p.length===1&&k[0]===p);
 const partName = p => ORG[p]?ORG[p].slice(-2):(D.groups.find(g=>g[0]===p)||[,"科別 "])[1].split(" ")[0];
@@ -645,8 +685,7 @@ function nextRun(){ // 每週一 08:23 台北 = 週一 00:23 UTC
 function render(){
   const hd=document.querySelector("header"), op=hd.classList.contains("open");
   document.getElementById("chipToggle").textContent=(op?"收起":"選擇")+(curPart()==="all"?"科別":esc(partName(curPart()))+"主題")+(op?" ▴":" ▾")+"（已開 "+(state.sel.length+state.custom.length)+"）";
-  {const si=document.getElementById("seim"); if(si) si.textContent=`Se ${D.groups.length} · Im ${D.panels.length}`;}
-  document.getElementById("sub").textContent = `${D.groups.length} groups · ${D.panels.length} panels · 上次更新 ${D.updated||D.latest} · 下次更新 ${nextRun()}（台北時間）`;
+  document.getElementById("sub").textContent = `更新 ${D.updated||D.latest} · 下次 ${nextRun()}`;
   const part=state.part=curPart();
   const org=orgOf(part), gs=D.groups.filter(([k])=>org==="all"||k[0]===org), cnt=p=>D.panels.filter(s=>inPart(s.grp,p)).length;
   document.getElementById("orgs").innerHTML=[["h",ORG.h],["l",ORG.l],["all","全部"]].map(([k,l])=>`<button class="${k==="all"?"":"g-"+k}${org===k?" on":""}" data-part="${k}" aria-pressed="${org===k}">${l}</button>`).join("");
@@ -673,6 +712,7 @@ const findPanel = id => D.panels.find(s=>s.id===id) || (state.custom.map(k=>({id
 document.addEventListener("click",e=>{
   const b=e.target.closest("button"); if(!b) return;
   if(b.dataset.exp){state.exp=state.exp||{}; state.exp[b.dataset.exp]=!state.exp[b.dataset.exp]; save(); render(); return;}
+  if(b.id==="ctlBtn"){const on=document.querySelector("header").classList.toggle("ctl"); b.setAttribute("aria-expanded",on); b.textContent=on?"收起篩選 ▴":"篩選與工具 ▾"; return;}
   if(b.id==="chipToggle"){const hh=document.querySelector("header"); hh.classList.toggle("open"); try{localStorage.setItem("hl_hdr",hh.classList.contains("open")?"1":"0")}catch(e){} render(); return;}
   if(b.dataset.part){state.part=b.dataset.part; state.sel=D.panels.filter(s=>inPart(s.grp,b.dataset.part)).map(s=>s.id); save(); render(); return;}
   if(b.id==="selNone"){state.sel=[]; save(); render(); return;}
@@ -737,7 +777,7 @@ try{if(localStorage.getItem("hl_hdr")==="1")document.querySelector("header").cla
   tip.addEventListener("click",e=>{ if(e.target===tip||e.target.id==="iosTipClose") tip.hidden=true; });
 })();
 {const h=document.documentElement,b=document.getElementById("themeBtn"),m=document.querySelector('meta[name="theme-color"]'),
-  f=()=>{const d=h.classList.contains("dk"); b.textContent=d?"☀️ 淺色":"🌙 深色"; m.content=d?"#1b1f2b":"#ffe3e3";};
+  f=()=>{const d=h.classList.contains("dk"); b.innerHTML=d?"☀️<span> 淺色</span>":"🌙<span> 深色</span>"; b.setAttribute("aria-label",d?"切換為淺色":"切換為深色"); m.content=d?"#161b1f":"#ffffff";};
   b.onclick=()=>{h.classList.toggle("dk"); try{localStorage.setItem("hl_theme",h.classList.contains("dk")?"dark":"light")}catch(e){} f();}; f();}
 readHash();
 Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; if(!state.sel){ state.part="h"; state.sel=D.panels.filter(s=>s.grp[0]==="h").map(s=>s.id); } /* 第一次打開先顯示心臟，之後記住上次選擇 */ render();

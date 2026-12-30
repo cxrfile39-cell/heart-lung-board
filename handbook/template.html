@@ -86,9 +86,10 @@ footer{max-width:1120px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-
 html[data-org=heart]:not(.dk){--bg:#fffafa;--line:#f3dede;--mut:#6a5c5c;--acc:#b9263f;--soft:#fdeaec}
 html[data-org=lung]:not(.dk){--bg:#f9fbff;--line:#dbe5f2;--mut:#59636f;--acc:#1c5fae;--soft:#e6f0fc}
 html[data-org=heart].dk{--acc:#f09a9f;--soft:#331b1e}html[data-org=lung].dk{--acc:#8fbdf0;--soft:#17283b}
-html[data-org=heart]:not(.dk) .top{background:linear-gradient(100deg,#ffdfe0,#ffe9dc);color:#6e1525}html[data-org=heart]:not(.dk) .top p{color:#5f4448}html[data-org=heart]:not(.dk) .top a{color:#a81f37}
-html[data-org=lung]:not(.dk) .top{background:linear-gradient(100deg,#d9e9ff,#dcf5f5);color:#123c6e}html[data-org=lung]:not(.dk) .top p{color:#41526a}html[data-org=lung]:not(.dk) .top a{color:#17539b}
+html[data-org=heart]:not(.dk) .top{background:var(--panel);color:#6e1525}html[data-org=heart]:not(.dk) .top p{color:#5f4448}html[data-org=heart]:not(.dk) .top a{color:#a81f37}
+html[data-org=lung]:not(.dk) .top{background:var(--panel);color:#123c6e}html[data-org=lung]:not(.dk) .top p{color:#41526a}html[data-org=lung]:not(.dk) .top a{color:#17539b}
 html[data-org=heart].dk .top{background:#3a161c}html[data-org=lung].dk .top{background:#12263d}html.dk .top a{color:#cfe0f5}
+html:not(.dk) .top{border-top:4px solid var(--acc)}html:not(.dk) .top h1{color:var(--ink)}
 </style>
 <script>try{if(localStorage.getItem("hl_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 </head>
