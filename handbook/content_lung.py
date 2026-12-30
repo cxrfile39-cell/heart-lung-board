@@ -11,8 +11,9 @@ chap("l-new", "先看這裡 What changed in 2025–2026", "Changes most likely t
    ["ILD names", "ERS/ATS 2025: adds BIP; DIP is now alveolar macrophage pneumonia"],
    ["Pulmonary embolism", "PE-RADS v2026 and an ESC–Fleischner consensus on CTPA reporting"],
    ["Lung cancer TNM", "Ninth edition: N2a/N2b and M1c1/M1c2"],
+   ["Mesothelioma, thymus, esophagus TNM", "Now ninth edition; for esophagus this is UICC only, AJCC still uses the eighth"],
    ["Biopsy", "Navigational bronchoscopy matches needle biopsy with less pneumothorax"],
-   ["Esophageal cancer", "Neither CT, PET/CT nor EUS reliably confirms complete response; MRI is emerging"]], "40282527 W_lr26 W_lr26b 40387336 40774805 41742658 42479001 40459417 37866624 38447919 40387025"),
+   ["Esophageal cancer", "Neither CT, PET/CT nor EUS reliably confirms complete response; MRI is emerging"]], "40282527 W_uicc9 W_ajcc26 W_t9meso W_t9thym W_lr26 W_lr26b 40387336 40774805 41742658 42479001 40459417 37866624 38447919 40387025"),
  ]),
  ("Clinical: medicine and surgery", [
   T(["Topic", "What is new"], [
@@ -153,13 +154,28 @@ chap("lr-stage", "胸腔放射｜肺癌分期與療效評估 Staging and treatme
    ["T4", ">7 cm"]], "38070600", "Part-solid lesion: use only the solid or invasive part"),
   ("T categories are unchanged. N2 is split into N2a (single station) and N2b (multiple stations).", "38070600 | 37866624"),
   ("M1c is split into M1c1 (one organ system) and M1c2 (multiple organ systems); both stay in stage IVB.", "38447919"),
-  T(["Subgroup", "Stage group"], [
-   ["T1 N1", "IIA"],
-   ["T1 N2a", "IIB"],
-   ["T3 N2a", "IIIA"],
-   ["T2 N2b", "IIIB"]], "38447919", "Groups that need re-learning"),
+  T(["M0", "N0", "N1", "N2a", "N2b", "N3"], [
+   ["T1", "IA", "IIA", "IIB", "IIIA", "IIIB"],
+   ["T2a", "IB", "IIB", "IIIA", "IIIB", "IIIB"],
+   ["T2b", "IIA", "IIB", "IIIA", "IIIB", "IIIB"],
+   ["T3", "IIB", "IIIA", "IIIA", "IIIB", "IIIC"],
+   ["T4", "IIIA", "IIIA", "IIIB", "IIIB", "IIIC"]], "W_t9lung 38447919", "Stage groups. T1N0: IA1, IA2, IA3 for T1a, T1b, T1c. M1a–b: IVA. M1c: IVB"),
+  T(["Category", "Invasion or nodules"], [
+   ["T3", "Chest wall, parietal pleura, pericardium, phrenic nerve, azygos vein, T1–T2 roots or stellate ganglion; nodule in the same lobe"],
+   ["T4", "Mediastinum, trachea, carina, esophagus, diaphragm, heart, great vessels, recurrent laryngeal nerve, spine or brachial plexus; nodule in another ipsilateral lobe"]], "W_t9lung"),
   ("PET/CT is weak for nodes in part-solid adenocarcinoma: sensitivity was 28% and nodal disease was rare.", "42556560"),
-  ("Mesothelioma, ninth edition: tumor size criteria enter the T category for the first time; N and M are unchanged.", "41165441"),
+ ]),
+ ("Pleural mesothelioma TNM, ninth edition", [
+  ("Tumor size enters the T category for the first time; N and M are unchanged.", "41165441"),
+  T(["Clinical T", "Psum", "Other features"], [
+   ["T1", "≤12 mm", "No fissure involvement (Fmax ≤5 mm)"],
+   ["T2", ">12–30 mm, or ≤12 mm with a feature", "Fmax >5 mm, mediastinal fat invasion or one chest wall focus"],
+   ["T3", ">30 mm", "With or without the T2 features"],
+   ["T4", "Any", "Rib, diffuse chest wall, mediastinal organs, or through the diaphragm or pericardium"]], "40956163 W_t9meso"),
+  ("Psum adds the thickest pleura in the upper, middle and lower thirds, measured perpendicular to the chest wall on axial images. The dividing levels are the top of the aortic arch and the first left atrial image.", "40956163 | 40956163"),
+  ("Fmax is the thickest fissural tumor on sagittal reformats. Effusion does not count toward T.", "40956163 | 40956163"),
+  T(["Stage", "TNM"], [
+   ["I", "T1 N0"], ["II", "T1 N1 or T2 N0"], ["IIIA", "T1 N2, T2 N1–2 or T3 any N"], ["IIIB", "T4 any N"], ["IV", "M1"]], "W_t9meso", "N1: ipsilateral intrathoracic nodes. N2: contralateral or supraclavicular nodes"),
  ]),
  ("Response to immunotherapy", [
   ("iRECIST: a first increase is “unconfirmed” progression. Repeat imaging in 4–8 weeks to confirm it.", "36387133"),
@@ -372,30 +388,40 @@ chap("lr-med", "胸腔放射｜縱膈與胸腺 Mediastinum and thymus", "", [
   ("Thymoma often spreads to the pleura; nodal and distant metastases are infrequent.", "39161582"),
   ("Chemical shift MRI helps confirm thymic hyperplasia by showing fat when CT is inconclusive.", "39161582"),
  ]),
- ("Thymic tumor TNM: ninth edition T category", [
+ ("Thymic tumor TNM, ninth edition", [
   T(["T", "Invasion"], [
-   ["T1a", "≤5 cm; thymus, mediastinal fat or mediastinal pleura"],
+   ["T1a", "≤5 cm; thymus or mediastinal pleura"],
    ["T1b", ">5 cm; same structures"],
    ["T2", "Pericardium, lung or phrenic nerve"],
    ["T3", "Brachiocephalic vein, superior vena cava, chest wall, extrapericardial pulmonary vessels"],
-   ["T4", "Unchanged from the 8th edition; includes aorta and arch vessels"]], "38276116", "Proposed 9th edition T category for thymic epithelial tumors"),
+   ["T4", "Aorta, arch vessels, intrapericardial pulmonary vessels, myocardium, trachea or esophagus"]], "W_t9thym 41128665", "Effective January 2025 (AJCC)"),
   ("Main changes: size (5 cm) now matters within T1, and lung or phrenic nerve invasion moved from T3 to T2.", "38276116"),
   ("N1: anterior (perithymic) nodes. N2: deep cervical or thoracic nodes.", "38276116"),
+  T(["Stage", "TNM"], [
+   ["I", "T1 N0"], ["II", "T2 N0"], ["IIIA / IIIB", "T3 N0 / T4 N0"], ["IVA", "N1, or M1a (pleural or pericardial nodules)"], ["IVB", "N2, or M1b (lung nodules or distant)"]], "W_t9thym"),
  ]),
 ])
 
 chap("lr-eso", "胸腔放射｜食道癌影像 Esophageal cancer imaging", "", [
- ("T and N category (AJCC/UICC eighth edition)", [
+ ("TNM, UICC ninth edition", [
   T(["Category", "Definition"], [
    ["T1a", "Lamina propria or muscularis mucosae"],
    ["T1b", "Submucosa"],
    ["T2", "Muscularis propria"],
-   ["T3", "Adventitia"],
+   ["T3", "Adventitia, including fat around the esophagus"],
    ["T4a", "Pleura, pericardium, azygos vein, diaphragm or peritoneum"],
-   ["T4b", "Other structures such as aorta, vertebral body or airway"],
-   ["N1 / N2 / N3", "1–2 / 3–6 / ≥7 regional nodes"]], "35671095"),
+   ["T4b", "Other structures such as aorta, vertebral body or trachea"],
+   ["N1 / N2 / N3", "1–2 / 3–6 / ≥7 regional nodes"]], "W_t9eso"),
+  ("Regional nodes include celiac and neck paraesophageal nodes, but not supraclavicular nodes.", "W_t9rcp"),
+  T(["Clinical stage", "Squamous cell carcinoma", "Adenocarcinoma"], [
+   ["I", "T1 N0–1", "T1 N0"],
+   ["II", "T2 N0–1; T3 N0", "IIA: T1 N1; IIB: T2 N0"],
+   ["III", "T1–2 N2; T3 N1–2", "T2 N1; T3–T4a N0–1"],
+   ["IVA", "T4 N0–2; any N3", "T1–T4a N2; T4b N0–2; any N3"],
+   ["IVB", "M1", "M1"]], "W_t9eso"),
+  ("UICC recommends its ninth edition from January 2026. The 2026 AJCC list still keeps the eighth edition for esophagus, so state which system you report.", "W_uicc9 | W_ajcc26"),
   ("T4a organs are resectable; T4b organs are unresectable.", "40282527"),
-  ("Junction tumors: Siewert 1 and 2 are staged as esophageal cancer, Siewert 3 (epicenter 2–5 cm into the stomach) as gastric cancer.", "35671095"),
+  ("Junction tumors (eighth-edition rule; ninth-edition wording not verified): Siewert 1 and 2 are staged as esophageal cancer, Siewert 3 (epicenter 2–5 cm into the stomach) as gastric cancer.", "35671095"),
   ("Lymphatic drainage runs both ways along the esophagus, so nodes and satellite nodules can appear anywhere along its length.", "35671095"),
  ]),
  ("Which test for which question", [

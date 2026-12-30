@@ -93,5 +93,40 @@
   "t": "Fleischner Society 2017 Guidelines（整理表）",
   "s": "North York General Hospital",
   "u": "https://www.nygh.on.ca/wp-content/uploads/2024/03/3133_Fleischner_Society_2017_Guidelines.pdf"
+ },
+ "W_t9lung": {
+  "t": "UICC TNM 9th edition staging sheet: Lung (ICD10 C34)",
+  "s": "NHS England NDRS, 2026",
+  "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/lung"
+ },
+ "W_t9meso": {
+  "t": "UICC TNM 9th edition staging sheet: Pleural mesothelioma (ICD10 C38.4)",
+  "s": "NHS England NDRS, 2026",
+  "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/pleural-mesothelioma"
+ },
+ "W_t9thym": {
+  "t": "UICC TNM 9th edition staging sheet: Thymus tumours (ICD10 C37.9)",
+  "s": "NHS England NDRS, 2026",
+  "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/thymus-tumours"
+ },
+ "W_t9eso": {
+  "t": "UICC TNM 9th edition staging sheet: Oesophagus including oesophagogastric junction (ICD10 C15, C16.0)",
+  "s": "NHS England NDRS, 2026",
+  "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/oesophagus-including-oesophagogastric-junction"
+ },
+ "W_t9rcp": {
+  "t": "UICC TNM 9th edition classification of oesophageal and gastric carcinoma (Appendix A)",
+  "s": "Royal College of Pathologists, 2025",
+  "u": "https://www.rcpath.org/asset/87E3D976%2D1A65%2D4C5D%2D916B72C5664A36DA"
+ },
+ "W_uicc9": {
+  "t": "TNM Classification of Malignant Tumours, 9th edition: publications and resources",
+  "s": "UICC, 2025–2026",
+  "u": "https://www.uicc.org/what-we-do/sharing-knowledge/tnm/publications-and-resources"
+ },
+ "W_ajcc26": {
+  "t": "AJCC Current Staging System 2026",
+  "s": "American Joint Committee on Cancer, 2026",
+  "u": "https://www.facs.org/media/c5ik5tkr/ajcc-current-staging-system-2026.pdf"
  }
 }
