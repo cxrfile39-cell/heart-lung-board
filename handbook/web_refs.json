@@ -64,14 +64,34 @@
   "s": "PMC8719459",
   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8719459"
  },
- "W_lungrads": {
-  "t": "Lung-RADS (v2022 summary)",
-  "s": "Radiopaedia",
-  "u": "https://radiopaedia.org/articles/lung-rads"
+ "W_lr26b": {
+  "t": "ACR Lung-RADS v2026 Change Document（2026 年 11 月，全 8 頁已核對）",
+  "s": "American College of Radiology",
+  "u": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS"
  },
- "W_fleischner": {
-  "t": "Fleischner Society pulmonary nodule recommendations (2017 revision)（僅讀到搜尋摘錄）",
-  "s": "Radiopaedia",
-  "u": "https://radiopaedia.org/articles/13541"
+ "W_hcm2": {
+  "t": "Hypertrophic Cardiomyopathy guideline summary（6.3 CMR Imaging）",
+  "s": "Guideline Central，AHA/ACC 指引建議摘要",
+  "u": "https://www.guidelinecentral.com/guideline/309715/"
+ },
+ "W_core": {
+  "t": "Core Radiology: A Visual Approach to Diagnostic Imaging（公開試閱頁）",
+  "s": "Mandell J. Cambridge University Press",
+  "u": "https://assets.cambridge.org/97811076/79689/excerpt/9781107679689_excerpt.pdf"
+ },
+ "W_fl1": {
+  "t": "Fleischner guidelines for pulmonary nodules 2017（整理表）",
+  "s": "University of Washington",
+  "u": "https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/4-chest/fleischner-guidelines-for-pulmonary-nodules-2017"
+ },
+ "W_lr26": {
+  "t": "Lung-RADS v2026：分級表與附註（Table and Notes，2026 年 11 月，全 5 頁已核對）",
+  "s": "American College of Radiology",
+  "u": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS"
+ },
+ "W_fl2": {
+  "t": "Fleischner Society 2017 Guidelines（整理表）",
+  "s": "North York General Hospital",
+  "u": "https://www.nygh.on.ca/wp-content/uploads/2024/03/3133_Fleischner_Society_2017_Guidelines.pdf"
  }
 }

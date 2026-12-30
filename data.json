@@ -2416,6 +2416,15 @@
    "g": [
     {
      "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RADS",
+     "o": "ACR",
+     "t": "Lung-RADS v2026",
+     "u": "https://www.acr.org/News-and-Publications/Media-Center/2026/lung-rads-v2026-advances-lung-cancer-detection",
+     "p": "Lung-RADS 取代 v2022：大小改記整數毫米，12 個月內平均直徑增加 ≥2 mm 才算長大；4A 不再列 PET/CT，4B 不再列診斷性胸部 CT；<10 mm 典型貼胸膜結節改為第 1 類。"
+    },
+    {
+     "w": "2026-12-31",
      "d": "2026-07",
      "k": "Guideline",
      "o": "澳洲 · Med J Aust",

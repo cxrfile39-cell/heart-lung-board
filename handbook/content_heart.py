@@ -4,7 +4,17 @@ def chap(id, name, note, secs): CH.append(dict(id=id, name=name, note=note, secs
 def T(head, rows, refs, cap=""): return dict(t="table", head=head, rows=rows, refs=refs.split(), cap=cap)
 
 chap("h-new", "先看這裡 What changed in 2025–2026", "Changes most likely to affect daily practice; details are in each chapter", [
- ("Heart", [
+ ("Imaging", [
+  T(["Topic", "What is new"], [
+   ["Coronary CT", "ACC 2025: guidance on quantitative plaque reporting. Photon-counting CT downgrades about one third of vessels"],
+   ["CT-FFR", "Two consensus documents in 2026 (SCCT and an international group)"],
+   ["Prosthetic valves", "SCCT-led consensus 2025: CT to find the cause of dysfunction"],
+   ["Cardiac MRI", "SCMR 2025 reference values; SCMR 2024 advice on scanning patients with devices"],
+   ["Cardiac sarcoidosis", "AHA 2024: likelihood scale from definite to possible"],
+   ["Echocardiography", "ASE 2025 update of diastolic function and left atrial pressure"],
+   ["PET perfusion", "ASNC/SNMMI 2026: standardized protocols"]], "41405512 42479005 42236373 41686239 40526484 39914499 38219955 41823230 40617625 43126707"),
+ ]),
+ ("Clinical: medicine and surgery", [
   T(["Topic", "What is new"], [
    ["Heart failure", "ESC 2026: HFrEF now means LVEF <50%; MRA is class I at any LVEF; GLP-1-based drugs IIa for HFpEF with obesity"],
    ["Definition of MI", "Fifth universal definition (2026): primary, secondary or procedure-related, not types 1–5"],
@@ -16,6 +26,333 @@ chap("h-new", "先看這裡 What changed in 2025–2026", "Changes most likely t
    ["After AF ablation or stenting", "Trials favor less antithrombotic therapy in selected patients (ALONE-AF, AQUATIC, ADAPT AF-DES)"],
    ["Postoperative AF", "STS 2026: oral amiodarone class I; posterior pericardiotomy IIa"]],
    "W_eschf W_udmi W_acs W_htn W_lipid W_vhd W_myo 40886309 40888725 41211917 42009116"),
+ ]),
+])
+
+chap("hr-ct", "心臟放射｜冠脈 CT 與鈣化分數 Coronary CT and calcium", "", [
+ ("CAD-RADS 2.0", [
+  T(["Category", "Maximal stenosis"], [
+   ["0", "No plaque or stenosis"],
+   ["1", "1–24%"],
+   ["2", "25–49%"],
+   ["3", "50–69%"],
+   ["4A", "70–99% in one or two vessels"],
+   ["4B", "Left main ≥50% or three-vessel obstructive (≥70%) disease"],
+   ["5", "Total occlusion"]], "36339062 39532741 38453814", "Graded on the worst stenosis per patient; add P1–P4 for plaque burden"),
+  ("Modifiers are written in this order: N (non-diagnostic), HRP (high-risk plaque), I (ischemia), S (stent), G (graft), E (exception).", "36339062"),
+  ("HRP needs ≥2 of: spotty calcification, attenuation <30 HU, remodeling ratio >1.1, napkin-ring sign.", "36339062"),
+  ("CT-FFR: ≤0.75 is I+, 0.76–0.80 is borderline, >0.80 is I−.", "36339062"),
+ ]),
+ ("Technique and photon-counting CT", [
+  ("One published photon-counting protocol: beta-blocker to <65 bpm plus sublingual nitrate. Use the low-dose high-pitch scan only in sinus rhythm <65 bpm without calcification on the planning scan.", "42036803"),
+  ("Ultra-high-resolution mode (0.2 mm) suits heavy calcification, complex mixed plaque or stents. The price is a higher radiation dose.", "42036803"),
+  ("Compared with conventional CT, photon-counting CT moved 34.2% of vessels to a lower stenosis grade. Referral for invasive angiography also fell (OR 0.71).", "42479005"),
+  ("Stents: photon-counting CT detected obstructive in-stent restenosis with sensitivity 80.0%, specificity 90.4% and NPV 96.4%. Only 1.1% of lesions were indeterminate.", "41051153"),
+ ]),
+ ("CT-FFR", [
+  ("International consensus (2026): reported CT-FFR accuracy is 71–91%, sensitivity 76–98% and specificity 61–94%. Lower values carry a higher risk of cardiac events.", "41686239"),
+  ("SCCT also published a CT-FFR consensus in 2026 (no PubMed abstract); read the original.", "42236373"),
+ ]),
+ ("Does coronary CT change outcome?", [
+  ("Stable chest pain: yes. SCOT-HEART 10-year coronary death or MI was 6.6% vs 8.2%.", "39863372"),
+  ("Emergency department, MI ruled out but intermediate troponin: no. TARGET-CTCA gave 7.1% vs 7.3% over a median of 3 years.", "42670980"),
+  ("Before valve surgery, pooled sensitivity was 91% and NPV 95%. In TAVI candidates, sensitivity was 94.0% but specificity only 72.4%.", "41213825 | 39738560"),
+ ]),
+ ("Quantitative plaque analysis", [
+  ("ACC (2025) gives guidance on clinical use, reporting and serial imaging with quantitative coronary plaque analysis.", "41405512"),
+ ]),
+ ("Coronary calcium", [
+  ("Agatston score: number and area of lesions and peak CT number.", "2407762"),
+  ("Adding CAC to PREVENT-ASCVD raised the C statistic by 0.02 and net reclassification by 0.095 (MESA).", "42647022"),
+  ("CAC discriminated coronary risk better than a polygenic score (C statistic 0.76 vs 0.69 in MESA).", "37219552"),
+  ("In relatives of patients with premature CAD and a score of 1–399, score-guided prevention slowed plaque progression at 3 years (CAUGHT-CAD).", "40042839"),
+ ]),
+ ("Coronary artery anomalies", [
+  ("Hemodynamically significant: origin from the pulmonary artery (ALCAPA), interarterial course from the opposite sinus, single coronary artery and coronary fistula.", "38999486"),
+  ("Circumflex artery from the right sinus with a retroaortic course has no hemodynamic significance.", "38999486"),
+  ("Four courses from the opposite sinus: interarterial, retroaortic, prepulmonic and trans-septal.", "38999486"),
+  ("Report high-risk features: intramural course, slit-like orifice, acute take-off, and orifice >1 cm above the sinotubular junction.", "40479037"),
+  ("CT shows myocardial bridging, which invasive angiography may not delineate.", "38999486"),
+ ]),
+ ("After bypass surgery", [
+  ("Routine early CT angiography found graft occlusion or high-grade stenosis in 15% of patients. Look beyond the grafts: other findings were reported in 44%, such as effusion, pneumothorax, thrombus and pulmonary embolism.", "34410332"),
+ ]),
+])
+
+chap("hr-cmr", "心臟放射｜心臟 MRI：技術與判讀 Cardiac MRI: technique and interpretation", "", [
+ ("Reading late enhancement and T1", [
+  T(["Late enhancement pattern", "Think of"], [
+   ["Subendocardial or transmural, in a coronary territory", "Infarction"],
+   ["Mid-wall or subepicardial", "Non-ischemic disease"],
+   ["Mid-wall in a dilated LV", "Dilated cardiomyopathy (adverse sign)"],
+   ["Patchy, or at the RV insertion points", "Hypertrophic cardiomyopathy"],
+   ["Basal inferolateral wall, endocardium spared", "Fabry disease"],
+   ["Blood and myocardium null together", "Amyloidosis"]], "40873372 38016680 30350182 37125302 34957240", "Main patterns only"),
+  T(["Native T1", "Causes"], [
+   ["Raised", "Edema, fibrosis or scar, amyloid"],
+   ["Lowered", "Iron overload, fat, Fabry disease"]], "37125302"),
+  ("Use the 2025 SCMR reference values for chambers, T1 and T2; several are split by age and ethnicity.", "39914499"),
+  ("Iron overload: include T2* imaging (SCMR cardio-oncology consensus).", "42906855"),
+ ]),
+ ("Infarction, ischemia and viability", [
+  ("Ischemic LGE starts subendocardially in a coronary distribution; mid-wall or subepicardial LGE suggests a nonischemic cause.", "40873372"),
+  ("Infarction progresses from subendocardium to epicardium. Late enhancement of ≥50% of the segment is considered non-viable; <50% is viable.", "28591322"),
+  ("Microvascular obstruction (no-reflow) marks severe injury and a worse prognosis.", "28591322"),
+  ("Bright blood pool can hide a thin subendocardial scar on standard late enhancement. Dark-blood techniques raise scar-to-blood contrast.", "34289866"),
+  ("Stress perfusion CMR, read visually against FFR: pooled sensitivity 0.90 and specificity 0.85 per patient.", "29196090"),
+  ("Infarct-like presentation with non-obstructed coronaries: CMR changed the initial diagnosis in 68%. Pooled final diagnoses were myocarditis 31%, infarction 22% and takotsubo 10%.", "36889851"),
+  ("LV thrombus: CMR is more sensitive than echocardiography (AHA statement).", "36106537"),
+ ]),
+ ("CMR in patients with cardiac devices", [
+  ("SCMR 2024: scan non-MR-conditional devices at 1.5T. For MR-conditional devices 1.5T is also preferred to 3T, to limit artifact, but always follow the labeled field strength.", "38219955"),
+  ("Before the scan, use a chest radiograph to look for abandoned or fractured leads if no recent one is available. Monitor rhythm throughout, with staff trained in advanced life support available.", "38219955"),
+  ("Avoid balanced SSFP; use gradient-echo cine. Use wideband pulses for late enhancement, T1 mapping and perfusion.", "38219955"),
+  ("Raising the left arm moves a left-sided generator away from the heart and reduces artifact.", "38219955"),
+  ("Abandoned or epicardial leads: 929 scans in 656 patients had no scan-related major cardiac event, though under-reporting is possible. Weigh risk and benefit more strictly for epicardial leads.", "38918179"),
+ ]),
+])
+
+chap("hr-cmp", "心臟放射｜心肌病變影像 Imaging of cardiomyopathies", "", [
+ ("Overview", [
+  ("ASE 2026 covers multimodality imaging of genetic cardiomyopathies, including HCM, Fabry disease and variant ATTR amyloidosis.", "43132478"),
+ ]),
+ ("Hypertrophic cardiomyopathy", [
+  ("Hypertrophic cardiomyopathy: adult LV wall ≥15 mm not explained by loading; LGE is often patchy or at RV insertion points, not in a coronary distribution.", "30350182"),
+  ("AHA/ACC: CMR is indicated in suspected HCM when echocardiography is inconclusive.", "W_hcm2"),
+  ("Late enhancement of ≥10% of LV mass (6-SD method) was the best cut-off for sudden death: sensitivity 0.73, specificity 0.67. It refines risk but should not be used alone.", "37632503"),
+  ("Any late enhancement was also associated with sudden death (OR 3.64).", "40836019"),
+ ]),
+ ("Dilated cardiomyopathy", [
+  ("Dilated cardiomyopathy: about 60–90% have no LGE; mid-wall LGE (10–35%) is an adverse prognostic sign.", "38016680"),
+  ("Pooled data: late enhancement was associated with arrhythmic events (HR 5.12) and all-cause death (HR 2.14).", "38058605"),
+ ]),
+ ("ARVC and athlete’s heart", [
+  ("ARVC major CMR criterion: regional RV akinesia, dyskinesia or dyssynchronous contraction, plus RV EDV ≥110 mL/m² (male) or ≥100 mL/m² (female), or RVEF ≤40%.", "25191878"),
+  ("The LV can also be involved: subepicardial fatty infiltration of the lateral wall with thinning.", "25191878"),
+  ("Late enhancement also occurs in mimics: sarcoidosis, myocarditis, amyloidosis and dilated cardiomyopathy.", "25191878"),
+  ("Hypertrophic cardiomyopathy: wall ≥15 mm in at least one LV segment. Strain can be mildly reduced and ECV is higher than in athlete’s heart, where strain is preserved.", "34066957"),
+ ]),
+ ("Amyloidosis", [
+  ("Cardiac amyloidosis: wall >12 mm, apical-sparing strain, abnormal gadolinium kinetics (blood and myocardium null together), raised native T1 and ECV.", "34957240"),
+  T(["Perugini grade", "Myocardial uptake", "Reading"], [
+   ["0", "None", "Not suggestive"],
+   ["1", "Less than bone", "Equivocal"],
+   ["2", "Similar to bone", "Positive"],
+   ["3", "Greater than bone", "Positive"]], "36537896", "Visual grading of 99mTc bone-avid tracer uptake"),
+  ("Exclude monoclonal protein first with serum and urine immunofixation and serum free light chains, because AL amyloidosis can also take up tracer.", "36537896"),
+  ("SPECT, preferably SPECT/CT, is required to separate myocardial uptake from blood pool. Image at 2–3 hours.", "36537896"),
+  ("False positives: blood pool, recent myocardial infarction and other myocardial injury.", "36537896"),
+  ("Wild-type ATTR cardiomyopathy (ISA 2026), order of work-up: monoclonal protein screen, then bone-avid tracer scintigraphy with SPECT-confirmed grade 2–3 uptake, and TTR genetic testing. Echocardiography is part of longitudinal monitoring.", "43179124"),
+  ("Bone scintigraphy: best pooled sensitivity 0.93 (99mTc-DPD) and best specificity 1.00 (99mTc-HMDP). CMR was 0.83 and 0.53 in the same meta-analysis.", "41159134 | 41159134"),
+  ("Visual uptake grade was not prognostic, but high semiquantitative uptake was (HR 2.27 for death).", "39086069"),
+ ]),
+ ("Sarcoidosis", [
+  ("Suspected cardiac sarcoidosis: the high-risk CMR phenotype had 24.0% ventricular arrhythmia events at 5 years vs 0.7% in the low-risk phenotype.", "40400457"),
+  ("AHA 2024 grades the diagnosis as definite, highly probable, probable or possible. Definite needs histology; highly probable combines extracardiac disease, a clinical abnormality and compatible CMR or FDG PET.", "41823230"),
+  ("Expert survey: after an abnormal CMR, go on to FDG PET. Do so even after a normal CMR when pretest probability is moderate or high.", "40467149"),
+  ("Late enhancement was associated with ventricular arrhythmia or sudden death (OR 16.48), more so when both ventricles were involved.", "37216284"),
+  ("Cardiac sarcoid FDG PET: prolonged fasting and a high-fat, low-carbohydrate diet suppress normal myocardial uptake.", "40873372"),
+ ]),
+ ("Myocarditis and takotsubo", [
+  ("Lake Louise: one T2-based plus one T1-based marker. Pooled native T1: sensitivity 83%, specificity 86%; T2 mapping: 81% and 86%; ECV: 71% and 81%.", "42906855 | 40462222"),
+  ("Takotsubo: mid-to-apical ballooning with basal hyperkinesis, which recovers.", "32795180"),
+  ("In one retrospective series of 110 takotsubo patients, higher global T2 was associated with later events. The cut-off (≥63 ms) discriminated only modestly.", "42704079"),
+ ]),
+ ("Fabry disease", [
+  T(["Stage", "CMR"], [
+   ["Storage", "Falling native T1; no hypertrophy or late enhancement"],
+   ["Inflammation and hypertrophy", "Low T1, early hypertrophy; raised T2 with late enhancement in the basal inferolateral wall"],
+   ["Fibrosis", "T1 rises back toward normal; late enhancement with wall thinning"]], "37125302"),
+  ("A normal T1 therefore does not exclude late Fabry disease.", "37125302"),
+  ("An ESC consensus (2025) covers multimodality imaging of suspected and established disease.", "39903606"),
+ ]),
+ ("Excessive trabeculation", [
+  ("Hypertrabeculation is a phenotype, not one disease. It occurs in many cardiomyopathies and even in healthy people, and diagnostic criteria lack consensus.", "34265334"),
+ ]),
+ ("Cancer therapy", [
+  ("Echocardiography is used for LVEF and global longitudinal strain; a fall in either after cancer therapy defines cardiotoxicity.", "39207643"),
+  ("Cardiac MRI characterizes tissue: late enhancement for scar, T1 mapping and ECV for interstitial fibrosis, T2 mapping for edema.", "39207643"),
+  ("Myocarditis is the best recognized cardiac toxicity of immune checkpoint inhibitors.", "39207643"),
+ ]),
+])
+
+chap("hr-mass", "心臟放射｜心包膜與心臟腫塊 Pericardium and cardiac masses", "", [
+ ("Pericardium", [
+  ("Constrictive pericarditis: septal shift with respiration reflects ventricular interdependence. Pericardial late enhancement indicates inflammation.", "39111992"),
+  ("CT shows pericardial calcification better than MRI. Calcification does not always mean constriction, and constriction can occur without calcification or thickening.", "30927107"),
+  ("MRI is better when soft tissue infiltration must be separated from effusion.", "30927107"),
+  ("Dense pericardial fluid on CT suggests hemorrhage.", "30927107"),
+  ("Congenital absence: the heart rotates to the left, and lung lies between the aorta and main pulmonary artery. Herniation of the left atrial appendage can involve the left coronary artery and cause ischemia.", "30927107"),
+ ]),
+ ("Cardiac masses", [
+  ("Suspected cardiac mass, first test (ACR): transthoracic echo, cardiac MRI without and with contrast, and contrast cardiac CT are all usually appropriate.", "41721806"),
+  ("Typical sites of cardiac masses: myxoma — left side of the interatrial septum on a stalk; thrombus — left ventricular apex; fibroelastoma — valves.", "39801632"),
+  ("Cardiac mass features suspicious for malignancy: >5 cm, polylobate, broad base, irregular or infiltrating margins.", "39801632"),
+ ]),
+])
+
+chap("hr-valve", "心臟放射｜瓣膜與結構性介入 CT Valves and CT for structural intervention", "", [
+ ("CT before TAVI", [
+  ("Report aortic valve calcification, annulus size, distance from annulus to coronary ostia, porcelain aorta and the vascular access route.", "38505069"),
+  T(["Measurement", "Higher-risk value", "Risk"], [
+   ["Coronary ostial height", "<12 mm", "Coronary obstruction"],
+   ["Sinus of Valsalva", "<30 mm", "Coronary obstruction"],
+   ["Annular or LVOT calcium", ">20% of circumference or nodules >4–5 mm", "Leak, annular rupture"],
+   ["Iliofemoral lumen", "<5.5 mm (14–16F systems)", "Vascular injury"],
+   ["Iliofemoral calcium arc", "≥270°", "Rupture, dissection"]], "41524046 38019324", "Values from review articles; device instructions take priority"),
+  ("Measure the annulus in systole (20–40% of the R–R interval), when it is largest. Size by area and perimeter rather than one diameter.", "41524046"),
+ ]),
+ ("Mitral and tricuspid intervention", [
+  ("Before mitral replacement, simulate the valve and measure the neo-LVOT at end-systole. An area <200 mm² means high risk of outflow obstruction.", "41524046"),
+  ("Use the D-shaped mitral annulus, which lowers the risk of oversizing.", "38019324"),
+  ("Severe mitral annular calcification is a CT score ≥7. Circumferential calcium helps anchor a valve, whereas nodular calcium promotes leak and embolization.", "41524046"),
+  ("Tricuspid annulus: measure at end-diastole; normal is about 3.0–3.5 cm and dilated is >4.0 cm. Check the right coronary artery, which runs beside the annulus and can be injured.", "41524046 | 34668349"),
+ ]),
+ ("Left atrial appendage and AF ablation", [
+  ("Poor appendage filling on early CT may be slow flow. Add a delayed scan (60–90 s): a defect that persists suggests thrombus, and one that fills is slow flow.", "41524046"),
+  ("A normally filled appendage excludes thrombus (reported NPV 100%). A delayed scan raises specificity to 99%.", "30993921"),
+  ("After closure, contrast in the appendage on CT was associated with more thromboembolism (OR 1.87). Peridevice leak alone was not significant.", "40923950"),
+  ("Pulmonary vein stenosis after ablation: diameter reduced by >50%. It may appear as focal edema, hemorrhage or consolidation in the drained lung.", "30993921"),
+  ("Atrioesophageal fistula usually appears 1–4 weeks after ablation: look for air in the mediastinum or left atrium. Use contrast chest CT; TEE and esophagoscopy are contraindicated, and surgery is urgent.", "30993921"),
+ ]),
+ ("Prosthetic valves", [
+  ("CT is recommended to find the cause of prosthetic valve dysfunction, with set protocols and reporting (SCCT-led consensus 2025).", "40526484"),
+  ("Leaflet thickening (HALT) was found in 11.0% after TAVR. It was linked to valve type and less often seen with anticoagulation, with a small gradient rise but no clear excess of major events.", "42816231 | 42816231"),
+  ("Moderate or severe paravalvular leak was more common after balloon-expandable TAVR than surgery at 1 year (2.8% vs 0.5%).", "43247978"),
+  T(["Finding", "Thrombus", "Pannus"], [
+   ["CT attenuation", "<90 HU", "Typically >145 HU"],
+   ["Site", "On the leaflets", "Grows in from beneath the sewing ring"]], "30074821", "Image across the cardiac cycle to see leaflet motion"),
+  ("Leaflet thickening can be missed in a single plane; review multiple planes.", "41524046"),
+ ]),
+ ("Aortic stenosis", [
+  ("Main echo measures: peak jet velocity, mean gradient and valve area by the continuity equation.", "35757450"),
+  ("Discordant low-gradient stenosis: valve area ≤1 cm² with mean gradient <40 mmHg and/or peak velocity <4 m/s. It is found in up to 40% of patients.", "33344514"),
+  ("Use non-contrast CT calcium score to settle discordance. Severe disease: women ≥1,200 AU, men ≥2,000 AU.", "33344514 | 33344514 34887339"),
+  ("Women have more fibrosis and less calcification than men, hence the lower threshold.", "33344514"),
+ ]),
+ ("Regurgitation", [
+  ("Aortic regurgitation: measure regurgitant flow directly at the sinotubular junction. This needs no geometric assumption and suits eccentric jets.", "32670470"),
+  ("Mitral regurgitation: LV stroke volume (planimetry) minus aortic forward stroke volume (phase contrast).", "32670470"),
+  ("Outcome cut-offs from single studies: aortic regurgitant fraction >33%; mitral regurgitant volume >55 mL or fraction >40%. Optimal surgical cut-offs for aortic regurgitation are not yet defined.", "32670470"),
+  ("Aortic regurgitation: vena contracta width, jet width and LV end-diastolic volume index agreed best with CMR.", "39545892"),
+ ]),
+ ("Endocarditis", [
+  ("Look for vegetation, valve perforation, fistula, paravalvular leak or dehiscence, abscess and mycotic aneurysm.", "39131217"),
+  ("Echocardiography is first line and better for valvular lesions; CT is more accurate for paravalvular lesions.", "39131217"),
+  ("ESC 2023: class I for CT to detect valvular lesions in possible endocarditis, and paravalvular or periprosthetic complications when echocardiography is inconclusive.", "39131217"),
+  ("Include a non-contrast acquisition to separate calcification and surgical material from abscess or dehiscence.", "39131217"),
+ ]),
+ ("Septal defects", [
+  ("Closure of ASD or PFO: ICE had fewer major complications than TEE guidance (RR 0.77).", "42599761"),
+ ]),
+])
+
+chap("hr-aorta", "心臟放射｜主動脈與周邊動脈 Aorta and peripheral arteries", "", [
+ ("Acute aortic syndrome", [
+  ("Aortic dissection, intramural hematoma and penetrating atherosclerotic ulcer; MDCT sensitivity and specificity approach 100%.", "25083552"),
+  ("Stanford A involves the ascending aorta; B is limited to the descending aorta. Arch involvement sparing the ascending aorta is now termed non-A non-B.", "42225572 | 42225572"),
+  ("Intramural hematoma: crescentic hyperattenuating wall thickening, best seen on unenhanced CT — so scan unenhanced first.", "27163587"),
+  ("Intramural hematoma may resorb, or progress to aneurysm, dissection or rupture.", "27163587"),
+  ("Beak sign and cobweb sign identify the false lumen on MDCT.", "24976936"),
+ ]),
+ ("Blunt aortic injury", [
+  T(["Grade", "Finding"], [
+   ["I", "Intimal tear"],
+   ["II", "Intramural hematoma"],
+   ["III", "Pseudoaneurysm"],
+   ["IV", "Rupture"]], "37109240", "SVS grading; the isthmus is the usual site"),
+  ("Aortic injury, direct signs: intimal flap, pseudoaneurysm, contour irregularity, extravasation. A ductus diverticulum is a mimic.", "29644869"),
+  ("“Minimal” injury: an isolated intimal defect <1 cm without periaortic hematoma.", "37109240"),
+ ]),
+ ("Aneurysm and vasculitis", [
+  ("Ascending aortic aneurysm: repair is typically advised at 5.5 cm. Measure on double-oblique planes, the same way each time.", "32471540"),
+  ("Impending abdominal aortic rupture: hyperattenuating crescent, thrombus fissuration, new gap in wall calcification, rapid growth. Draped aorta sign: contained posterior rupture.", "24789068"),
+  ("Large vessel vasculitis on FDG PET, vessel versus liver uptake: grade 2 (equal) is possible, grade 3 (higher) is positive for active disease.", "29637252"),
+  ("EULAR 2023, giant cell arteritis: ultrasound first, including the axillary arteries; FDG PET or MRI are alternatives. Takayasu arteritis: MRI is preferred.", "37550004"),
+  ("Routine follow-up imaging is not recommended in vasculitis. Use it for suspected relapse, and MR or CT angiography for long-term structural damage.", "37550004"),
+ ]),
+ ("Endoleak", [
+  T(["Type", "Source", "Management"], [
+   ["I", "Proximal (Ia) or distal (Ib) attachment site", "Treat promptly"],
+   ["II", "Retrograde branch flow; most common", "May thrombose spontaneously; no consensus"],
+   ["III", "Component separation or graft defect", "Treat promptly"],
+   ["IV", "Graft porosity, usually seen on the completion angiogram", ""],
+   ["V", "Endotension; diagnosis of exclusion", ""]], "34145780"),
+ ]),
+ ("Newer evidence", [
+  ("AI on non-contrast CT detected dissection with sensitivity 0.91 and specificity 0.90, but the certainty was low. Treat it as triage support.", "42679415 | 42679415"),
+  ("3D ultrasound for AAA differed from CT by a mean of 0.45 mm.", "41724429"),
+  ("Follow-up imaging after dissection or thoracic aneurysm is often missed in practice.", "42722267"),
+ ]),
+ ("Lower extremity arterial disease (ACC/AHA 2024)", [
+  T(["Resting ABI", "Meaning"], [
+   ["≤0.90", "Abnormal"],
+   ["0.91–0.99", "Borderline"],
+   ["1.00–1.40", "Normal"],
+   [">1.40", "Noncompressible: measure toe-brachial index"]], "38743805", "Ankle-brachial index"),
+  ("Exertional leg symptoms with a normal or borderline ABI: do exercise treadmill ABI testing.", "38743805"),
+  ("Duplex, CTA, MRA or catheter angiography is for planning revascularization. Do not perform CTA, MRA or catheter angiography solely for anatomic assessment if revascularization is not considered.", "38743805"),
+ ]),
+])
+
+chap("hr-chd", "心臟放射｜先天性心臟病 Congenital heart disease", "", [
+ ("Approach and radiographic signs", [
+  ("Segmental approach: visceroatrial situs, then ventricular loop, then great vessels; next atrioventricular and ventriculoarterial connections, then associated abnormalities.", "20228325"),
+  ("Van Praagh notation: situs, ventricular loop, great vessels. Normal = {S, D, S}.", "23479719"),
+  T(["Classic sign", "Diagnosis"], [
+   ["Egg on a string", "Transposition of the great arteries"],
+   ["Snowman", "Total anomalous pulmonary venous return"],
+   ["Scimitar", "Partial anomalous pulmonary venous return"],
+   ["Gooseneck", "Endocardial cushion defect"],
+   ["Figure of three / reverse figure of three", "Aortic coarctation"],
+   ["Boot-shaped heart", "Tetralogy of Fallot"],
+   ["Box-shaped heart", "Ebstein anomaly"]], "17848694"),
+  ("Increased pulmonary vascularity suggests a left-to-right shunt. Ebstein anomaly: right atrial enlargement, globular heart, decreased pulmonary vascularity.", "38673024"),
+  ("Ostium secundum = 75% of ASDs; radiograph may show right atrial enlargement, prominent pulmonary artery segment and increased pulmonary vascularity.", "38673024"),
+  ("Aortic coarctation: at the isthmus in 95%; notching of the undersides of ribs 3–9 from enlarged intercostal collaterals; associated with bicuspid aortic valve.", "41682631 38673024"),
+  ("Vascular rings such as double aortic arch compress the trachea. Right arch with mirror-image branching is strongly associated with CHD; type B interrupted arch with 22q11.2 microdeletion.", "27860551"),
+ ]),
+ ("Key lesions and follow-up", [
+  ("Tetralogy of Fallot: subpulmonary infundibular stenosis, VSD, overriding aorta, right ventricular hypertrophy.", "38673024"),
+  T(["TGA", "D-TGA", "Congenitally corrected (L-TGA)"], [
+   ["Atrioventricular connection", "Concordant", "Discordant"],
+   ["Ventriculoarterial connection", "Discordant", "Discordant"],
+   ["Presentation", "Neonatal", "May be as late as adulthood"],
+   ["Surgery", "Arterial switch, atrial switch, Rastelli, Nikaidoh", "Associated lesions, or double switch"]], "33481689"),
+  ("Major conotruncal anomalies: tetralogy of Fallot, TGA, double-outlet right ventricle, truncus arteriosus, interrupted aortic arch.", "20631369 35923747"),
+  ("After arterial switch: supravalvular or branch PA stenosis, neoaortic root dilatation, coronary stenosis. After atrial switch: baffle stenosis or leak, systemic ventricular dysfunction.", "33481689 33289363 | 33481689"),
+  ("Repaired TOF: follow pulmonary regurgitation and the RV with CMR. Valve replacement criteria in asymptomatic patients: at least moderate regurgitation plus factors such as RVEDVi ≥160 or RVESVi ≥80 mL/m², or RV/LV volume ratio ≥2.", "33289363 16418252 | 33289363"),
+  ("Single-ventricle palliation: Glenn is stage 2, Fontan stage 3. Fontan complications: thrombus, stenosis, collaterals, protein-losing enteropathy, plastic bronchitis, hepatic congestion and cirrhosis.", "36952254"),
+  ("Echocardiography first; MRI for function and flow; CT for vessels, coronaries and stents, or when MRI is not possible.", "36952254 22723533"),
+  ("TAPVC: initial echocardiogram misassigned the subtype in 9%, more often with prematurity, weight <3 kg or mixed type; CT or MR adds value.", "40490224"),
+ ]),
+])
+
+chap("hr-nuc", "心臟放射｜核醫、超音波與 AI Nuclear imaging, echocardiography and AI", "", [
+ ("Myocardial perfusion SPECT", [
+  ("Reversible defect: stress-induced ischemia. Severe fixed defect: most likely scar. Mild or moderate fixed defect: may be hibernating myocardium or nontransmural infarction.", "22048510"),
+  ("High risk: defects in more than one coronary territory, LVEF <40%, increased volumes, increased thallium lung uptake.", "22048510"),
+  ("Balanced ischemia can hide defects: look for transient ischemic dilatation, a post-stress fall in ejection fraction and new wall motion abnormality.", "22048510"),
+  ("A fixed anterior defect with normal wall motion and thickening favors attenuation artifact.", "22048510"),
+  ("Avoid caffeine and methylxanthines for 12–24 hours before vasodilator stress. Left bundle branch block or paced rhythm: use vasodilator stress.", "22048510"),
+ ]),
+ ("PET and infection imaging", [
+  ("ASNC/SNMMI 2026 standardizes PET perfusion protocols; interpretation will be a separate guideline.", "43126707"),
+  ("F-18 flurpiridaz PET now has its own multi-society procedure standard.", "41086188"),
+  ("SPECT for endocarditis: sensitivity 75.8%, specificity 87.4%. Labeled white-cell SPECT for device infection: 82.9% and 91.4%.", "41187698 | 41187698"),
+ ]),
+ ("Echocardiography", [
+  ("ASE 2025 updated diastolic function and left atrial pressure estimation, including HFpEF.", "40617625"),
+  ("Right heart: pulmonary hypertension is now mPAP >20 mm Hg.", "40044341"),
+  ("AHA reviewed strain imaging for heart failure, cardiomyopathy, ischemia, valve disease and cardio-oncology. ASE published guidance on recognizing artifacts.", "40765507 | 42070896"),
+ ]),
+ ("Ultrasound-enhancing agents (SBC 2026)", [
+  ("Consider an enhancing agent on transthoracic echo when ≥2 contiguous LV segments are poorly seen, or to detect and differentiate intracavitary thrombus and masses. For rest studies with an adequate window and no other reason, evidence is insufficient to support use.", "43203052"),
+  ("Mass perfusion: thrombus does not enhance; myxoma and fibroelastoma enhance partially or imperceptibly; complete enhancement or hyperenhancement relative to myocardium raises suspicion of malignancy.", "43203052"),
+  ("Agitated saline: bubbles in the left atrium before the fourth beat after reaching the right atrium indicate an intracardiac shunt; at four or more beats, suspect an intrapulmonary shunt. The beat count is not absolute.", "43203052"),
+ ]),
+ ("AI", [
+  ("A seven-society statement rates cardiac CT and MRI AI tools by technology readiness level (1–9) to show how close each is to clinical use.", "39873607"),
  ]),
 ])
 
@@ -351,74 +688,5 @@ chap("hs-peri", "心外｜心臟手術圍術期 Perioperative care in cardiac su
  ("Patients having non-cardiac surgery", [
   ("AHA/ACC reaffirmed the 2024 perioperative guideline in September 2026 without changing its recommendations.", "W_nca"),
   ("In high-cardiac-risk vascular or general surgery, liberal vs restrictive transfusion gave similar 90-day outcomes (TOP, 9.1% vs 10.1%).", "41205227"),
- ]),
-])
-
-chap("hr-ct", "心臟放射｜冠脈 CT 與鈣化分數 Coronary CT and calcium", "", [
- ("CAD-RADS 2.0", [
-  T(["Category", "Maximal stenosis"], [
-   ["0", "No plaque or stenosis"], ["1", "1–24%"], ["2", "25–49%"], ["3", "50–69%"], ["4A", "70–99% in one or two vessels"], ["4B", "Left main ≥50% or three-vessel disease"], ["5", "Total occlusion"]],
-   "36339062", "Graded on the worst stenosis per patient; add P1–P4 for plaque burden"),
-  ("Modifiers are written in this order: N (non-diagnostic), HRP (high-risk plaque), I (ischemia), S (stent), G (graft), E (exception).", "36339062"),
-  ("HRP needs ≥2 of: spotty calcification, attenuation <30 HU, remodeling ratio >1.1, napkin-ring sign.", "36339062"),
-  ("CT-FFR: ≤0.75 is I+, 0.76–0.80 is borderline, >0.80 is I−.", "36339062"),
- ]),
- ("Does coronary CT change outcome?", [
-  ("Stable chest pain: yes. SCOT-HEART 10-year coronary death or MI was 6.6% vs 8.2%.", "39863372"),
-  ("Emergency department, MI ruled out but intermediate troponin: no. TARGET-CTCA gave 7.1% vs 7.3% over a median of 3 years.", "42670980"),
-  ("Before valve surgery, pooled sensitivity was 91% and NPV 95%. In TAVI candidates, sensitivity was 94.0% but specificity only 72.4%.", "41213825 | 39738560"),
- ]),
- ("Quantitative plaque analysis", [
-  ("ACC (2025) gives guidance on clinical use, reporting and serial imaging with quantitative coronary plaque analysis.", "41405512"),
- ]),
- ("Coronary calcium", [
-  ("Adding CAC to PREVENT-ASCVD raised the C statistic by 0.02 and net reclassification by 0.095 (MESA).", "42647022"),
-  ("CAC discriminated coronary risk better than a polygenic score (C statistic 0.76 vs 0.69 in MESA).", "37219552"),
-  ("In relatives of patients with premature CAD and a score of 1–399, score-guided prevention slowed plaque progression at 3 years (CAUGHT-CAD).", "40042839"),
- ]),
-])
-
-chap("hr-cmr", "心臟放射｜心臟 MRI、心肌病變與核醫 CMR, cardiomyopathy and nuclear imaging", "", [
- ("CMR", [
-  ("Use the 2025 SCMR reference values for chambers, T1 and T2; several are split by age and ethnicity.", "39914499"),
-  ("Lake Louise: one T2-based plus one T1-based marker. Pooled native T1: sensitivity 83%, specificity 86%; T2 mapping: 81% and 86%; ECV: 71% and 81%.", "42906855 | 40462222"),
-  ("Suspected cardiac sarcoidosis: the high-risk CMR phenotype had 24.0% ventricular arrhythmia events at 5 years vs 0.7% in the low-risk phenotype.", "40400457"),
-  ("Iron overload: include T2* imaging (SCMR cardio-oncology consensus).", "42906855"),
- ]),
- ("Genetic cardiomyopathies and cardiac masses", [
-  ("ASE 2026 covers multimodality imaging of genetic cardiomyopathies, including HCM, Fabry disease and variant ATTR amyloidosis.", "43132478"),
-  ("Suspected cardiac mass, first test (ACR): transthoracic echo, cardiac MRI without and with contrast, and contrast cardiac CT are all usually appropriate.", "41721806"),
- ]),
- ("Amyloidosis", [
-  ("Bone scintigraphy: best pooled sensitivity 0.93 (99mTc-DPD) and best specificity 1.00 (99mTc-HMDP). CMR was 0.83 and 0.53 in the same meta-analysis.", "41159134 | 41159134"),
-  ("Visual uptake grade was not prognostic, but high semiquantitative uptake was (HR 2.27 for death).", "39086069"),
- ]),
- ("Perfusion and infection imaging", [
-  ("ASNC/SNMMI 2026 standardizes PET perfusion protocols; interpretation will be a separate guideline.", "43126707"),
-  ("F-18 flurpiridaz PET now has its own multi-society procedure standard.", "41086188"),
-  ("SPECT for endocarditis: sensitivity 75.8%, specificity 87.4%. Labeled white-cell SPECT for device infection: 82.9% and 91.4%.", "41187698 | 41187698"),
- ]),
-])
-
-chap("hr-valve", "心臟放射｜瓣膜、主動脈影像與心臟超音波 Valve, aortic imaging and echo", "", [
- ("Valve imaging", [
-  ("CT is recommended to find the cause of prosthetic valve dysfunction, with set protocols and reporting (SCCT-led consensus 2025).", "40526484"),
-  ("Leaflet thickening (HALT) was found in 11.0% after TAVR. It was linked to valve type and less often seen with anticoagulation, with a small gradient rise but no clear excess of major events.", "42816231 | 42816231"),
-  ("Moderate or severe paravalvular leak was more common after balloon-expandable TAVR than surgery at 1 year (2.8% vs 0.5%).", "43247978"),
-  ("Aortic regurgitation: vena contracta width, jet width and LV end-diastolic volume index agreed best with CMR.", "39545892"),
-  ("Closure of ASD or PFO: ICE had fewer major complications than TEE guidance (RR 0.77).", "42599761"),
- ]),
- ("Aortic imaging", [
-  ("AI on non-contrast CT detected dissection with sensitivity 0.91 and specificity 0.90, but the certainty was low. Treat it as triage support.", "42679415 | 42679415"),
-  ("3D ultrasound for AAA differed from CT by a mean of 0.45 mm.", "41724429"),
-  ("Follow-up imaging after dissection or thoracic aneurysm is often missed in practice.", "42722267"),
- ]),
- ("Echocardiography", [
-  ("ASE 2025 updated diastolic function and left atrial pressure estimation, including HFpEF.", "40617625"),
-  ("Right heart: pulmonary hypertension is now mPAP >20 mm Hg.", "40044341"),
-  ("AHA reviewed strain imaging for heart failure, cardiomyopathy, ischemia, valve disease and cardio-oncology. ASE published guidance on recognizing artifacts.", "40765507 | 42070896"),
- ]),
- ("AI", [
-  ("A seven-society statement rates cardiac CT and MRI AI tools by technology readiness level (1–9) to show how close each is to clinical use.", "39873607"),
  ]),
 ])

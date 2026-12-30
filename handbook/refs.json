@@ -13,6 +13,48 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "16418252": {
+  "t": "Cardiac MR imaging assessment following tetralogy of fallot repair",
+  "s": "Norton et al. Radiographics 2006;26:197-211",
+  "doi": "10.1148/rg.261055064",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "17848694": {
+  "t": "Classic imaging signs of congenital cardiovascular abnormalities",
+  "s": "Ferguson et al. Radiographics 2007;27:1323-34",
+  "doi": "10.1148/rg.275065148",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "19853230": {
+  "t": "Bronchial artery embolization",
+  "s": "Kalva Tech Vasc Interv Radiol 2009;12:130-8",
+  "doi": "10.1053/j.tvir.2009.08.006",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "19885319": {
+  "t": "Typical and atypical manifestations of intrathoracic sarcoidosis",
+  "s": "Park et al. Korean J Radiol 2009;10:623-31",
+  "doi": "10.3348/kjr.2009.10.6.623",
+  "pmc": "PMC2770817",
+  "lv": "全文"
+ },
+ "20228325": {
+  "t": "Segmental approach to imaging of congenital heart disease",
+  "s": "Lapierre et al. Radiographics 2010;30:397-411",
+  "doi": "10.1148/rg.302095112",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "20631369": {
+  "t": "Cardiovascular MR imaging of conotruncal anomalies",
+  "s": "Frank et al. Radiographics 2010;30:1069-94",
+  "doi": "10.1148/rg.304095158",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "21714641": {
   "t": "Reduced lung-cancer mortality with low-dose computed tomographic screening",
   "s": "National Lung Screening Trial Research Team et al. N Engl J Med 2011;365:395-409",
@@ -24,6 +66,27 @@
   "t": "Intrapleural use of tissue plasminogen activator and DNase in pleural infection",
   "s": "Rahman et al. N Engl J Med 2011;365:518-26",
   "doi": "10.1056/NEJMoa1012740",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "22048510": {
+  "t": "Myocardial perfusion scintigraphy: techniques, interpretation, indications and reporting",
+  "s": "Fathala Ann Saudi Med 2011;31:625-34",
+  "doi": "10.4103/0256-4947.87101",
+  "pmc": "PMC3221136",
+  "lv": "全文"
+ },
+ "22723533": {
+  "t": "Imaging congenital heart disease in adults",
+  "s": "Kilner Br J Radiol 2011;84 Spec No 3:S258-68",
+  "doi": "10.1259/bjr/74240815",
+  "pmc": "PMC3473918",
+  "lv": "摘要"
+ },
+ "23479719": {
+  "t": "Describing congenital heart disease by using three-part segmental notation",
+  "s": "Schallert et al. Radiographics 2013;33:E33-46",
+  "doi": "10.1148/rg.332125086",
   "pmc": "",
   "lv": "摘要"
  },
@@ -41,12 +104,26 @@
   "pmc": "PMC3951177",
   "lv": "摘要"
  },
+ "2407762": {
+  "t": "Quantification of coronary artery calcium using ultrafast computed tomography",
+  "s": "Agatston et al. J Am Coll Cardiol 1990;15:827-32",
+  "doi": "10.1016/0735-1097(90)90282-t",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "24716681": {
   "t": "Fibrinolysis for patients with intermediate-risk pulmonary embolism",
   "s": "Meyer et al. N Engl J Med 2014;370:1402-11",
   "doi": "10.1056/NEJMoa1302097",
   "pmc": "",
   "lv": "摘要"
+ },
+ "24789068": {
+  "t": "Rupture signs on computed tomography, treatment, and outcome of abdominal aortic aneurysms",
+  "s": "Vu et al. Insights Imaging 2014;5:281-93",
+  "doi": "10.1007/s13244-014-0327-3",
+  "pmc": "PMC4035490",
+  "lv": "全文"
  },
  "24836310": {
   "t": "Efficacy and safety of nintedanib in idiopathic pulmonary fibrosis",
@@ -62,6 +139,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "24976936": {
+  "t": "Multi-detector computed tomography in the diagnosis and management of acute aortic syndromes",
+  "s": "Hallinan et al. World J Radiol 2014;6:355-65",
+  "doi": "10.4329/wjr.v6.i6.355",
+  "pmc": "PMC4072820",
+  "lv": "摘要"
+ },
+ "25083552": {
+  "t": "The role of multidetector-row CT in the diagnosis, classification and management of acute aortic syndrome",
+  "s": "Abbas et al. Br J Radiol 2014;87:20140354",
+  "doi": "10.1259/bjr.20140354",
+  "pmc": "PMC4170868",
+  "lv": "摘要"
+ },
  "25176015": {
   "t": "Angiotensin-neprilysin inhibition versus enalapril in heart failure",
   "s": "McMurray et al. N Engl J Med 2014;371:993-1004",
@@ -69,12 +160,26 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "25191878": {
+  "t": "Arrhythmogenic right ventricular cardiomyopathy (ARVC): cardiovascular magnetic resonance update",
+  "s": "te Riele et al. J Cardiovasc Magn Reson 2014;16:50",
+  "doi": "10.1186/s12968-014-0050-8",
+  "pmc": "PMC4222825",
+  "lv": "全文"
+ },
  "25693014": {
   "t": "Driving pressure and survival in the acute respiratory distress syndrome",
   "s": "Amato et al. N Engl J Med 2015;372:747-55",
   "doi": "10.1056/NEJMsa1410639",
   "pmc": "",
   "lv": "摘要"
+ },
+ "26029645": {
+  "t": "Multi-detector CT assessment in pulmonary hypertension: techniques, systematic approach to interpretation and key findings",
+  "s": "Lewis et al. Quant Imaging Med Surg 2015;5:423-32",
+  "doi": "10.3978/j.issn.2223-4292.2015.01.05",
+  "pmc": "PMC4426108",
+  "lv": "全文"
  },
  "26650153": {
   "t": "Endobronchial Valves for Emphysema without Interlobar Collateral Ventilation",
@@ -97,6 +202,20 @@
   "pmc": "PMC4938005",
   "lv": "摘要"
  },
+ "27108299": {
+  "t": "Complication rates of CT-guided transthoracic lung biopsy: meta-analysis",
+  "s": "Heerink et al. Eur Radiol 2017;27:138-148",
+  "doi": "10.1007/s00330-016-4357-8",
+  "pmc": "PMC5127875",
+  "lv": "全文"
+ },
+ "27163587": {
+  "t": "Emerging Concepts in Intramural Hematoma Imaging",
+  "s": "Gutschow et al. Radiographics 2016;36:660-74",
+  "doi": "10.1148/rg.2016150094",
+  "pmc": "",
+  "lv": "摘要與網路摘錄"
+ },
  "27571048": {
   "t": "CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea",
   "s": "McEvoy et al. N Engl J Med 2016;375:919-31",
@@ -115,6 +234,27 @@
   "t": "Effect of Anakinra on Recurrent Pericarditis Among Patients With Colchicine Resistance and Corticosteroid Dependence: The AIRTRIP Randomized Clinical Trial",
   "s": "Brucato et al. JAMA 2016;316:1906-1912",
   "doi": "10.1001/jama.2016.15826",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "27843541": {
+  "t": "Blunt diaphragmatic lesions: Imaging findings and pitfalls",
+  "s": "Bonatti et al. World J Radiol 2016;8:819-828",
+  "doi": "10.4329/wjr.v8.i10.819",
+  "pmc": "PMC5084060",
+  "lv": "全文"
+ },
+ "27860551": {
+  "t": "Congenital Variants and Anomalies of the Aortic Arch",
+  "s": "Hanneman et al. Radiographics 2017;37:32-51",
+  "doi": "10.1148/rg.2017160033",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "28129068": {
+  "t": "ITMIG Classification of Mediastinal Compartments and Multidisciplinary Approach to Mediastinal Masses",
+  "s": "Carter et al. Radiographics 2017;37:413-436",
+  "doi": "10.1148/rg.2017160095",
   "pmc": "",
   "lv": "摘要"
  },
@@ -139,10 +279,38 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "28591322": {
+  "t": "Myocardial Viability on Cardiac Magnetic Resonance",
+  "s": "Souto et al. Arq Bras Cardiol 2017;108:458-469",
+  "doi": "10.5935/abc.20170056",
+  "pmc": "PMC5444893",
+  "lv": "全文"
+ },
+ "28703105": {
+  "t": "Bronchial artery embolization in hemoptysis: a systematic review",
+  "s": "Panda et al. Diagn Interv Radiol 2017;23:307-317",
+  "doi": "10.5152/dir.2017.16454",
+  "pmc": "PMC5508955",
+  "lv": "摘要"
+ },
+ "28845826": {
+  "t": "Diagnostic Imaging and workup of Malignant Pleural Mesothelioma",
+  "s": "Cardinale et al. Acta Biomed 2017;88:134-142",
+  "doi": "10.23750/abm.v88i2.5558",
+  "pmc": "PMC6166151",
+  "lv": "全文"
+ },
  "28885881": {
   "t": "Durvalumab after Chemoradiotherapy in Stage III Non-Small-Cell Lung Cancer",
   "s": "Antonia et al. N Engl J Med 2017;377:1919-1929",
   "doi": "10.1056/NEJMoa1709937",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "29049667": {
+  "t": "When can computed tomography-fissure analysis replace Chartis collateral ventilation assessment in the prediction of patients with emphysema who might benefit from endobronchial valve therapy?",
+  "s": "Fiorelli et al. Interact Cardiovasc Thorac Surg 2018;26:313-318",
+  "doi": "10.1093/icvts/ivx272",
   "pmc": "",
   "lv": "摘要"
  },
@@ -153,11 +321,39 @@
   "pmc": "PMC5820726",
   "lv": "摘要"
  },
+ "29196090": {
+  "t": "Diagnostic performance of stress perfusion cardiac magnetic resonance for the detection of coronary artery disease: A systematic review and meta-analysis",
+  "s": "Kiaos et al. Int J Cardiol 2018;252:229-233",
+  "doi": "10.1016/j.ijcard.2017.11.066",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "29354209": {
+  "t": "Imaging features of intrathoracic complications of lung transplantation: What the radiologists need to know",
+  "s": "Chia et al. World J Radiol 2017;9:438-447",
+  "doi": "10.4329/wjr.v9.i12.438",
+  "pmc": "PMC5746647",
+  "lv": "全文"
+ },
  "29385358": {
   "t": "Catheter Ablation for Atrial Fibrillation with Heart Failure",
   "s": "Marrouche et al. N Engl J Med 2018;378:417-427",
   "doi": "10.1056/NEJMoa1707855",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "29637252": {
+  "t": "FDG-PET/CT(A) imaging in large vessel vasculitis and polymyalgia rheumatica: joint procedural recommendation of the EANM, SNMMI, and the PET Interest Group (PIG), and endorsed by the ASNC",
+  "s": "Slart et al. Eur J Nucl Med Mol Imaging 2018;45:1250-1269",
+  "doi": "10.1007/s00259-018-3973-8",
+  "pmc": "PMC5954002",
+  "lv": "全文"
+ },
+ "29644869": {
+  "t": "Pearls and pitfalls in imaging of blunt traumatic thoracic aortic injury: a pictorial review",
+  "s": "Patel et al. Br J Radiol 2018;91:20180130",
+  "doi": "10.1259/bjr.20180130",
+  "pmc": "PMC6223169",
   "lv": "摘要"
  },
  "29658856": {
@@ -188,6 +384,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "30074821": {
+  "t": "Cardiac CT in prosthetic aortic valve complications",
+  "s": "Andrews et al. Br J Radiol 2019;92:20180237",
+  "doi": "10.1259/bjr.20180237",
+  "pmc": "PMC6435053",
+  "lv": "全文"
+ },
  "30145929": {
   "t": "Tafamidis Treatment for Patients with Transthyretin Amyloid Cardiomyopathy",
   "s": "Maurer et al. N Engl J Med 2018;379:1007-1016",
@@ -209,11 +412,25 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "30350182": {
+  "t": "Phenotypes of hypertrophic cardiomyopathy. An illustrative review of MRI findings",
+  "s": "Soler et al. Insights Imaging 2018;9:1007-1020",
+  "doi": "10.1007/s13244-018-0656-8",
+  "pmc": "PMC6269344",
+  "lv": "全文"
+ },
  "30417737": {
   "t": "Randomized Trial of Endoscopic or Open Vein-Graft Harvesting for Coronary-Artery Bypass",
   "s": "Zenati et al. N Engl J Med 2019;380:132-141",
   "doi": "10.1056/NEJMoa1812390",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "30505485": {
+  "t": "CT findings in pulmonary alveolar proteinosis: serial changes and prognostic implications",
+  "s": "Da Nam et al. J Thorac Dis 2018;10:5774-5783",
+  "doi": "10.21037/jtd.2018.09.86",
+  "pmc": "PMC6236152",
   "lv": "摘要"
  },
  "30699314": {
@@ -227,6 +444,13 @@
   "t": "Stereotactic ablative radiotherapy versus standard radiotherapy in stage 1 non-small-cell lung cancer (TROG 09.02 CHISEL): a phase 3, open-label, randomised controlled trial",
   "s": "Ball et al. Lancet Oncol 2019;20:494-503",
   "doi": "10.1016/S1470-2045(18)30896-9",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "30863965": {
+  "t": "Post-Biopsy Manoeuvres to Reduce Pneumothorax Incidence in CT-Guided Transthoracic Lung Biopsies: A Systematic Review and Meta-analysis",
+  "s": "Huo et al. Cardiovasc Intervent Radiol 2019;42:1062-1072",
+  "doi": "10.1007/s00270-019-02196-8",
   "pmc": "",
   "lv": "摘要"
  },
@@ -251,12 +475,47 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "30927107": {
+  "t": "The imaging appearances of various pericardial disorders",
+  "s": "Ünal et al. Insights Imaging 2019;10:42",
+  "doi": "10.1186/s13244-019-0728-4",
+  "pmc": "PMC6441059",
+  "lv": "全文"
+ },
+ "30993921": {
+  "t": "Use of Cardiac Computed Tomography and Magnetic Resonance Imaging in Case Management of Atrial Fibrillation with Catheter Ablation",
+  "s": "Lee et al. Korean J Radiol 2019;20:695-708",
+  "doi": "10.3348/kjr.2018.0774",
+  "pmc": "PMC6470091",
+  "lv": "全文"
+ },
+ "31076268": {
+  "t": "Tracheobronchial Tumors: Radiologic-Pathologic Correlation of Tumors and Mimics",
+  "s": "Bedayat et al. Curr Probl Diagn Radiol 2020;49:275-284",
+  "doi": "10.1067/j.cpradiol.2019.04.003",
+  "pmc": "PMC7115773",
+  "lv": "全文"
+ },
  "31112383": {
   "t": "Early Neuromuscular Blockade in the Acute Respiratory Distress Syndrome",
   "s": "National Heart, Lung, and Blood Institute PETAL Clinical Trials Network et al. N Engl J Med 2019;380:1997-2008",
   "doi": "10.1056/NEJMoa1901686",
   "pmc": "PMC6741345",
   "lv": "摘要"
+ },
+ "31410539": {
+  "t": "EANM guideline for ventilation/perfusion single-photon emission computed tomography (SPECT) for diagnosis of pulmonary embolism and beyond",
+  "s": "Bajc et al. Eur J Nucl Med Mol Imaging 2019;46:2429-2451",
+  "doi": "10.1007/s00259-019-04450-0",
+  "pmc": "PMC6813289",
+  "lv": "全文"
+ },
+ "31464115": {
+  "t": "A Stepwise Diagnostic Approach to Cystic Lung Diseases for Radiologists",
+  "s": "Lee et al. Korean J Radiol 2019;20:1368-1380",
+  "doi": "10.3348/kjr.2019.0057",
+  "pmc": "PMC6715565",
+  "lv": "全文"
  },
  "31475795": {
   "t": "Complete Revascularization with Multivessel PCI for Myocardial Infarction",
@@ -265,12 +524,26 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "31481992": {
+  "t": "Spectrum of imaging findings in pulmonary infections. Part 1: Bacterial and viral",
+  "s": "Garg et al. Pol J Radiol 2019;84:e205-e213",
+  "doi": "10.5114/pjr.2019.85812",
+  "pmc": "PMC6717952",
+  "lv": "全文"
+ },
  "31488373": {
   "t": "Percutaneous coronary intervention versus coronary artery bypass grafting in patients with three-vessel or left main coronary artery disease: 10-year follow-up of the multicentre randomised controlled SYNTAX trial",
   "s": "Thuijs et al. Lancet 2019;394:1325-1334",
   "doi": "10.1016/S0140-6736(19)31997-X",
   "pmc": "",
   "lv": "摘要"
+ },
+ "31508157": {
+  "t": "Diagnostic imaging in adult non-cystic fibrosis bronchiectasis",
+  "s": "Juliusson et al. Breathe (Sheff) 2019;15:190-197",
+  "doi": "10.1183/20734735.0009-2019",
+  "pmc": "PMC6717619",
+  "lv": "全文"
  },
  "31535829": {
   "t": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction",
@@ -286,6 +559,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "31860329": {
+  "t": "Pneumothorax rates in CT-Guided lung biopsies: a comprehensive systematic review and meta-analysis of risk factors",
+  "s": "Huo et al. Br J Radiol 2020;93:20190866",
+  "doi": "10.1259/bjr.20190866",
+  "pmc": "PMC7362905",
+  "lv": "摘要"
+ },
  "31995683": {
   "t": "Reduced Lung-Cancer Mortality with Volume CT Screening in a Randomized Trial",
   "s": "de Koning et al. N Engl J Med 2020;382:503-513",
@@ -299,6 +579,13 @@
   "doi": "10.1056/NEJMoa1910775",
   "pmc": "",
   "lv": "摘要"
+ },
+ "32471540": {
+  "t": "Imaging Thoracic Aortic Aneurysm",
+  "s": "Kallianos et al. Radiol Clin North Am 2020;58:721-731",
+  "doi": "10.1016/j.rcl.2020.02.009",
+  "pmc": "PMC7269689",
+  "lv": "全文"
  },
  "32579807": {
   "t": "Triple Inhaled Therapy at Two Glucocorticoid Doses in Moderate-to-Very-Severe COPD",
@@ -320,6 +607,34 @@
   "doi": "10.1016/S2213-2600(20)30168-5",
   "pmc": "PMC7970441",
   "lv": "全文"
+ },
+ "32670470": {
+  "t": "Cardiac Magnetic Resonance in Valvular Heart Disease: Assessment of Severity and Myocardial Remodeling",
+  "s": "Malahfji et al. Methodist Debakey Cardiovasc J 2020;16:106-113",
+  "doi": "10.14797/mdcj-16-2-106",
+  "pmc": "PMC7350810",
+  "lv": "全文"
+ },
+ "32706311": {
+  "t": "Diagnosis of Hypersensitivity Pneumonitis in Adults. An Official ATS/JRS/ALAT Clinical Practice Guideline",
+  "s": "Raghu et al. Am J Respir Crit Care Med 2020;202:e36-e69",
+  "doi": "10.1164/rccm.202005-2032ST",
+  "pmc": "PMC7397797",
+  "lv": "全文"
+ },
+ "32783412": {
+  "t": "Pictorial Review of Mediastinal Masses with an Emphasis on Magnetic Resonance Imaging",
+  "s": "Park et al. Korean J Radiol 2021;22:139-154",
+  "doi": "10.3348/kjr.2019.0897",
+  "pmc": "PMC7772375",
+  "lv": "全文"
+ },
+ "32795180": {
+  "t": "Advanced cardiac magnetic resonance imaging in takotsubo cardiomyopathy",
+  "s": "Ojha et al. Br J Radiol 2020;93:20200514",
+  "doi": "10.1259/bjr.20200514",
+  "pmc": "PMC8519651",
+  "lv": "摘要"
  },
  "32865375": {
   "t": "Early Rhythm-Control Therapy in Patients with Atrial Fibrillation",
@@ -349,10 +664,59 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "33163585": {
+  "t": "Pulmonary Edema: A Pictorial Review of Imaging Manifestations and Current Understanding of Mechanisms of Disease",
+  "s": "Barile Eur J Radiol Open 2020;7:100274",
+  "doi": "10.1016/j.ejro.2020.100274",
+  "pmc": "PMC7607415",
+  "lv": "全文"
+ },
+ "33178935": {
+  "t": "Management of pulmonary nodules",
+  "s": "McNulty et al. BJR Open 2019;1:20180051",
+  "doi": "10.1259/bjro.20180051",
+  "pmc": "PMC7592490",
+  "lv": "全文"
+ },
+ "33194308": {
+  "t": "Malpositioned Lines and Tubes on Chest Radiograph - A Concise Pictorial Review",
+  "s": "Sakthivel et al. J Clin Imaging Sci 2020;10:66",
+  "doi": "10.25259/JCIS_170_2020",
+  "pmc": "PMC7655993",
+  "lv": "全文"
+ },
  "33200890": {
   "t": "Phase 3 Trial of Interleukin-1 Trap Rilonacept in Recurrent Pericarditis",
   "s": "Klein et al. N Engl J Med 2021;384:31-41",
   "doi": "10.1056/NEJMoa2027892",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33289363": {
+  "t": "CT and MRI for Repaired Complex Adult Congenital Heart Diseases",
+  "s": "Siripornpitak et al. Korean J Radiol 2021;22:308-323",
+  "doi": "10.3348/kjr.2020.0895",
+  "pmc": "PMC7909854",
+  "lv": "全文"
+ },
+ "33313212": {
+  "t": "Advances in imaging for lung emphysema",
+  "s": "Martini et al. Ann Transl Med 2020;8:1467",
+  "doi": "10.21037/atm.2020.04.44",
+  "pmc": "PMC7723580",
+  "lv": "全文"
+ },
+ "33344514": {
+  "t": "Multimodality Imaging for Discordant Low-Gradient Aortic Stenosis: Assessing the Valve and the Myocardium",
+  "s": "Guzzetti et al. Front Cardiovasc Med 2020;7:570689",
+  "doi": "10.3389/fcvm.2020.570689",
+  "pmc": "PMC7744378",
+  "lv": "全文"
+ },
+ "33481689": {
+  "t": "Multimodality Imaging of Transposition of the Great Arteries",
+  "s": "Canan et al. Radiographics 2021;41:338-360",
+  "doi": "10.1148/rg.2021200069",
   "pmc": "",
   "lv": "摘要"
  },
@@ -362,6 +726,20 @@
   "doi": "10.1016/S0140-6736(20)32714-8",
   "pmc": "",
   "lv": "摘要"
+ },
+ "33543848": {
+  "t": "Spectrum of Pulmonary Fibrosis from Interstitial Lung Abnormality to Usual Interstitial Pneumonia: Importance of Identification and Quantification of Traction Bronchiectasis in Patient Management",
+  "s": "Hino et al. Korean J Radiol 2021;22:811-828",
+  "doi": "10.3348/kjr.2020.1132",
+  "pmc": "PMC8076826",
+  "lv": "全文"
+ },
+ "33689008": {
+  "t": "Imaging diagnosis of classical and new pneumoconiosis: predominant reticular HRCT pattern",
+  "s": "Masanori Insights Imaging 2021;12:33",
+  "doi": "10.1186/s13244-021-00966-y",
+  "pmc": "PMC7947097",
+  "lv": "全文"
  },
  "33979488": {
   "t": "Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma",
@@ -374,6 +752,41 @@
   "t": "Left Atrial Appendage Occlusion during Cardiac Surgery to Prevent Stroke",
   "s": "Whitlock et al. N Engl J Med 2021;384:2081-2091",
   "doi": "10.1056/NEJMoa2101897",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34066957": {
+  "t": "Cardiac Imaging in Athlete's Heart: The Role of the Radiologist",
+  "s": "Fogante et al. Medicina (Kaunas) 2021;57:",
+  "doi": "10.3390/medicina57050455",
+  "pmc": "PMC8148528",
+  "lv": "全文"
+ },
+ "34145780": {
+  "t": "Imaging modalities for endoleak surveillance",
+  "s": "Williams et al. J Med Radiat Sci 2021;68:446-452",
+  "doi": "10.1002/jmrs.522",
+  "pmc": "PMC8655756",
+  "lv": "全文"
+ },
+ "34265334": {
+  "t": "Hypertrabeculation; a phenotype with Heterogeneous etiology",
+  "s": "Adabifirouzjaei et al. Prog Cardiovasc Dis 2021;68:60-69",
+  "doi": "10.1016/j.pcad.2021.07.007",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34289866": {
+  "t": "Dark-blood late gadolinium enhancement cardiovascular magnetic resonance for improved detection of subendocardial scar: a review of current techniques",
+  "s": "Holtackers et al. J Cardiovasc Magn Reson 2021;23:96",
+  "doi": "10.1186/s12968-021-00777-6",
+  "pmc": "PMC8296731",
+  "lv": "全文"
+ },
+ "34410332": {
+  "t": "Routine early postoperative computed tomography angiography after coronary artery bypass surgery: clinical value and management implications",
+  "s": "Károlyi et al. Eur J Cardiothorac Surg 2022;61:459-466",
+  "doi": "10.1093/ejcts/ezab390",
   "pmc": "",
   "lv": "摘要"
  },
@@ -398,12 +811,68 @@
   "pmc": "PMC8521627",
   "lv": "摘要"
  },
+ "34564960": {
+  "t": "Tissue Adequacy and Safety of Percutaneous Transthoracic Needle Biopsy for Molecular Analysis in Non-Small Cell Lung Cancer: A Systematic Review and Meta-analysis",
+  "s": "Nam et al. Korean J Radiol 2021;22:2082-2093",
+  "doi": "10.3348/kjr.2021.0244",
+  "pmc": "PMC8628152",
+  "lv": "摘要"
+ },
+ "34668349": {
+  "t": "Tricuspid Valve Imaging and Right Ventricular Function Analysis Using Cardiac CT and MRI",
+  "s": "Ahn et al. Korean J Radiol 2021;22:1946-1963",
+  "doi": "10.3348/kjr.2020.1507",
+  "pmc": "PMC8628151",
+  "lv": "全文"
+ },
+ "34716817": {
+  "t": "Imaging of congenital lung diseases presenting in the adulthood: a pictorial review",
+  "s": "Durhan et al. Insights Imaging 2021;12:153",
+  "doi": "10.1186/s13244-021-01095-2",
+  "pmc": "PMC8557233",
+  "lv": "全文"
+ },
  "34735046": {
   "t": "Fractional Flow Reserve-Guided PCI as Compared with Coronary Bypass Surgery",
   "s": "Fearon et al. N Engl J Med 2022;386:128-137",
   "doi": "10.1056/NEJMoa2112299",
   "pmc": "",
   "lv": "摘要"
+ },
+ "34887339": {
+  "t": "Latest Advances in Multimodality Imaging of Aortic Stenosis",
+  "s": "Tzolos et al. J Nucl Med 2022;63:353-358",
+  "doi": "10.2967/jnumed.121.262304",
+  "pmc": "PMC8978201",
+  "lv": "全文"
+ },
+ "34957240": {
+  "t": "Cardiac Amyloidosis: A Review of Current Imaging Techniques",
+  "s": "Razvi et al. Front Cardiovasc Med 2021;8:751293",
+  "doi": "10.3389/fcvm.2021.751293",
+  "pmc": "PMC8702802",
+  "lv": "全文"
+ },
+ "35001143": {
+  "t": "Active pulmonary tuberculosis: something old, something new, something borrowed, something blue",
+  "s": "Wetscherek et al. Insights Imaging 2022;13:3",
+  "doi": "10.1186/s13244-021-01138-8",
+  "pmc": "PMC8743064",
+  "lv": "全文"
+ },
+ "35029077": {
+  "t": "Pulmonary Arteriovenous Malformation and Its Vascular Mimickers",
+  "s": "Lee et al. Korean J Radiol 2022;23:202-217",
+  "doi": "10.3348/kjr.2021.0417",
+  "pmc": "PMC8814702",
+  "lv": "全文"
+ },
+ "35049844": {
+  "t": "Diagnostic Accuracy of Imaging Findings in Pleural Empyema: Systematic Review and Meta-Analysis",
+  "s": "Zettinig et al. J Imaging 2021;8:",
+  "doi": "10.3390/jimaging8010003",
+  "pmc": "PMC8778997",
+  "lv": "全文"
  },
  "35403841": {
   "t": "Neoadjuvant Nivolumab plus Chemotherapy in Resectable Lung Cancer",
@@ -418,6 +887,13 @@
   "doi": "10.1016/S0140-6736(21)02333-3",
   "pmc": "",
   "lv": "摘要"
+ },
+ "35486072": {
+  "t": "Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline",
+  "s": "Raghu et al. Am J Respir Crit Care Med 2022;205:e18-e47",
+  "doi": "10.1164/rccm.202202-0399ST",
+  "pmc": "PMC9851481",
+  "lv": "全文"
  },
  "35569035": {
   "t": "Albuterol-Budesonide Fixed-Dose Combination Rescue Inhaler for Asthma",
@@ -440,6 +916,34 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "35722641": {
+  "t": "Imaging Approach to Pulmonary Infections in the Immunocompromised Patient",
+  "s": "Grover et al. Indian J Radiol Imaging 2022;32:81-112",
+  "doi": "10.1055/s-0042-1743418",
+  "pmc": "PMC9205686",
+  "lv": "全文"
+ },
+ "35757450": {
+  "t": "Multimodality Imaging in Aortic Stenosis",
+  "s": "Karim et al. Heart Views 2022;23:22-32",
+  "doi": "10.4103/heartviews.heartviews_32_22",
+  "pmc": "PMC9231538",
+  "lv": "全文"
+ },
+ "35923747": {
+  "t": "Role of CT in the Pre- and Postoperative Assessment of Conotruncal Anomalies",
+  "s": "Kumar et al. Radiol Cardiothorac Imaging 2022;4:e210089",
+  "doi": "10.1148/ryct.210089",
+  "pmc": "PMC9308465",
+  "lv": "摘要"
+ },
+ "35993596": {
+  "t": "New International Guidelines and Consensus on the Use of Lung Ultrasound",
+  "s": "Demi et al. J Ultrasound Med 2023;42:309-344",
+  "doi": "10.1002/jum.16088",
+  "pmc": "PMC10086956",
+  "lv": "全文"
+ },
  "36027563": {
   "t": "Percutaneous Revascularization for Ischemic Left Ventricular Dysfunction",
   "s": "Perera et al. N Engl J Med 2022;387:1351-1360",
@@ -452,6 +956,34 @@
   "s": "Conradie et al. N Engl J Med 2022;387:810-823",
   "doi": "10.1056/NEJMoa2119430",
   "pmc": "PMC9490302",
+  "lv": "摘要"
+ },
+ "36106537": {
+  "t": "Management of Patients at Risk for and With Left Ventricular Thrombus: A Scientific Statement From the American Heart Association",
+  "s": "Levine et al. Circulation 2022;146:e205-e223",
+  "doi": "10.1161/CIR.0000000000001092",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "36114585": {
+  "t": "CT patterns and serial CT Changes in lung Cancer patients post stereotactic body radiotherapy (SBRT)",
+  "s": "Al-Umairi et al. Cancer Imaging 2022;22:51",
+  "doi": "10.1186/s40644-022-00491-1",
+  "pmc": "PMC9482277",
+  "lv": "全文"
+ },
+ "36118540": {
+  "t": "CT Imaging Characteristics of Nontuberculous Mycobacteria Lung Disease, Active Tuberculosis and Multi-Drug Resistant Tuberculosis",
+  "s": "Xu et al. Sarcoidosis Vasc Diffuse Lung Dis 2022;39:e2022008",
+  "doi": "10.36141/svdld.v39i2.11829",
+  "pmc": "PMC9437753",
+  "lv": "摘要"
+ },
+ "36136107": {
+  "t": "The long-term course of subsolid nodules and predictors of interval growth on chest CT: a systematic review and meta-analysis",
+  "s": "Wu et al. Eur Radiol 2023;33:2075-2088",
+  "doi": "10.1007/s00330-022-09138-y",
+  "pmc": "PMC9935651",
   "lv": "摘要"
  },
  "36339062": {
@@ -467,6 +999,34 @@
   "doi": "10.1016/S0140-6736(22)02076-1",
   "pmc": "",
   "lv": "摘要"
+ },
+ "36375457": {
+  "t": "Imaging Spectrum in Chronic Pulmonary Aspergillosis",
+  "s": "Garg et al. Am J Trop Med Hyg 2023;108:15-21",
+  "doi": "10.4269/ajtmh.22-0366",
+  "pmc": "PMC9833062",
+  "lv": "摘要"
+ },
+ "36387133": {
+  "t": "Tumor response assessment on imaging following immunotherapy",
+  "s": "Berz et al. Front Oncol 2022;12:982983",
+  "doi": "10.3389/fonc.2022.982983",
+  "pmc": "PMC9641095",
+  "lv": "全文"
+ },
+ "36537896": {
+  "t": "^99m^Tc Bone-Avid Tracer Cardiac Scintigraphy: Role in Noninvasive Diagnosis of Transthyretin Cardiac Amyloidosis",
+  "s": "Khor et al. Radiology 2023;306:e221082",
+  "doi": "10.1148/radiol.221082",
+  "pmc": "PMC9885342",
+  "lv": "全文"
+ },
+ "36582977": {
+  "t": "Mediastinal thymic cysts: a narrative review",
+  "s": "Cooley-Rieders et al. Mediastinum 2022;6:33",
+  "doi": "10.21037/med-22-25",
+  "pmc": "PMC9792833",
+  "lv": "全文"
  },
  "36685161": {
   "t": "2023 Guidelines of the Taiwan Society of Cardiology on the Diagnosis and Management of Chronic Coronary Syndrome",
@@ -510,6 +1070,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "36889851": {
+  "t": "Diagnostic and Prognostic Role of Cardiac Magnetic Resonance in MINOCA: Systematic Review and Meta-Analysis",
+  "s": "Mileva et al. JACC Cardiovasc Imaging 2023;16:376-389",
+  "doi": "10.1016/j.jcmg.2022.12.029",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "36893780": {
   "t": "Segmentectomy for ground-glass-dominant lung cancer with a tumour diameter of 3 cm or less including ground-glass opacity (JCOG1211): a multicentre, single-arm, confirmatory, phase 3 trial",
   "s": "Aokage et al. Lancet Respir Med 2023;11:540-549",
@@ -521,6 +1088,41 @@
   "t": "Hydrocortisone in Severe Community-Acquired Pneumonia",
   "s": "Dequin et al. N Engl J Med 2023;388:1931-1941",
   "doi": "10.1056/NEJMoa2215145",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "36952254": {
+  "t": "Palliative Procedures for Congenital Heart Disease: Imaging Findings and Complications",
+  "s": "Rajiah et al. Radiographics 2023;43:e220049",
+  "doi": "10.1148/rg.220049",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "36960496": {
+  "t": "Drug-induced lung disease: a brief update for radiologists",
+  "s": "Ufuk et al. Diagn Interv Radiol 2023;29:80-90",
+  "doi": "10.5152/dir.2022.21614",
+  "pmc": "PMC10679578",
+  "lv": "全文"
+ },
+ "37109240": {
+  "t": "Blunt Thoracic Aortic Injury",
+  "s": "Mazzaccaro et al. J Clin Med 2023;12",
+  "doi": "10.3390/jcm12082903",
+  "pmc": "PMC10142366",
+  "lv": "全文"
+ },
+ "37125302": {
+  "t": "Cardiac magnetic resonance in Fabry disease",
+  "s": "Lanzillo et al. Eur Heart J Suppl 2023;25:C200-C204",
+  "doi": "10.1093/eurheartjsupp/suad045",
+  "pmc": "PMC10132562",
+  "lv": "全文"
+ },
+ "37216284": {
+  "t": "Prognostic value of late-gadolinium enhancement on cardiac magnetic resonance in patients with cardiac sarcoidosis",
+  "s": "Al-Sadawi et al. Pacing Clin Electrophysiol 2023;46:657-664",
+  "doi": "10.1111/pace.14722",
   "pmc": "",
   "lv": "摘要"
  },
@@ -557,6 +1159,27 @@
   "s": "Chang et al. Lancet 2023;402:871-881",
   "doi": "10.1016/S0140-6736(23)01384-3",
   "pmc": "PMC10529504",
+  "lv": "摘要"
+ },
+ "37500576": {
+  "t": "Watch Out for the Early Killers: Imaging Diagnosis of Thoracic Trauma",
+  "s": "Wong et al. Korean J Radiol 2023;24:752-760",
+  "doi": "10.3348/kjr.2022.1021",
+  "pmc": "PMC10400372",
+  "lv": "全文"
+ },
+ "37550004": {
+  "t": "EULAR recommendations for the use of imaging in large vessel vasculitis in clinical practice: 2023 update",
+  "s": "Dejaco et al. Ann Rheum Dis 2024;83:741-751",
+  "doi": "10.1136/ard-2023-224543",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "37632503": {
+  "t": "Quantitative Late Gadolinium Enhancement Cardiac Magnetic Resonance and Sudden Death in Hypertrophic Cardiomyopathy: A Meta-Analysis",
+  "s": "Kiaos et al. JACC Cardiovasc Imaging 2024;17:489-497",
+  "doi": "10.1016/j.jcmg.2023.07.005",
+  "pmc": "",
   "lv": "摘要"
  },
  "37634135": {
@@ -608,11 +1231,32 @@
   "pmc": "PMC7615400",
   "lv": "摘要"
  },
+ "38016680": {
+  "t": "Utilities and Limitations of Cardiac Magnetic Resonance Imaging in Dilated Cardiomyopathy",
+  "s": "Cha et al. Korean J Radiol 2023;24:1200-1220",
+  "doi": "10.3348/kjr.2023.0531",
+  "pmc": "PMC10700999",
+  "lv": "全文"
+ },
+ "38019324": {
+  "t": "Cardiac CT Beyond Coronaries: Focus on Structural Heart Disease",
+  "s": "Hell et al. Curr Heart Fail Rep 2023;20:484-492",
+  "doi": "10.1007/s11897-023-00635-9",
+  "pmc": "PMC10746749",
+  "lv": "全文"
+ },
  "38042167": {
   "t": "Low-dose CT screening among never-smokers with or without a family history of lung cancer in Taiwan: a prospective cohort study",
   "s": "Chang et al. Lancet Respir Med 2024;12:141-152",
   "doi": "10.1016/S2213-2600(23)00338-7",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "38058605": {
+  "t": "Association between late gadolinium enhancement and outcome in dilated cardiomyopathy: A meta-analysis",
+  "s": "Feng et al. World J Radiol 2023;15:324-337",
+  "doi": "10.4329/wjr.v15.i11.324",
+  "pmc": "PMC10696187",
   "lv": "摘要"
  },
  "38070600": {
@@ -629,12 +1273,19 @@
   "pmc": "",
   "lv": "摘要"
  },
- "38300206": {
-  "t": "ACR Lung-RADS v2022: Assessment Categories and Management Recommendations",
-  "s": "Christensen et al. Chest 2024;165:738-753",
-  "doi": "10.1016/j.chest.2023.10.028",
-  "pmc": "",
-  "lv": "摘要"
+ "38219955": {
+  "t": "SCMR expert consensus statement for cardiovascular magnetic resonance of patients with a cardiac implantable electronic device",
+  "s": "Kim et al. J Cardiovasc Magn Reson 2024;26:100995",
+  "doi": "10.1016/j.jocmr.2024.100995",
+  "pmc": "PMC11211236",
+  "lv": "全文"
+ },
+ "38276116": {
+  "t": "TNM Staging System in Thymoma: A Critical Appraisal?",
+  "s": "Ambrogi et al. J Clin Med 2024;13:",
+  "doi": "10.3390/jcm13020610",
+  "pmc": "PMC10817025",
+  "lv": "全文"
  },
  "38411514": {
   "t": "Fleischner Society: Glossary of Terms for Thoracic Imaging",
@@ -643,12 +1294,40 @@
   "pmc": "PMC10902601",
   "lv": "摘要"
  },
+ "38445227": {
+  "t": "The Luftsichel Sign is Still in Effect",
+  "s": "Boira Enrique et al. Open Respir Arch 2024;6:100305",
+  "doi": "10.1016/j.opresp.2024.100305",
+  "pmc": "PMC10912677",
+  "lv": "全文"
+ },
  "38447919": {
   "t": "The International Association for the Study of Lung Cancer Lung Cancer Staging Project: Proposals for Revision of the TNM Stage Groups in the Forthcoming (Ninth) Edition of the TNM Classification for Lung Cancer",
   "s": "Rami-Porta et al. J Thorac Oncol 2024;19:1007-1027",
   "doi": "10.1016/j.jtho.2024.02.011",
   "pmc": "",
   "lv": "摘要"
+ },
+ "38453814": {
+  "t": "Coronary computed tomography angiography for clinical practice",
+  "s": "Yoshida et al. Jpn J Radiol 2024;42:555-580",
+  "doi": "10.1007/s11604-024-01543-1",
+  "pmc": "PMC11139719",
+  "lv": "全文"
+ },
+ "38482187": {
+  "t": "Imaging of pleural disease",
+  "s": "Hassan et al. Breathe (Sheff) 2024;20:230172",
+  "doi": "10.1183/20734735.0172-2023",
+  "pmc": "PMC10928554",
+  "lv": "全文"
+ },
+ "38505069": {
+  "t": "The role of computed tomography prior to transcatheter aortic valve implantation: preprocedural planning and simultaneous coronary artery assessment",
+  "s": "Renker et al. J Thorac Dis 2024;16:833-838",
+  "doi": "10.21037/jtd-23-1384",
+  "pmc": "PMC10944746",
+  "lv": "全文"
  },
  "38532817": {
   "t": "2024 Guidelines of the Taiwan Society of Cardiology for the Diagnosis and Treatment of Heart Failure with Preserved Ejection Fraction",
@@ -685,12 +1364,26 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "38673024": {
+  "t": "Chest Radiography Pearls in Select Adult Congenital Heart Disease",
+  "s": "Schiavone et al. J Pers Med 2024;14:",
+  "doi": "10.3390/jpm14040397",
+  "pmc": "PMC11051131",
+  "lv": "全文"
+ },
  "38740044": {
   "t": "Extended pleurectomy decortication and chemotherapy versus chemotherapy alone for pleural mesothelioma (MARS 2): a phase 3 randomised controlled trial",
   "s": "Lim et al. Lancet Respir Med 2024;12:457-466",
   "doi": "10.1016/S2213-2600(24)00119-X",
   "pmc": "PMC11136673",
   "lv": "摘要"
+ },
+ "38743805": {
+  "t": "2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower Extremity Peripheral Artery Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+  "s": "Gornik et al. Circulation 2024;149:e1313-e1410",
+  "doi": "10.1161/CIR.0000000000001251",
+  "pmc": "PMC12782132",
+  "lv": "全文"
  },
  "38767614": {
   "t": "Dupilumab for COPD with Blood Eosinophil Evidence of Type 2 Inflammation",
@@ -720,11 +1413,32 @@
   "pmc": "PMC11598664",
   "lv": "摘要"
  },
+ "38918179": {
+  "t": "Safety of magnetic resonance imaging in patients with cardiac implantable electronic devices and abandoned or epicardial leads: a systematic review and meta-analysis",
+  "s": "Meier et al. Europace 2024;26",
+  "doi": "10.1093/europace/euae165",
+  "pmc": "PMC11200101",
+  "lv": "摘要"
+ },
+ "38999486": {
+  "t": "Coronary Artery Anomalies: A Computed Tomography Angiography Pictorial Review",
+  "s": "Baz et al. J Clin Med 2024;13:",
+  "doi": "10.3390/jcm13133920",
+  "pmc": "PMC11242126",
+  "lv": "全文"
+ },
  "39026064": {
   "t": "Prevalence and progression rate of interstitial lung abnormalities detected on thoracic CT: a systematic review and meta-analysis",
   "s": "Hwang et al. Eur Radiol 2025;35:276-288",
   "doi": "10.1007/s00330-024-10952-9",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "39044038": {
+  "t": "Meta-analysis of [18F]FDG-PET/CT in pulmonary sarcoidosis",
+  "s": "Donnelly et al. Eur Radiol 2025;35:2222-2232",
+  "doi": "10.1007/s00330-024-10949-4",
+  "pmc": "PMC11913913",
   "lv": "摘要"
  },
  "39086069": {
@@ -733,6 +1447,41 @@
   "doi": "10.1097/RLU.0000000000005376",
   "pmc": "",
   "lv": "摘要"
+ },
+ "39090512": {
+  "t": "The radiologist's role in detecting systemic anticancer therapy-related interstitial lung disease: an educational review",
+  "s": "Dinkel et al. Insights Imaging 2024;15:191",
+  "doi": "10.1186/s13244-024-01771-z",
+  "pmc": "PMC11294314",
+  "lv": "全文"
+ },
+ "39111992": {
+  "t": "Pericardial Diseases: International Position Statement on New Concepts and Advances in Multimodality Cardiac Imaging",
+  "s": "Klein et al. JACC Cardiovasc Imaging 2024;17:937-988",
+  "doi": "10.1016/j.jcmg.2024.04.010",
+  "pmc": "PMC12156183",
+  "lv": "全文"
+ },
+ "39131217": {
+  "t": "Computed Tomography in Infectious Endocarditis",
+  "s": "Dalebout et al. J Soc Cardiovasc Angiogr Interv 2024;3:101292",
+  "doi": "10.1016/j.jscai.2023.101292",
+  "pmc": "PMC11308100",
+  "lv": "全文"
+ },
+ "39161582": {
+  "t": "Imaging of thymic epithelial tumors-a clinical practice review",
+  "s": "Koyasu Mediastinum 2024;8:41",
+  "doi": "10.21037/med-23-66",
+  "pmc": "PMC11330907",
+  "lv": "全文"
+ },
+ "39207643": {
+  "t": "Cardiovascular imaging in cardio-oncology",
+  "s": "Tamaki et al. Jpn J Radiol 2024;42:1372-1380",
+  "doi": "10.1007/s11604-024-01636-x",
+  "pmc": "PMC11588866",
+  "lv": "全文"
  },
  "39213187": {
   "t": "Beta-Blocker Interruption or Continuation after Myocardial Infarction",
@@ -790,6 +1539,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "39363908": {
+  "t": "Imaging of thoracic tuberculosis: pulmonary and extrapulmonary",
+  "s": "Pattamapaspong et al. BJR Open 2024;6:tzae031",
+  "doi": "10.1093/bjro/tzae031",
+  "pmc": "PMC11449295",
+  "lv": "全文"
+ },
  "39412205": {
   "t": "Intra-operative and post-operative management of conduits for coronary artery bypass grafting: a clinical consensus statement of the European Society of Cardiology Working Group on Cardiovascular Surgery and the European Association for Cardio-Thoracic Surgery Coronary Task Force",
   "s": "Sandner et al. Eur Heart J 2025;46:19-34",
@@ -810,6 +1566,13 @@
   "doi": "10.1161/CIRCULATIONAHA.124.072364",
   "pmc": "PMC11789609",
   "lv": "摘要"
+ },
+ "39532741": {
+  "t": "[Plaque characterization and individualized risk assessment]",
+  "s": "Brendel et al. Radiologie (Heidelb) 2024;64:946-955",
+  "doi": "10.1007/s00117-024-01385-y",
+  "pmc": "PMC11602846",
+  "lv": "全文"
  },
  "39545892": {
   "t": "Echocardiographic Evaluation of Chronic Aortic Regurgitation: Comparison With Cardiac Magnetic Resonance and Implications for Guideline Recommendations",
@@ -888,6 +1651,13 @@
   "pmc": "PMC11666470",
   "lv": "全文"
  },
+ "39728220": {
+  "t": "Current Role of CT Pulmonary Angiography in Pulmonary Embolism: A State-of-the-Art Review",
+  "s": "Diaz-Lorenzo et al. J Imaging 2024;10:",
+  "doi": "10.3390/jimaging10120323",
+  "pmc": "PMC11678867",
+  "lv": "全文"
+ },
  "39738560": {
   "t": "Coronary CTA and CT-FFR in trans-catheter aortic valve implantation candidates: a systematic review and meta-analysis",
   "s": "Becker et al. Eur Radiol 2025;35:1552-1569",
@@ -902,6 +1672,13 @@
   "pmc": "PMC11702006",
   "lv": "全文"
  },
+ "39801632": {
+  "t": "Multimodality Imaging in the Diagnostic Work-Up of Patients With Cardiac Masses: JACC: CardioOncology State-of-the-Art Review",
+  "s": "Angeli et al. JACC CardioOncol 2024;6:847-862",
+  "doi": "10.1016/j.jaccao.2024.09.006",
+  "pmc": "PMC11711820",
+  "lv": "全文"
+ },
  "39863372": {
   "t": "Coronary CT angiography-guided management of patients with stable chest pain: 10-year outcomes from the SCOT-HEART randomised controlled trial in Scotland",
   "s": "Williams et al. Lancet 2025;405:329-337",
@@ -914,6 +1691,13 @@
   "s": "Mastrodicasa et al. Radiology 2025;314:e240516",
   "doi": "10.1148/radiol.240516",
   "pmc": "PMC11783164",
+  "lv": "摘要"
+ },
+ "39903606": {
+  "t": "The role of cardiovascular multimodality imaging in the evaluation of Anderson-Fabry disease: from early diagnosis to therapy monitoring",
+  "s": "Cameli et al. Eur Heart J Cardiovasc Imaging 2025;26:814-829",
+  "doi": "10.1093/ehjci/jeaf038",
+  "pmc": "",
   "lv": "摘要"
  },
  "39910551": {
@@ -1133,6 +1917,20 @@
   "pmc": "PMC12450518",
   "lv": "摘要"
  },
+ "40409881": {
+  "t": "ACR Appropriateness Criteria® Imaging for Pulmonary Embolism, Known Clot",
+  "s": "Expert Panel on Cardiac Imaging et al. J Am Coll Radiol 2025;22:S261-S273",
+  "doi": "10.1016/j.jacr.2025.02.028",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40429451": {
+  "t": "Extended Focused Assessment with Sonography for Trauma in the Emergency Department: A Comprehensive Review",
+  "s": "Bella et al. J Clin Med 2025;14:",
+  "doi": "10.3390/jcm14103457",
+  "pmc": "PMC12112529",
+  "lv": "全文"
+ },
  "40454642": {
   "t": "Overall Survival with Neoadjuvant Nivolumab plus Chemotherapy in Lung Cancer",
   "s": "Forde et al. N Engl J Med 2025;393:741-752",
@@ -1168,6 +1966,13 @@
   "pmc": "PMC12131415",
   "lv": "摘要"
  },
+ "40467149": {
+  "t": "Global Practices in Cardiac Imaging for Cardiac Sarcoidosis: A Survey Study of International Experts With Delphi Consensus",
+  "s": "Kafil et al. JACC Cardiovasc Imaging 2025;18:679-692",
+  "doi": "10.1016/j.jcmg.2025.02.010",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "40473449": {
   "t": "Efficacy and safety of first-line maintenance therapy with lurbinectedin plus atezolizumab in extensive-stage small-cell lung cancer (IMforte): a randomised, multicentre, open-label, phase 3 trial",
   "s": "Paz-Ares et al. Lancet 2025;405:2129-2143",
@@ -1175,12 +1980,26 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "40479037": {
+  "t": "Multi-Modality Imaging in Coronary Anomalies: Focus on Anomalous Aortic Origin of Coronary Arteries",
+  "s": "Capponi et al. Echocardiography 2025;42:e70213",
+  "doi": "10.1111/echo.70213",
+  "pmc": "PMC12143588",
+  "lv": "全文"
+ },
  "40479495": {
   "t": "Aortic root dilation in bicuspid aortic valve disease: impact on dissection risk and evaluation of guideline-based surgical thresholds - a retrospective cohort study",
   "s": "Gao et al. Int J Surg 2025;111:5809-5820",
   "doi": "10.1097/JS9.0000000000002657",
   "pmc": "PMC12430729",
   "lv": "摘要"
+ },
+ "40490224": {
+  "t": "Multimodality Imaging in Presurgical Evaluation of Total Anomalous Pulmonary Venous Connection: Single-Center Practice Variability and a Systematic Review of Diagnostic Error",
+  "s": "Stanley et al. J Am Soc Echocardiogr 2025;38:924-931",
+  "doi": "10.1016/j.echo.2025.05.020",
+  "pmc": "PMC12354200",
+  "lv": "全文"
  },
  "40503713": {
   "t": "A Randomized Trial of Acute Normovolemic Hemodilution in Cardiac Surgery",
@@ -1231,6 +2050,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "40656514": {
+  "t": "Non-invasive imaging in acute and chronic pulmonary embolism",
+  "s": "Mak et al. BJR Open 2025;7:tzaf005",
+  "doi": "10.1093/bjro/tzaf005",
+  "pmc": "PMC12254125",
+  "lv": "全文"
+ },
  "40679934": {
   "t": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
   "s": "Jones et al. Am J Respir Crit Care Med 2026;212:24-44",
@@ -1266,6 +2092,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "40799208": {
+  "t": "Progressive pulmonary fibrosis: current perspectives in diagnostic imaging",
+  "s": "Agarwal et al. BJR Open 2025;7:tzaf018",
+  "doi": "10.1093/bjro/tzaf018",
+  "pmc": "PMC12341687",
+  "lv": "全文"
+ },
  "40810585": {
   "t": "Lung Ultrasound Findings and Algorithms to Detect Pneumonia: A Systematic Review and Diagnostic Testing Meta-Analysis",
   "s": "Padrao et al. Crit Care Med 2025;53:e2271-e2281",
@@ -1277,6 +2110,13 @@
   "t": "Red Cell Transfusion in Acute Myocardial Infarction: AABB International Clinical Practice Guidelines",
   "s": "Pagano et al. Ann Intern Med 2025;178:1469-1477",
   "doi": "10.7326/ANNALS-25-00706",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40836019": {
+  "t": "Prognostic value of late gadolinium enhancement on cardiac magnetic resonance imaging for non-sustained ventricular tachycardia and sudden cardiac death in hypertrophic cardiomyopathy: a meta-analysis",
+  "s": "Siddiqi et al. Eur Radiol 2026;36:1158-1169",
+  "doi": "10.1007/s00330-025-11961-y",
   "pmc": "",
   "lv": "摘要"
  },
@@ -1293,6 +2133,13 @@
   "doi": "10.1016/j.jchf.2025.102614",
   "pmc": "PMC13537435",
   "lv": "摘要"
+ },
+ "40873372": {
+  "t": "Updates on Cardiac MRI and PET Imaging for the Diagnosis and Monitoring of Cardiac Sarcoidosis",
+  "s": "Oyama-Manabe et al. Korean J Radiol 2025;26:804-816",
+  "doi": "10.3348/kjr.2025.0148",
+  "pmc": "PMC12394825",
+  "lv": "全文"
  },
  "40879434": {
   "t": "Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction",
@@ -1420,6 +2267,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "40923950": {
+  "t": "Outcomes of Left Atrial Appendage Patency After Device Closure Detected by Cardiac CT: A Meta-Analysis",
+  "s": "Jacquemyn et al. JACC Cardiovasc Imaging 2025;18:1348-1359",
+  "doi": "10.1016/j.jcmg.2025.07.018",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "40934635": {
   "t": "Pulmonary ultrasound versus chest radiography in the diagnosis of community-acquired pneumonia in adults: an updated systematic review and meta-analysis",
   "s": "Vera-Ponce et al. Respir Med Res 2025;88:101200",
@@ -1453,6 +2307,13 @@
   "s": "Hatter et al. Lancet 2025;406:1473-1483",
   "doi": "10.1016/S0140-6736(25)00861-X",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "41051153": {
+  "t": "Photon-counting detector computed tomography for the assessment of coronary stents and in-stent restenosis",
+  "s": "Shin et al. EuroIntervention 2025;21:e1137-e1146",
+  "doi": "10.4244/EIJ-D-25-00257",
+  "pmc": "PMC12477506",
   "lv": "摘要"
  },
  "41051555": {
@@ -1539,6 +2400,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "41193046": {
+  "t": "ACR Appropriateness Criteria® Management of Acute Pulmonary Embolism",
+  "s": "Expert Panel on Interventional Radiology et al. J Am Coll Radiol 2025;22:S586-S596",
+  "doi": "10.1016/j.jacr.2025.08.039",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "41205227": {
   "t": "Liberal or Restrictive Postoperative Transfusion in Patients at High Cardiac Risk: The TOP Randomized Clinical Trial",
   "s": "Kougias et al. JAMA 2025;334:2197-2207",
@@ -1609,12 +2477,26 @@
   "pmc": "PMC12629914",
   "lv": "摘要"
  },
+ "41286932": {
+  "t": "New insights on Bronchial Artery Embolization (BAE) for hemoptysis: a systematic review",
+  "s": "Ravetta et al. BMC Pulm Med 2025;25:541",
+  "doi": "10.1186/s12890-025-04000-5",
+  "pmc": "PMC12642276",
+  "lv": "摘要"
+ },
  "41287089": {
   "t": "Small versus large bore chest tube in traumatic hemothorax, hemopneumothorax, and pneumothorax: a meta-analysis of randomized controlled trials with trial sequential analysis",
   "s": "Granieri et al. World J Emerg Surg 2025;20:87",
   "doi": "10.1186/s13017-025-00655-x",
   "pmc": "PMC12642181",
   "lv": "摘要"
+ },
+ "41295559": {
+  "t": "Spontaneous Pneumothorax: A Review of Underlying Etiologies and Diagnostic Imaging Modalities",
+  "s": "Jain et al. Tomography 2025;11:",
+  "doi": "10.3390/tomography11110125",
+  "pmc": "PMC12656181",
+  "lv": "全文"
  },
  "41318539": {
   "t": "Comparative meta-analysis of robot- and video-assisted surgery for thymoma: efficacy, learning curve, and economic burden in 7347 patients",
@@ -1679,6 +2561,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "41524046": {
+  "t": "Cardiac Computed Tomography in Structural Heart Interventions: From Preprocedural Planning to Procedural Strategy",
+  "s": "Mitsis et al. Rev Cardiovasc Med 2025;26:46998",
+  "doi": "10.31083/RCM46998",
+  "pmc": "PMC12781025",
+  "lv": "全文"
+ },
  "41539743": {
   "t": "The Canadian Cardiovascular Society/Canadian Heart Rhythm Society Comprehensive Guidelines for the Selection, Implantation, and Management of Patients With Cardiac Implantable Electronic Devices",
   "s": "Primary Panel: et al. Can J Cardiol 2026;42:1-68",
@@ -1707,11 +2596,25 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "41682631": {
+  "t": "Multimodality Imaging Approach in Diagnosis and Follow-Up of Aortic Coarctation in Adulthood",
+  "s": "La Mura et al. J Clin Med 2026;15:",
+  "doi": "10.3390/jcm15030949",
+  "pmc": "PMC12898374",
+  "lv": "全文"
+ },
  "41682880": {
   "t": "Clinical and Imaging Features of Aortic Penetrating Atherosclerotic Ulcers: A Systematic Review and Meta-Analysis",
   "s": "Esfahanian et al. J Clin Med 2026;15",
   "doi": "10.3390/jcm15031200",
   "pmc": "PMC12897750",
+  "lv": "摘要"
+ },
+ "41686239": {
+  "t": "Clinical use of coronary computed tomography angiography-derived fractional flow reserve: expert consensus by an International Working Group",
+  "s": "Tang et al. Eur Radiol 2026;36:5303-5316",
+  "doi": "10.1007/s00330-025-12313-6",
+  "pmc": "",
   "lv": "摘要"
  },
  "41701146": {
@@ -1742,6 +2645,13 @@
   "pmc": "PMC13234417",
   "lv": "摘要"
  },
+ "41721805": {
+  "t": "ACR Appropriateness Criteria® Radiologic Management of Pulmonary Nodules and Masses: Update 2025",
+  "s": "Expert Panel on Interventional Radiology et al. J Am Coll Radiol 2026;23:915-927",
+  "doi": "10.1016/j.jacr.2026.01.027",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "41721806": {
   "t": "ACR Appropriateness Criteria® Evaluation of Cardiac Masses",
   "s": "Expert Panel on Cardiac Imaging et al. J Am Coll Radiol 2026;23:637-657",
@@ -1755,6 +2665,13 @@
   "doi": "10.1016/j.avsg.2026.01.040",
   "pmc": "",
   "lv": "摘要"
+ },
+ "41742658": {
+  "t": "Radiologic patterns of interstitial lung disease: a pictorial review based on the 2025 European Respiratory Society/American Thoracic Society Classification",
+  "s": "Ufuk. Diagn Interv Radiol 2026;32:643-654",
+  "doi": "10.4274/dir.2026.263751",
+  "pmc": "PMC13530495",
+  "lv": "全文"
  },
  "41763237": {
   "t": "Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus medical thoracoscopy with talc poudrage alone for patients with symptomatic malignant pleural effusion (TACTIC): a randomised, controlled phase 3 trial",
@@ -1804,6 +2721,13 @@
   "doi": "10.1056/NEJMoa2512911",
   "pmc": "",
   "lv": "摘要"
+ },
+ "41823230": {
+  "t": "Implications of the 2024 American Heart Association Classification of Cardiac Sarcoidosis: Characteristics and Outcome of Patients Across the Continuum of Diagnostic Likelihood",
+  "s": "Mälkönen et al. J Am Heart Assoc 2026;15:e042020",
+  "doi": "10.1161/JAHA.125.042020",
+  "pmc": "PMC13055670",
+  "lv": "全文"
  },
  "41823895": {
   "t": "Summary of the International Society for Heart and Lung Transplantation (ISHLT) Consensus Conference on Graft Dysfunction within the First 72 hours after Heart Transplantation: A 10-year Update",
@@ -1896,6 +2820,13 @@
   "pmc": "PMC13050068",
   "lv": "摘要"
  },
+ "41954473": {
+  "t": "Pneumocystis jirovecii Pneumonia: Typical and Atypical CT Findings in a Large Cohort of Immunocompromised Patients with and without HIV",
+  "s": "Pulsipher et al. Radiol Cardiothorac Imaging 2026;8:e250171",
+  "doi": "10.1148/ryct.250171",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "41954543": {
   "t": "Applying the 2025 ESC/EACTS Recommendations for the Treatment of Severe Tricuspid Regurgitation to Real-World Practice",
   "s": "Stolz et al. JACC Cardiovasc Interv 2026;19:843-853",
@@ -1945,6 +2876,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "42036803": {
+  "t": "Pictorial review: a step-by-step guide to coronary CT angiography with photon-counting detector CT",
+  "s": "Xie et al. Br J Radiol 2026;99:1518-1528",
+  "doi": "10.1093/bjr/tqag095",
+  "pmc": "PMC13389075",
+  "lv": "全文"
+ },
  "42070896": {
   "t": "Recommendations for the Identification and Mitigation of Cardiac Ultrasound Artifacts: A Guideline from the American Society of Echocardiography",
   "s": "Saric et al. J Am Soc Echocardiogr 2026;39:435-475",
@@ -1963,6 +2901,20 @@
   "t": "2026 American Association for Thoracic Surgery Expert Consensus Document: Diagnosis and management of heparin-induced thrombocytopenia in patients who undergo cardiac surgery",
   "s": "Chatterjee et al. J Thorac Cardiovasc Surg 2026;172:487-509.e3",
   "doi": "10.1016/j.jtcvs.2026.03.619",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42126966": {
+  "t": "CT Manifestations of HIV-associated Pulmonary Infections and Noninfectious Mimics in the Era of Antiretroviral Therapy",
+  "s": "Volin et al. Radiographics 2026;46:e250056",
+  "doi": "10.1148/rg.250056",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42142830": {
+  "t": "Tract Embolization versus No Embolization after CT-Guided Lung Biopsy: A Systematic Review and Meta-Analysis",
+  "s": "Araruna Giancristoforo et al. J Vasc Interv Radiol 2026;37:108853",
+  "doi": "10.1016/j.jvir.2026.108853",
   "pmc": "",
   "lv": "摘要"
  },
@@ -2001,6 +2953,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "42225572": {
+  "t": "Modernizing Aortic Dissection Classification in the Era of Endovascular and Hybrid Repair: Implications for Radiology Reporting",
+  "s": "Soon et al. Korean J Radiol 2026;27:518-531",
+  "doi": "10.3348/kjr.2025.1511",
+  "pmc": "PMC13236439",
+  "lv": "全文"
+ },
+ "42236373": {
+  "t": "Fractional flow reserve in coronary computed tomography angiography: An expert consensus document of the society of cardiovascular computed tomography (SCCT) and the society for cardiovascular angiography and interventions (SCAI). Endorsed by the American college of cardiology (ACC)",
+  "s": "Weir-McCall et al. J Cardiovasc Comput Tomogr 2026;20:316-332",
+  "doi": "10.1016/j.jcct.2026.05.006",
+  "pmc": "",
+  "lv": "僅書目（PubMed 無摘要）"
+ },
  "42248416": {
   "t": "Management of anticoagulation in patients with heparin-induced thrombocytopenia requiring cardiac surgery with cardiopulmonary bypass: guidance from the ISTH SSC on Perioperative and Critical Care Haemostasis and Thrombosis",
   "s": "Pishko et al. J Thromb Haemost 2026;24:3369-3391",
@@ -2021,6 +2987,13 @@
   "doi": "10.1016/S2213-2600(26)00158-X",
   "pmc": "",
   "lv": "摘要"
+ },
+ "42272648": {
+  "t": "Imaging features of lung cancer with cystic airspaces: clinical utility, challenges, and perspectives",
+  "s": "Hu et al. Front Oncol 2026;16:1764251",
+  "doi": "10.3389/fonc.2026.1764251",
+  "pmc": "PMC13246341",
+  "lv": "全文"
  },
  "42306754": {
   "t": "Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a systematic review and meta-analysis",
@@ -2110,6 +3083,13 @@
   "t": "Pulmonary Embolism Reporting and Data System (PE-RADS™) v2026 for the Diagnosis of Acute Pulmonary Embolism on CT and MR Angiography",
   "s": "Koweek et al. Chest 2026;170:1576-1592",
   "doi": "10.1016/j.chest.2026.06.006",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42479005": {
+  "t": "Comparison of Photon-Counting and Energy-Integrating Computed Coronary Tomography Angiography for Coronary Artery Disease: A Systematic Review and Meta-Analysis",
+  "s": "Kurugalage et al. JACC Cardiovasc Imaging 2026;19:1346-1359",
+  "doi": "10.1016/j.jcmg.2026.05.021",
   "pmc": "",
   "lv": "摘要"
  },
@@ -2344,6 +3324,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "42704079": {
+  "t": "Prognostic value of cardiac magnetic resonance global T2 mapping in patients with takotsubo syndrome",
+  "s": "Kadoya et al. Eur Heart J Cardiovasc Imaging 2026;27:1955-1966",
+  "doi": "10.1093/ehjci/jeag243",
+  "pmc": "PMC13721763",
+  "lv": "摘要"
+ },
  "42705705": {
   "t": "European Respiratory Society clinical practice guidelines update for the treatment of pulmonary arterial hypertension",
   "s": "Kovacs et al. Eur Respir J 2026;68",
@@ -2364,6 +3351,13 @@
   "doi": "10.1016/j.athoracsur.2026.08.021",
   "pmc": "",
   "lv": "摘要"
+ },
+ "42763611": {
+  "t": "Foregut mediastinal cysts: a narrative review",
+  "s": "Goertzen et al. Mediastinum 2026;10:37",
+  "doi": "10.21037/med-2025-1-59",
+  "pmc": "PMC13589323",
+  "lv": "全文"
  },
  "42790620": {
   "t": "2026 Revised recommendations of the American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: Staging and multidisciplinary management of patients with early-stage non-small cell lung cancer",
@@ -2526,6 +3520,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "43162190": {
+  "t": "Clinical Boundaries and Appropriate Use of Lung Ultrasound in Pediatrics: A Delphi Study",
+  "s": "Parri et al. Pediatr Pulmonol 2026;61:e71956",
+  "doi": "10.1002/ppul.71956",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "43165941": {
   "t": "Thymic epithelial tumours: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
   "s": "Girard et al. ESMO Open 2026;11:108635",
@@ -2537,6 +3538,13 @@
   "t": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
   "s": "Khera et al. J Am Coll Cardiol 2026;88:e3873-e3972",
   "doi": "10.1016/j.jacc.2026.08.038",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "43179124": {
+  "t": "Diagnosis and treatment of ATTR wild type amyloidosis: ISA guidelines",
+  "s": "Palladini et al. Amyloid 2026;:1-27",
+  "doi": "10.1080/13506129.2026.2774868",
   "pmc": "",
   "lv": "摘要"
  },
@@ -2560,6 +3568,20 @@
   "doi": "10.1159/000551141",
   "pmc": "",
   "lv": "摘要"
+ },
+ "43194622": {
+  "t": "Management of Adult Bronchiectasis: Consensus-Based Guidelines of the German Respiratory Society",
+  "s": "Ringshausen et al. Respiration 2026;105:1360-1432",
+  "doi": "10.1159/000551643",
+  "pmc": "",
+  "lv": "全文（部分頁面，含影像診斷章節）"
+ },
+ "43203052": {
+  "t": "Guideline on the Clinical Use of Ultrasound-Enhancing Agents in Cardiology Applications - 2026",
+  "s": "Mathias Junior et al. Arq Bras Cardiol 2026;123:e20260860",
+  "doi": "10.36660/abc.20260860",
+  "pmc": "PMC13885307",
+  "lv": "全文"
  },
  "43247978": {
   "t": "Echocardiographic outcomes and cardiac remodeling after balloon-expandable TAVR vs. SAVR: a generation-stratified meta-analysis of randomized trials",
