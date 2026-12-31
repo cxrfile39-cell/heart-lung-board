@@ -26,6 +26,23 @@
    "o": 1
   },
   {
+   "s": "2027-02-11",
+   "e": "2027-02-14",
+   "n": "ACTI 2027",
+   "t": "6th Asian Congress of Thoracic Imaging（亞洲胸腔影像），與 JSPFI、JSCTS 聯合舉行",
+   "c": "日本 Nagoya",
+   "v": "Wink Aichi",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "放射"
+   ],
+   "dl": [],
+   "u": "https://www.acti2027.com/en/",
+   "o": 1
+  },
+  {
    "s": "2027-02-17",
    "e": "2027-02-20",
    "n": "SCMR 2027",
@@ -123,7 +140,7 @@
    "e": "2027-03-18",
    "n": "SCMR/TRS 課程",
    "t": "SCMR/TRS Joint Level 1 Hybrid Course（心臟 MRI 課程）",
-   "c": "台灣／線上",
+   "c": "台灣 台北／線上",
    "v": "",
    "org": [
     "heart"
@@ -135,7 +152,7 @@
    "dl": [],
    "u": "https://scmr.org/",
    "o": 1,
-   "note": "3/14 線上、3/18 實體；細節尚未公布"
+   "note": "3/14 線上；3/18 實體課在 ASCI 2027 會場舉行"
   },
   {
    "s": "2027-03-17",
@@ -159,6 +176,24 @@
    ],
    "u": "https://www.iaslc.org/node/39179",
    "o": 1
+  },
+  {
+   "s": "2027-03-18",
+   "e": "2027-03-20",
+   "n": "ASCI 2027",
+   "t": "Asian Society of Cardiovascular Imaging 20th Congress（亞洲心血管影像學會）",
+   "c": "台灣 台北",
+   "v": "台大醫院國際會議中心",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "放射"
+   ],
+   "dl": [],
+   "u": "https://www.asci2027.org/",
+   "o": 1,
+   "note": "中華民國放射線醫學會合辦；官網標題另寫 3/18–21，請以最新議程為準"
   },
   {
    "s": "2027-03-19",
