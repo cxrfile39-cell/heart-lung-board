@@ -5,7 +5,7 @@
 | 檔案 | 內容 | 更新方式 |
 |---|---|---|
 | `index.html` | 網頁本體（先選心臟／肺臟，再選科別） | 改版時才動 |
-| `data.json` | 49 個主題的重點指引（含一句繁中重點）、搜尋關鍵字、期刊 | 每週一由 Claude 排程更新 |
+| `data.json` | 50 個主題的重點指引（含一句繁中重點）、搜尋關鍵字、期刊 | 每週一由 Claude 排程更新 |
 | `feed.json`、`abstracts.json` | PubMed 最新文章與摘要 | GitHub Actions 每天自動產生，不要手改 |
 | `handbook/` | 心臟、肺臟重點筆記（見 `handbook/README.md`） | 每週一由 Claude 排程更新 |
 | `nhi.html` | 心肺用藥健保給付規定，讀取同網域 `/-nhi-drug-rules/data/` | 該站改網址或格式時才動 |

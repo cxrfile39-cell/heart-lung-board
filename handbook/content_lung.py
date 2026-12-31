@@ -436,6 +436,11 @@ chap("lr-eso", "胸腔放射｜食道癌影像 Esophageal cancer imaging", "", [
   ("Add bronchoscopy for upper thoracic tumors. For distal adenocarcinoma that is cT3–4 or node-positive, add laparoscopy with peritoneal cytology (SEOM 2025).", "41784706 | 41784706"),
   ("cT2N0 is often wrong: upstaging after resection ranged from 21.4% to 63.4% across studies.", "41785274"),
  ]),
+ ("Recent studies", [
+  ("Routine chest CT can show esophageal cancer but misses many: suspicion on CT was 92.9% specific and 63.5% sensitive (85 cancers, 85 controls). Hiatal hernia was often present in missed cases.", "42838881 | 42838881"),
+  ("After preoperative therapy, MRI beat CT for tracheal invasion (AUC 0.943–0.990 vs 0.529–0.706), with better reader agreement. Only 26 patients: use MRI when CT is equivocal.", "41137917 | 41137917"),
+  ("STIRMCO, 60 patients: MRI plus PET/CT separated curative from palliative disease with an AUC of 0.92, not significantly different from CT, EUS and PET/CT (0.78).", "40379940"),
+ ]),
  ("MRI technique", [
   ("T2-weighted imaging separates the wall layers and shows fat invasion (T3). Do not use fat saturation routinely, because it hides fat infiltration.", "40282527 | 40282527"),
   ("Diffusion b-values used in studies: 600–1000.", "40282527"),

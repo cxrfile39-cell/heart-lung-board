@@ -2643,6 +2643,70 @@
    ]
   },
   {
+   "id": "esoimg",
+   "grp": "lrad",
+   "name": "Esophageal Cancer Imaging 食道癌影像",
+   "q": "((\"esophageal cancer\"[tiab] OR \"oesophageal cancer\"[tiab] OR \"esophageal carcinoma\"[tiab] OR \"esophageal squamous\"[tiab] OR \"oesophageal squamous\"[tiab] OR \"esophageal adenocarcinoma\"[tiab] OR esophagectomy[tiab] OR oesophagectomy[tiab]) AND (CT[ti] OR \"computed tomography\"[tiab] OR MRI[tiab] OR \"magnetic resonance\"[tiab] OR PET[tiab] OR \"endoscopic ultrasound\"[tiab] OR imaging[ti] OR radiomics[tiab] OR radiolog*[ti]))",
+   "j": [
+    "Radiology",
+    "Eur Radiol",
+    "Radiographics",
+    "Eur J Nucl Med Mol Imaging",
+    "Abdom Radiol (NY)",
+    "Chest",
+    "Am J Respir Crit Care Med",
+    "Eur Respir J",
+    "Lancet Respir Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Original",
+     "o": "Acad Radiol",
+     "t": "Sensitivity and Specificity of Chest CT for Detection of Esophageal Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42838881/",
+     "p": "胸部 CT 偵測食道癌（85 例與 85 例對照，回溯）：懷疑惡性時特異度 92.9%、敏感度 63.5%，不能取代內視鏡；合併裂孔疝氣時常漏看。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Original",
+     "o": "Eur Radiol",
+     "t": "MRI outperforms CT for tracheal and vascular invasion staging in esophageal cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41137917/",
+     "p": "術前治療後判斷氣管與大血管侵犯，MRI 評分的 AUC 與判讀一致性高於 CT；僅 26 例，建議 CT 不明確時加做 MRI。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Review",
+     "o": "Abdom Radiol (NY)",
+     "t": "Mastering esophageal cancer imaging: what radiologists need to know",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40481888/",
+     "p": "放射科醫師的食道癌影像回顧：偵測、TNM 分期，以及滲漏、狹窄、乳糜胸等術後併發症。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Original",
+     "o": "STIRMCO · Eur Radiol",
+     "t": "Evaluation of MRI for initial staging of esophageal cancer: the STIRMCO study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40379940/",
+     "p": "食道癌初始分期（60 例）：MRI 加 PET/CT 區分可治癒與緩和治療的 AUC 0.92，與 CT、EUS、PET/CT 組合相比未達統計差異。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2022-02",
+     "k": "Review",
+     "o": "Diagn Interv Imaging",
+     "t": "Imaging of postoperative complications following Ivor-Lewis esophagectomy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/34654670/",
+     "p": "Ivor Lewis 術後併發症影像：首選口服顯影劑 CT，但對吻合口瘻管敏感度有限，須搭配早期內視鏡。"
+    }
+   ]
+  },
+  {
    "id": "ildct",
    "grp": "lrad",
    "name": "ILD Imaging 間質性肺病影像",
