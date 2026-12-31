@@ -9,6 +9,7 @@
 | `feed.json`、`abstracts.json` | PubMed 最新文章與摘要 | GitHub Actions 每天自動產生，不要手改 |
 | `handbook/` | 心臟、肺臟重點筆記（見 `handbook/README.md`） | 每週一由 Claude 排程更新 |
 | `nhi.html` | 心肺用藥健保給付規定，讀取同網域 `/-nhi-drug-rules/data/` | 該站改網址或格式時才動 |
+| `meetings.html`、`meetings.json` | 心肺國際會議日期、地點、截止日（`o`：1 為官網確認，0 為第三方資料） | `meetings.json` 每週一由 Claude 排程更新 |
 | `scripts/build_feed.mjs` | 查詢 PubMed 的程式 | |
 
 - Secret `NCBI_API_KEY`（選用）：Settings → Secrets and variables → Actions；沒有也能跑，只是較慢。

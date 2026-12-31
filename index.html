@@ -325,10 +325,10 @@ header:not(.ctl) .ctrl{display:none}
  .big a{flex-direction:column;gap:3px;font-size:14px!important;min-height:60px!important}
  .tgl{grid-template-columns:1.75fr 1fr}#chipToggle,#ctlBtn{font-size:12.5px;padding:6px 3px}
 }
-.big{grid-template-columns:1.25fr 1.25fr 1fr}
+.big{grid-template-columns:1.15fr 1.15fr 1fr 1fr}
 .big a.nh,html.dk .big a.nh{background:none;color:var(--ink);border:1px solid var(--line);font-size:14px;font-weight:500}
-@media (max-width:700px){.big a.nh svg{display:none}}
-@media (min-width:1100px){.big{grid-template-columns:1fr 1fr 1fr}#themeBtn span{display:none}#themeBtn{padding:6px 8px}.big a.nh{font-size:13.5px!important}}
+@media (max-width:700px){.big a.nh svg{display:none}}@media (max-width:430px){.big a svg{display:none}}
+@media (min-width:1100px){.big{grid-template-columns:1fr 1fr}#themeBtn span{display:none}#themeBtn{padding:6px 8px}.big a.nh{font-size:13.5px!important}}
 .orgs{background:color-mix(in srgb,var(--ink) 9%,var(--head,var(--panel)))}html:not(.dk) .big a.nh{background:var(--panel)}html:not(.dk) .tbtn,html:not(.dk) header input[type=text],html:not(.dk) header .seg,html:not(.dk) header select{background:var(--panel)}
 </style>
 <script>try{if(localStorage.getItem("hl_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
@@ -337,7 +337,7 @@ header:not(.ctl) .ctrl{display:none}
 <body>
 <header class="open ctl">
   <div class="topband"><img class="logo" src="icons/icon-192.png?v=3" alt="" width="44" height="44"><div class="tb-main"><h1>心肺指引<span class="en">Heart &amp; Lung Guideline Board</span></h1></div><button id="themeBtn" class="tbtn" type="button">🌙 深色</button></div>
-  <nav class="big" aria-label="重點筆記與健保給付"><a class="hh" href="handbook/heart.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>心臟筆記</span></a><a class="hl2" href="handbook/lung.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>肺臟筆記</span></a><a class="nh" href="nhi.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9.200 9.200l5.600 5.600"/></svg><span>健保給付</span></a></nav>
+  <nav class="big" aria-label="重點筆記、健保給付與國際會議"><a class="hh" href="handbook/heart.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>心臟筆記</span></a><a class="hl2" href="handbook/lung.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>肺臟筆記</span></a><a class="nh" href="nhi.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9.200 9.200l5.600 5.600"/></svg><span>健保給付</span></a><a class="nh" href="meetings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.500h16M8 3.500v4M16 3.500v4"/></svg><span>國際會議</span></a></nav>
   <nav class="orgs" id="orgs" aria-label="心臟或肺臟"></nav>
   <nav class="parts" id="parts" aria-label="科別"></nav>
   <div class="tgl"><button id="chipToggle" type="button"></button><button id="ctlBtn" type="button" aria-expanded="true" aria-controls="ctl">收起篩選 ▴</button></div>
@@ -379,7 +379,8 @@ header:not(.ctl) .ctrl{display:none}
 <li><b>四區分組</b>：Original 區含 Original、RCT、Clinical Trial、Case Report、Commentary、News；Review 區為 Review；Meta-analysis 區含 Meta-analysis、Systematic Review；Consensus / Guideline 區含 Guideline、Consensus、RADS、Statement、FDA 通報。每區先顯示 2 篇與篇數，點擊展開。</li>
 </ul>
 <h3>小功能</h3><ul>
-<li><b>📖 重點筆記</b>：心臟、肺臟各一頁英文重點，每一句都附 PubMed 或官方來源，可搜尋、可勾選已熟悉。</li>
+<li><b>📅 國際會議</b>：心臟與肺臟國際會議的日期、地點與投稿截止日，可依器官與科別篩選，每週一自動更新。</li>
+      <li><b>📖 重點筆記</b>：心臟、肺臟各一頁英文重點，每一句都附 PubMed 或官方來源，可搜尋、可勾選已熟悉。</li>
 <li><b>⭐ 收藏</b>：點文章右邊的 ☆ 收藏（重點指引與最新文章都可以），收藏存在你的瀏覽器，下次打開還在；點上方「⭐ 收藏」可看全部收藏。收藏的重點指引超過一個月也會一直顯示。</li>
 <li><b>📥 匯出引用</b>：收藏頁的「匯出全部收藏」或每個面板右上角的「RIS」，下載 .ris 檔，可直接匯入 EndNote、Zotero、Mendeley。</li>
 <li><b>🔗 分享此畫面</b>：網址會記住目前開啟的科別、期間、範圍、分頁與標示設定，按「分享此畫面」（App 左下角的紅色圓鈕也可以），手機會開啟分享選單，可傳 LINE 或拷貝連結；電腦則直接複製連結。別人點開就是同樣的畫面（收藏不會跟著分享）。</li>

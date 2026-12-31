@@ -1,0 +1,735 @@
+{
+ "updated": "2027-01-01",
+ "pending": [
+  "台灣胸腔暨重症加護醫學會年會 2027",
+  "EACVI 2027（心血管影像）",
+  "HFSA 2027（心衰竭）",
+  "ISDE 2027（食道疾病）"
+ ],
+ "items": [
+  {
+   "s": "2027-01-28",
+   "e": "2027-01-31",
+   "n": "STS 2027",
+   "t": "Society of Thoracic Surgeons 63rd Annual Meeting",
+   "c": "美國 San Diego",
+   "v": "San Diego Convention Center",
+   "org": [
+    "heart",
+    "lung"
+   ],
+   "sp": [
+    "外科"
+   ],
+   "dl": [],
+   "u": "https://www.sts.org/annualmeeting",
+   "o": 1
+  },
+  {
+   "s": "2027-02-17",
+   "e": "2027-02-20",
+   "n": "SCMR 2027",
+   "t": "SCMR 30th Annual Scientific Sessions（心臟 MRI）",
+   "c": "義大利 Rome",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "放射",
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://scmr.org/",
+   "o": 1
+  },
+  {
+   "s": "2027-02-18",
+   "e": "2027-02-20",
+   "n": "EAPCI 2027",
+   "t": "European Association of Percutaneous Cardiovascular Interventions（心導管介入）",
+   "c": "義大利 Milan",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.escardio.org/Congress-Home",
+   "o": 1
+  },
+  {
+   "s": "2027-03-02",
+   "e": "2027-03-05",
+   "n": "APCB 2027",
+   "t": "11th Asian Pacific Congress on Bronchology and Interventional Pulmonology",
+   "c": "菲律賓 Manila",
+   "v": "",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://apsr.org/events/upcoming_events/",
+   "o": 1
+  },
+  {
+   "s": "2027-03-03",
+   "e": "2027-03-07",
+   "n": "ECR 2027",
+   "t": "European Congress of Radiology",
+   "c": "奧地利 Vienna",
+   "v": "Austria Center Vienna",
+   "org": [
+    "heart",
+    "lung"
+   ],
+   "sp": [
+    "放射"
+   ],
+   "dl": [
+    {
+     "d": "2027-01-11",
+     "t": "Late-breaking 摘要"
+    }
+   ],
+   "u": "https://myesr.org/congress/",
+   "o": 1
+  },
+  {
+   "s": "2027-03-13",
+   "e": "2027-03-17",
+   "n": "STR 2027",
+   "t": "Society of Thoracic Radiology, Thoracic Imaging 2027",
+   "c": "美國 Orlando",
+   "v": "Loews Portofino Bay Hotel",
+   "org": [
+    "heart",
+    "lung"
+   ],
+   "sp": [
+    "放射"
+   ],
+   "dl": [],
+   "u": "https://healthmanagement.org/c/imaging/event/thoracic-imaging-2027-annual-meeting-and-postgraduate-course",
+   "o": 0
+  },
+  {
+   "s": "2027-03-14",
+   "e": "2027-03-18",
+   "n": "SCMR/TRS 課程",
+   "t": "SCMR/TRS Joint Level 1 Hybrid Course（心臟 MRI 課程）",
+   "c": "台灣／線上",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "放射",
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://scmr.org/",
+   "o": 1,
+   "note": "3/14 線上、3/18 實體；細節尚未公布"
+  },
+  {
+   "s": "2027-03-17",
+   "e": "2027-03-20",
+   "n": "ELCC 2027",
+   "t": "European Lung Cancer Congress（ESMO、IASLC）",
+   "c": "德國 Munich",
+   "v": "ICM Munich",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "內科",
+    "外科"
+   ],
+   "dl": [
+    {
+     "d": "2027-01-12",
+     "t": "摘要（第三方網站轉載，請至 ESMO 確認）"
+    }
+   ],
+   "u": "https://www.iaslc.org/node/39179",
+   "o": 1
+  },
+  {
+   "s": "2027-03-19",
+   "e": "2027-03-20",
+   "n": "ESC Acute CardioVascular Care 2027",
+   "t": "ESC 急性心血管照護",
+   "c": "西班牙 Seville",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.escardio.org/Congress-Home",
+   "o": 1
+  },
+  {
+   "s": "2027-03-26",
+   "e": "2027-03-28",
+   "n": "APSC 2027／JCS 2027",
+   "t": "Asian Pacific Society of Cardiology Congress；日本循環器學會第 91 屆年會",
+   "c": "日本 Yokohama",
+   "v": "Pacifico Yokohama",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.apscardio.org/archives/category/membersevents",
+   "o": 1,
+   "note": "JCS 日期見 APSC 官網；APSC 同日同地為第三方網站資料"
+  },
+  {
+   "s": "2027-04-10",
+   "e": "2027-04-12",
+   "n": "ACC.27",
+   "t": "American College of Cardiology Annual Scientific Session（與 World Congress of Cardiology 合辦）",
+   "c": "美國 Houston",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://accscientificsession.acc.org/Information-Pages/future-meetings",
+   "o": 1
+  },
+  {
+   "s": "2027-04-11",
+   "e": "2027-04-13",
+   "n": "EHRA 2027",
+   "t": "European Heart Rhythm Association Congress",
+   "c": "芬蘭 Helsinki",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.escardio.org/events/congresses/ehra-congress/",
+   "o": 1
+  },
+  {
+   "s": "2027-04-14",
+   "e": "2027-04-17",
+   "n": "ISHLT 2027",
+   "t": "International Society for Heart and Lung Transplantation 47th Annual Meeting",
+   "c": "澳洲 Sydney",
+   "v": "ICC Sydney",
+   "org": [
+    "heart",
+    "lung"
+   ],
+   "sp": [
+    "外科",
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.ishlt.org/annual-meeting/other-annual-meetings/future-dates",
+   "o": 1,
+   "note": "4/13 會前課程；只有實體，沒有線上"
+  },
+  {
+   "s": "2027-04-15",
+   "e": "2027-04-17",
+   "n": "ESC Preventive Cardiology 2027",
+   "t": "ESC 預防心臟學",
+   "c": "葡萄牙 Lisbon",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.escardio.org/Congress-Home",
+   "o": 1
+  },
+  {
+   "s": "2027-05-01",
+   "e": "2027-05-04",
+   "n": "AATS 2027",
+   "t": "American Association for Thoracic Surgery 107th Annual Meeting",
+   "c": "美國 Los Angeles",
+   "v": "Los Angeles Convention Center",
+   "org": [
+    "heart",
+    "lung"
+   ],
+   "sp": [
+    "外科"
+   ],
+   "dl": [],
+   "u": "https://events.aats.org/am27",
+   "o": 1
+  },
+  {
+   "s": "2027-05-13",
+   "e": "2027-05-16",
+   "n": "Heart Rhythm 2027",
+   "t": "Heart Rhythm Society Annual Meeting",
+   "c": "美國 San Francisco",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [
+    {
+     "d": "2027-02-09",
+     "t": "早鳥報名"
+    }
+   ],
+   "u": "https://heartrhythm.com/future-meetings",
+   "o": 1
+  },
+  {
+   "s": "2027-05-14",
+   "e": "2027-05-19",
+   "n": "ATS 2027",
+   "t": "American Thoracic Society International Conference",
+   "c": "美國 New Orleans",
+   "v": "",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [
+    {
+     "d": "2027-01-27",
+     "t": "Late-breaking 摘要"
+    }
+   ],
+   "u": "https://site.thoracic.org/conference",
+   "o": 1
+  },
+  {
+   "s": "2027-05-14",
+   "e": "2027-05-16",
+   "n": "TSOC 2027",
+   "t": "中華民國心臟學會第 57 屆年會",
+   "c": "台灣 台北",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.escardio.org/events/global-and-community-events/cardiac-societies-events/taiwan/",
+   "o": 1
+  },
+  {
+   "s": "2027-05-18",
+   "e": "2027-05-21",
+   "n": "EuroPCR 2027",
+   "t": "EuroPCR",
+   "c": "法國 Paris",
+   "v": "Palais des Congrès",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.pcronline.com/Courses/EuroPCR",
+   "o": 1
+  },
+  {
+   "s": "2027-05-19",
+   "e": "2027-05-22",
+   "n": "ASCVTS 2027",
+   "t": "Asian Society for Cardiovascular and Thoracic Surgery 35th Annual Meeting",
+   "c": "日本 Yokohama",
+   "v": "Pacifico Yokohama",
+   "org": [
+    "heart",
+    "lung"
+   ],
+   "sp": [
+    "外科"
+   ],
+   "dl": [],
+   "u": "https://site2.convention.co.jp/ascvts2027/general_information/index.html",
+   "o": 1
+  },
+  {
+   "s": "2027-05-22",
+   "e": "2027-05-25",
+   "n": "Heart Failure 2027",
+   "t": "Heart Failure Association of the ESC Congress",
+   "c": "英國 London",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.escardio.org/Congress-Home",
+   "o": 1
+  },
+  {
+   "s": "2027-05-30",
+   "e": "2027-06-01",
+   "n": "ESTS 2027",
+   "t": "European Society of Thoracic Surgeons 35th Meeting（胸腔外科）",
+   "c": "瑞士 Zurich",
+   "v": "Kongresshaus Zürich",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "外科"
+   ],
+   "dl": [
+    {
+     "d": "2027-01-13",
+     "t": "摘要"
+    }
+   ],
+   "u": "https://www.ests.org",
+   "o": 1
+  },
+  {
+   "s": "2027-06-04",
+   "e": "2027-06-06",
+   "n": "ASE 2027",
+   "t": "American Society of Echocardiography Scientific Sessions",
+   "c": "美國 Tampa",
+   "v": "Tampa Convention Center",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "放射",
+    "內科"
+   ],
+   "dl": [
+    {
+     "d": "2027-04-01",
+     "t": "早鳥報名"
+    }
+   ],
+   "u": "https://www.asecho.org/education-events/scientific-sessions/registration/",
+   "o": 1
+  },
+  {
+   "s": "2027-06-04",
+   "e": "2027-06-05",
+   "n": "ESC Cardio-Oncology 2027",
+   "t": "ESC 腫瘤心臟學",
+   "c": "葡萄牙 Porto",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.escardio.org/communities/councils/basic-science/meetings/",
+   "o": 1
+  },
+  {
+   "s": "2027-06-11",
+   "e": "2027-06-13",
+   "n": "ACC Asia 2027",
+   "t": "ACC Asia 與香港心臟專科學院第 35 屆年會",
+   "c": "香港",
+   "v": "Hong Kong Convention and Exhibition Centre",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.acc.org/Education-and-Meetings/Meetings/Meeting-Items/2026/07/03/2027-Asia",
+   "o": 1
+  },
+  {
+   "s": "2027-06-24",
+   "e": "2027-06-26",
+   "n": "ESTI–ESCR 2027",
+   "t": "European Society of Thoracic Imaging 與 European Society of Cardiovascular Radiology 聯合年會",
+   "c": "瑞士 Zurich",
+   "v": "",
+   "org": [
+    "heart",
+    "lung"
+   ],
+   "sp": [
+    "放射"
+   ],
+   "dl": [],
+   "u": "https://www.emedevents.com/c/medical-conferences-2027/european-societies-of-cardiovascular-radiology-and-thoracic-imaging-escr-esti-joint-meeting-2027",
+   "o": 0
+  },
+  {
+   "s": "2027-07-08",
+   "e": "2027-07-11",
+   "n": "SCCT 2027",
+   "t": "Society of Cardiovascular Computed Tomography Annual Scientific Meeting（心臟 CT）",
+   "c": "美國 Washington, DC",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "放射",
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://scct.org/page/AnnSciMeet",
+   "o": 1
+  },
+  {
+   "s": "2027-08-27",
+   "e": "2027-08-30",
+   "n": "ESC Congress 2027",
+   "t": "European Society of Cardiology Congress",
+   "c": "義大利 Milan",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [
+    {
+     "d": "2027-03-01",
+     "t": "摘要"
+    },
+    {
+     "d": "2027-03-08",
+     "t": "臨床病例"
+    },
+    {
+     "d": "2027-05-31",
+     "t": "早鳥報名"
+    },
+    {
+     "d": "2027-06-01",
+     "t": "Late-breaking 研究"
+    }
+   ],
+   "u": "https://www.escardio.org/events/congresses/esc-congress/",
+   "o": 1
+  },
+  {
+   "s": "2027-09-11",
+   "e": "2027-09-14",
+   "n": "ERS Congress 2027",
+   "t": "European Respiratory Society Congress",
+   "c": "義大利 Milan",
+   "v": "Allianz MiCo",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [
+    {
+     "d": "2027-02-04",
+     "t": "摘要與病例（第一輪）"
+    }
+   ],
+   "u": "https://www.ersnet.org/congress-and-events/congress/",
+   "o": 1
+  },
+  {
+   "s": "2027-09-11",
+   "e": "2027-09-14",
+   "n": "WCLC 2027",
+   "t": "IASLC World Conference on Lung Cancer",
+   "c": "美國 Denver",
+   "v": "",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "內科",
+    "外科",
+    "放射"
+   ],
+   "dl": [],
+   "u": "https://www.iaslc.org/node/38412",
+   "o": 1
+  },
+  {
+   "s": "2027-09-17",
+   "e": "2027-09-21",
+   "n": "ESMO Congress 2027",
+   "t": "European Society for Medical Oncology Congress",
+   "c": "西班牙 Barcelona",
+   "v": "Fira Barcelona Gran Via",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://offdutyjourneys.co.uk/conferences/",
+   "o": 0
+  },
+  {
+   "s": "2027-10-06",
+   "e": "2027-10-09",
+   "n": "EACTS 2027",
+   "t": "European Association for Cardio-Thoracic Surgery 41st Annual Meeting",
+   "c": "德國 Berlin",
+   "v": "",
+   "org": [
+    "heart",
+    "lung"
+   ],
+   "sp": [
+    "外科"
+   ],
+   "dl": [],
+   "u": "https://www.eacts.org",
+   "o": 1
+  },
+  {
+   "s": "2027-10-18",
+   "e": "2027-10-21",
+   "n": "TCT 2027",
+   "t": "Transcatheter Cardiovascular Therapeutics",
+   "c": "美國 San Francisco",
+   "v": "Moscone Center",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://www.tctmd.com/node/50962",
+   "o": 1
+  },
+  {
+   "s": "2027-10-21",
+   "e": "2027-10-24",
+   "n": "APHRS 2027",
+   "t": "Asia Pacific Heart Rhythm Society 20th Scientific Session",
+   "c": "台灣 台北",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "http://cardiacrhythmnews.com/events/",
+   "o": 0
+  },
+  {
+   "s": "2027-10-24",
+   "e": "2027-10-27",
+   "n": "CHEST 2027",
+   "t": "American College of Chest Physicians Annual Meeting",
+   "c": "加拿大 Vancouver",
+   "v": "",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://chestnet.org/learning-and-events/events/chest-annual-meeting",
+   "o": 1
+  },
+  {
+   "s": "2027-11-04",
+   "e": "2027-11-07",
+   "n": "APSR 2027",
+   "t": "Asian Pacific Society of Respirology Congress",
+   "c": "印尼 Bali",
+   "v": "",
+   "org": [
+    "lung"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://apsr.org/events/upcoming_events/",
+   "o": 1
+  },
+  {
+   "s": "2027-11-05",
+   "e": "2027-11-08",
+   "n": "AHA Scientific Sessions 2027",
+   "t": "American Heart Association Scientific Sessions",
+   "c": "美國 Boston",
+   "v": "",
+   "org": [
+    "heart"
+   ],
+   "sp": [
+    "內科"
+   ],
+   "dl": [],
+   "u": "https://professional.heart.org/en/meetings",
+   "o": 1
+  },
+  {
+   "s": "2027-11-14",
+   "e": "2027-11-18",
+   "n": "RSNA 2027",
+   "t": "Radiological Society of North America Annual Meeting",
+   "c": "美國 Chicago",
+   "v": "McCormick Place",
+   "org": [
+    "heart",
+    "lung"
+   ],
+   "sp": [
+    "放射"
+   ],
+   "dl": [
+    {
+     "d": "2027-05-05",
+     "t": "摘要（2/17 開放）"
+    }
+   ],
+   "u": "https://www.rsna.org/annual-meeting",
+   "o": 1,
+   "note": "今年比往年早兩週"
+  }
+ ]
+}
