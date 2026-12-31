@@ -1,6 +1,6 @@
 # 肺臟重點筆記
 
-更新：2026-12-31　內容 351 條、來源 295 筆。此檔由 `build.py` 產生，請改 `content_lung.py`。
+更新：2026-12-31　內容 353 條、來源 298 筆。此檔由 `build.py` 產生，請改 `content_lung.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -670,6 +670,12 @@ Effective January 2025 (AJCC) [[5]](#r5)[[120]](#r120)
 - Add bronchoscopy for upper thoracic tumors. [[127]](#r127) For distal adenocarcinoma that is cT3–4 or node-positive, add laparoscopy with peritoneal cytology (SEOM 2025). [[127]](#r127)
 - cT2N0 is often wrong: upstaging after resection ranged from 21.4% to 63.4% across studies. [[18]](#r18)
 
+### Recent studies
+
+- Routine chest CT can show esophageal cancer but misses many: suspicion on CT was 92.9% specific and 63.5% sensitive (85 cancers, 85 controls). [[128]](#r128) Hiatal hernia was often present in missed cases. [[128]](#r128)
+- After preoperative therapy, MRI beat CT for tracheal invasion (AUC 0.943–0.990 vs 0.529–0.706), with better reader agreement. [[129]](#r129) Only 26 patients: use MRI when CT is equivocal. [[129]](#r129)
+- STIRMCO, 60 patients: MRI plus PET/CT separated curative from palliative disease with an AUC of 0.92, not significantly different from CT, EUS and PET/CT (0.78). [[130]](#r130)
+
 ### MRI technique
 
 - T2-weighted imaging separates the wall layers and shows fat invasion (T3). [[1]](#r1) Do not use fat saturation routinely, because it hides fat infiltration. [[1]](#r1)
@@ -693,16 +699,16 @@ Pooled values: none is reliable alone [[1]](#r1)
 
 ### After esophagectomy
 
-- Ivor Lewis: the most serious complications are anastomotic leak, conduit necrosis and pleuropulmonary complications. [[128]](#r128) CT with oral contrast is preferred, but its sensitivity for leak is limited; combine it with early endoscopy. [[128]](#r128)
+- Ivor Lewis: the most serious complications are anastomotic leak, conduit necrosis and pleuropulmonary complications. [[131]](#r131) CT with oral contrast is preferred, but its sensitivity for leak is limited; combine it with early endoscopy. [[131]](#r131)
 
 | CT scoring for leak | Findings | Performance |
 |---|---|---|
 | Ivor Lewis (chest anastomosis) | Extraluminal oral contrast; air at the anastomosis; fluid at the anastomosis; pneumothorax; loculated effusion | ≥3 of 5: PPV 83.3%; &lt;3: NPV 84.4% |
 | Cervical anastomosis | Mediastinal air; mediastinal fluid; wall discontinuity; fistula | 80% sensitive, 84% specific |
 
-[[129]](#r129)[[130]](#r130)
+[[132]](#r132)[[133]](#r133)
 
-- A normal early esophagram does not exclude a leak: 27 of 55 leaks were missed at first (sensitivity 51%). [[131]](#r131)
+- A normal early esophagram does not exclude a leak: 27 of 55 leaks were missed at first (sensitivity 51%). [[134]](#r134)
 - Recurrence at the anastomosis (7–12%): nodular or concentric wall thickening. [[124]](#r124)
 - FDG PET/CT is the most sensitive test for recurrence (89–100%), but local inflammation causes false positives. [[124]](#r124) Confirm with endoscopy. [[124]](#r124)
 
@@ -715,21 +721,21 @@ Pooled values: none is reliable alone [[1]](#r1)
 - About 175 mL of fluid blunts the costophrenic angle on a PA radiograph; the lateral view shows less. [[37]](#r37)
 - Use late (venous-phase) contrast CT for pleural thickening. [[37]](#r37)
 - Signs that favor infection: split pleura sign, dense and thickened extrapleural fat, and adjacent consolidation. [[37]](#r37) Nodes >2 cm suggest another cause. [[37]](#r37)
-- Empyema on CT: pleural enhancement was the most sensitive sign (84%), then thickening (68%), loculation (52%) and fat stranding (39%). [[132]](#r132)
+- Empyema on CT: pleural enhancement was the most sensitive sign (84%), then thickening (68%), loculation (52%) and fat stranding (39%). [[135]](#r135)
 
 ### Pleural malignancy
 
-- Malignant pleural thickening: nodular, circumferential, mediastinal or >1 cm parietal. [[133]](#r133) Mesothelioma encases the lung like a rind with ipsilateral volume loss. [[133]](#r133)
+- Malignant pleural thickening: nodular, circumferential, mediastinal or >1 cm parietal. [[136]](#r136) Mesothelioma encases the lung like a rind with ipsilateral volume loss. [[136]](#r136)
 - Tuberculous pleurisy can also cause circumferential nodular thickening >1 cm. [[37]](#r37)
 - After talc pleurodesis, FDG uptake can persist for years. [[37]](#r37) Do not read it as recurrence by itself. [[37]](#r37)
 - Early mesothelioma: contrast perfusion MRI had 92% sensitivity vs 56% for CT in a 58-patient study. [[37]](#r37)
 
 ### Chest trauma
 
-- Early killers: tension pneumothorax, tracheobronchial injury, flail chest, aortic injury, mediastinal hematoma, severe parenchymal injury. [[134]](#r134)
-- Tracheobronchial injury: air leak that does not respond to chest tubes; the lung falls to the periphery (fallen lung). [[134]](#r134)
-- Flail chest: at least three contiguous ribs, each broken in two or more places. [[134]](#r134) Pulmonary contusion may be invisible on radiographs for the first 6 h. [[134]](#r134)
-- Diaphragm rupture: collar sign and dependent viscera sign; found on the left more often than the right. [[135]](#r135)
+- Early killers: tension pneumothorax, tracheobronchial injury, flail chest, aortic injury, mediastinal hematoma, severe parenchymal injury. [[137]](#r137)
+- Tracheobronchial injury: air leak that does not respond to chest tubes; the lung falls to the periphery (fallen lung). [[137]](#r137)
+- Flail chest: at least three contiguous ribs, each broken in two or more places. [[137]](#r137) Pulmonary contusion may be invisible on radiographs for the first 6 h. [[137]](#r137)
+- Diaphragm rupture: collar sign and dependent viscera sign; found on the left more often than the right. [[138]](#r138)
 
 <a id="lr-tx"></a>
 
@@ -747,9 +753,9 @@ Pooled values: none is reliable alone [[1]](#r1)
 | Chronic rejection | Months to years; air trapping, mosaic attenuation, bronchiectasis |
 | Pulmonary embolism | Within months, up to 27% of recipients |
 
-[[136]](#r136)
+[[139]](#r139)
 
-- A normal radiograph does not exclude mild acute rejection; transbronchial biopsy is the reference test. [[136]](#r136)
+- A normal radiograph does not exclude mild acute rejection; transbronchial biopsy is the reference test. [[139]](#r139)
 
 <a id="lr-ir"></a>
 
@@ -758,7 +764,7 @@ Pooled values: none is reliable alone [[1]](#r1)
 ### Choosing the biopsy route
 
 - For 10–30 mm nodules, navigational bronchoscopy matched needle biopsy for accuracy (79.0% vs 73.6%) with far less pneumothorax (3.3% vs 28.3%, VERITAS). [[15]](#r15)
-- Cryobiopsy raised diagnostic yield over conventional sampling, with more moderate bleeding and pneumothorax (2% vs &lt;1%). [[137]](#r137)
+- Cryobiopsy raised diagnostic yield over conventional sampling, with more moderate bleeding and pneumothorax (2% vs &lt;1%). [[140]](#r140)
 
 | CT-guided lung biopsy | Core | FNA |
 |---|---|---|
@@ -768,7 +774,7 @@ Pooled values: none is reliable alone [[1]](#r1)
 | Pneumothorax needing intervention | 5.6% | 4.3% |
 | Pulmonary hemorrhage | 18.0% | 6.4% |
 
-[[138]](#r138)
+[[141]](#r141)
 
 
 ### Lowering pneumothorax risk
@@ -784,24 +790,24 @@ Pooled values: none is reliable alone [[1]](#r1)
 | Lesion ≥3 cm deep | 2.38 |
 | Lesion &lt;4 cm | 2.09 |
 
-CT-guided lung biopsy, pooled [[139]](#r139)
+CT-guided lung biopsy, pooled [[142]](#r142)
 
-- Chest drains were fewer with a saline tract sealant (OR 0.11), rapid rollover to puncture side down (OR 0.34) or a blood patch (OR 0.39). [[140]](#r140)
-- Tract embolization lowered pneumothorax (RR 0.59) and chest tube placement (RR 0.47). [[141]](#r141) Blood patch and gelatin sponge gave similar results. [[141]](#r141)
+- Chest drains were fewer with a saline tract sealant (OR 0.11), rapid rollover to puncture side down (OR 0.34) or a blood patch (OR 0.39). [[143]](#r143)
+- Tract embolization lowered pneumothorax (RR 0.59) and chest tube placement (RR 0.47). [[144]](#r144) Blood patch and gelatin sponge gave similar results. [[144]](#r144)
 
 ### Tissue for molecular testing
 
-- Needle biopsy gave enough tissue in 89.3% of NSCLC cases, with complications in 17.3%. [[142]](#r142) Repeat biopsy was not significantly worse. [[142]](#r142)
+- Needle biopsy gave enough tissue in 89.3% of NSCLC cases, with complications in 17.3%. [[145]](#r145) Repeat biopsy was not significantly worse. [[145]](#r145)
 
 ### Ablation
 
-- Cryoablation of early lung cancer: pooled 3-year survival 90% and pneumothorax 25%, from small single-arm studies. [[143]](#r143)
+- Cryoablation of early lung cancer: pooled 3-year survival 90% and pneumothorax 25%, from small single-arm studies. [[146]](#r146)
 
 ### Hemoptysis: bronchial artery embolization
 
-- Bronchial artery embolization is the most effective way to stop massive hemoptysis, with >75% immediate control; recurrence is common in progressive lung disease; spinal cord ischemia is rare but serious. [[144]](#r144)
-- Immediate control was a median of 94.0%. [[145]](#r145) Recurrence rose with time: 10.6% at 6 months, 23.0% at 1 year and 34.6% at 4–5 years. [[145]](#r145)
-- Recurrence is more likely with aspergilloma, reactivated or multidrug-resistant TB, and non-bronchial collaterals. [[146]](#r146)
+- Bronchial artery embolization is the most effective way to stop massive hemoptysis, with >75% immediate control; recurrence is common in progressive lung disease; spinal cord ischemia is rare but serious. [[147]](#r147)
+- Immediate control was a median of 94.0%. [[148]](#r148) Recurrence rose with time: 10.6% at 6 months, 23.0% at 1 year and 34.6% at 4–5 years. [[148]](#r148)
+- Recurrence is more likely with aspergilloma, reactivated or multidrug-resistant TB, and non-bronchial collaterals. [[149]](#r149)
 
 <a id="radsync"></a>
 
@@ -822,21 +828,17 @@ CT-guided lung biopsy, pooled [[139]](#r139)
 
 Released November 2026; replaces v2022 [[6]](#r6)
 
-- v2022 first gave guidance on atypical pulmonary cysts, juxtapleural nodules, airway-centered nodules and potentially infectious findings. [[147]](#r147)
+- v2022 first gave guidance on atypical pulmonary cysts, juxtapleural nodules, airway-centered nodules and potentially infectious findings. [[150]](#r150)
 
 ### Interstitial lung disease
 
 - ILA (ATS 2025): nondependent, bilateral abnormality involving ≥5% of a lung zone. [[8]](#r8) High-risk populations are no longer excluded. [[8]](#r8)
 - ILA work-up: baseline symptoms and PFT; follow-up CT at 2–3 years. [[8]](#r8) Baseline lung sampling, MUC5B and telomere testing are not suggested. [[8]](#r8)
-- Organizing pneumonia: subpleural consolidation with air bronchograms, or single/multiple nodules, which may wax and wane. [[148]](#r148)
-
-### Lung cancer staging (TNM 9th edition)
-
-- New in the 9th edition: N2 is split into N2a (single station) and N2b (multiple stations), because prognosis differs. [[13]](#r13)
+- Organizing pneumonia: subpleural consolidation with air bronchograms, or single/multiple nodules, which may wax and wane. [[151]](#r151)
 
 ### Chest trauma
 
-- Aortic injury, direct signs: intimal flap, pseudoaneurysm, contour irregularity, extravasation. [[149]](#r149) A ductus diverticulum is a mimic. [[149]](#r149)
+- Aortic injury, direct signs: intimal flap, pseudoaneurysm, contour irregularity, extravasation. [[152]](#r152) A ductus diverticulum is a mimic. [[152]](#r152)
 
 ### Idiopathic interstitial pneumonias other than UIP
 
@@ -849,7 +851,7 @@ Released November 2026; replaces v2022 [[6]](#r6)
 | AIP | Early: bilateral symmetric patchy ground glass, with or without dependent consolidation |
 | LIP | Thin-walled perivascular cysts |
 
-CT patterns of idiopathic interstitial pneumonia [[150]](#r150)
+CT patterns of idiopathic interstitial pneumonia [[153]](#r153)
 
 
 <a id="lm-air"></a>
@@ -858,7 +860,7 @@ CT patterns of idiopathic interstitial pneumonia [[150]](#r150)
 
 ### Asthma: relievers
 
-- GINA recommends against SABA-only treatment in adults and adolescents. [[151]](#r151) ICS–formoterol as reliever (Track 1) is preferred. [[152]](#r152)
+- GINA recommends against SABA-only treatment in adults and adolescents. [[154]](#r154) ICS–formoterol as reliever (Track 1) is preferred. [[155]](#r155)
 
 | Severity (NAEPP steps) | ATS 2026 recommendation | Strength |
 |---|---|---|
@@ -877,22 +879,22 @@ Adolescents and adults [[19]](#r19)
 | BATURA, mild asthma | Albuterol–budesonide vs albuterol | 5.1% vs 9.1% |
 | CARE, age 5–15 y | Budesonide–formoterol vs salbutamol (all attacks) | 0.23 vs 0.41 per year |
 
-[[153]](#r153)[[154]](#r154)[[155]](#r155)[[156]](#r156)
+[[156]](#r156)[[157]](#r157)[[158]](#r158)[[159]](#r159)
 
 
 ### Asthma: severe disease
 
-- CHEST 2026: choose a biologic by exacerbation frequency, lung function, oral steroid use, biomarkers and comorbidities. [[157]](#r157)
-- Tezepelumab lowered exacerbations (0.93 vs 2.10 per year), including when eosinophils were &lt;300/µL (1.02 vs 1.73). [[158]](#r158)
-- Depemokimab, given every 6 months, lowered exacerbations in eosinophilic asthma (rate ratio 0.42 and 0.52 in two trials). [[159]](#r159)
-- Tezepelumab also helped reduce oral steroid dose (SUNRISE, odds ratio 2.93); the trial ended early. [[160]](#r160)
+- CHEST 2026: choose a biologic by exacerbation frequency, lung function, oral steroid use, biomarkers and comorbidities. [[160]](#r160)
+- Tezepelumab lowered exacerbations (0.93 vs 2.10 per year), including when eosinophils were &lt;300/µL (1.02 vs 1.73). [[161]](#r161)
+- Depemokimab, given every 6 months, lowered exacerbations in eosinophilic asthma (rate ratio 0.42 and 0.52 in two trials). [[162]](#r162)
+- Tezepelumab also helped reduce oral steroid dose (SUNRISE, odds ratio 2.93); the trial ended early. [[163]](#r163)
 
 ### COPD: diagnosis and grouping
 
-- GOLD: pre-bronchodilator spirometry can rule out COPD; use post-bronchodilator FEV1/FVC &lt;0.7 to confirm it. [[161]](#r161) Repeat values close to the threshold. [[161]](#r161)
+- GOLD: pre-bronchodilator spirometry can rule out COPD; use post-bronchodilator FEV1/FVC &lt;0.7 to confirm it. [[164]](#r164) Repeat values close to the threshold. [[164]](#r164)
 - GOLD 2026: a single moderate or severe exacerbation in the past year is enough for group E. [[20]](#r20)
 - Blood eosinophils ≥300/µL predict exacerbation risk and ICS benefit. [[20]](#r20) Take two or three readings when stable, because values vary. [[20]](#r20)
-- The GOLD 2027 report is out (Lancet Respir Med, November 2026) but has no PubMed abstract; check it for changes. [[162]](#r162)
+- The GOLD 2027 report is out (Lancet Respir Med, November 2026) but has no PubMed abstract; check it for changes. [[165]](#r165)
 
 ### COPD: treatment
 
@@ -904,10 +906,10 @@ Adolescents and adults [[19]](#r19)
 | Dupilumab (NOTUS) | Eosinophils ≥300/µL | 0.86 vs 1.30 |
 | Mepolizumab (MATINEE) | Eosinophils ≥300/µL on triple therapy | 0.80 vs 1.01 |
 
-[[163]](#r163)[[164]](#r164)[[165]](#r165)[[166]](#r166)
+[[166]](#r166)[[167]](#r167)[[168]](#r168)[[169]](#r169)
 
-- Home NIV plus oxygen, started 2–4 weeks after an acute episode with persistent PaCO2 >53 mm Hg, prolonged time to readmission or death (median 4.3 vs 1.4 months). [[167]](#r167)
-- The Japanese 2026 guideline adds CT mucus plugging as an independent prognostic factor and stresses cardiovascular risk after exacerbations. [[168]](#r168)
+- Home NIV plus oxygen, started 2–4 weeks after an acute episode with persistent PaCO2 >53 mm Hg, prolonged time to readmission or death (median 4.3 vs 1.4 months). [[170]](#r170)
+- The Japanese 2026 guideline adds CT mucus plugging as an independent prognostic factor and stresses cardiovascular risk after exacerbations. [[171]](#r171)
 
 <a id="lm-ild"></a>
 
@@ -930,21 +932,21 @@ Adolescents and adults [[19]](#r19)
 | Inhaled treprostinil (TETON-2) | IPF | −49.9 vs −136.4 mL (median) |
 | Inhaled treprostinil (TETON-1) | IPF | −43.3 vs −196.2 mL (median) |
 
-Different populations and background therapy; do not compare drugs across rows [[169]](#r169)[[170]](#r170)[[171]](#r171)[[172]](#r172)[[173]](#r173)[[174]](#r174)
+Different populations and background therapy; do not compare drugs across rows [[172]](#r172)[[173]](#r173)[[174]](#r174)[[175]](#r175)[[176]](#r176)[[177]](#r177)
 
-- Pirfenidone cut the proportion with a ≥10-point FVC decline or death by 47.9% in ASCEND. [[175]](#r175)
+- Pirfenidone cut the proportion with a ≥10-point FVC decline or death by 47.9% in ASCEND. [[178]](#r178)
 
 ### Connective tissue disease ILD (ERS/EULAR)
 
-- Screen with HRCT. [[176]](#r176) Lung function tests or lung ultrasound should not replace it. [[176]](#r176)
-- Repeat lung function every 3–6 months in the first years, then at least every 6–12 months. [[176]](#r176) Repeat HRCT after 1–2 years, or 3–6 months in myositis ILD. [[176]](#r176)
-- Early diffuse systemic sclerosis with raised inflammatory markers: tocilizumab is strongly recommended. [[176]](#r176) Myositis ILD: immunosuppression is strongly recommended despite very low certainty. [[176]](#r176)
+- Screen with HRCT. [[179]](#r179) Lung function tests or lung ultrasound should not replace it. [[179]](#r179)
+- Repeat lung function every 3–6 months in the first years, then at least every 6–12 months. [[179]](#r179) Repeat HRCT after 1–2 years, or 3–6 months in myositis ILD. [[179]](#r179)
+- Early diffuse systemic sclerosis with raised inflammatory markers: tocilizumab is strongly recommended. [[179]](#r179) Myositis ILD: immunosuppression is strongly recommended despite very low certainty. [[179]](#r179)
 
 ### Other ILD points
 
-- Pulmonary sarcoidosis: first-line methotrexate was non-inferior to prednisone for FVC at 24 weeks (PREDMETH). [[177]](#r177)
-- Ambulatory oxygen did not raise daily steps in fibrotic ILD with exertional hypoxemia (PFOX). [[178]](#r178)
-- IPF with lung cancer (ERS 2026): resect early disease in fit patients. [[179]](#r179) Avoid concurrent chemoradiotherapy in locally advanced disease because acute exacerbation is very common. [[179]](#r179)
+- Pulmonary sarcoidosis: first-line methotrexate was non-inferior to prednisone for FVC at 24 weeks (PREDMETH). [[180]](#r180)
+- Ambulatory oxygen did not raise daily steps in fibrotic ILD with exertional hypoxemia (PFOX). [[181]](#r181)
+- IPF with lung cancer (ERS 2026): resect early disease in fit patients. [[182]](#r182) Avoid concurrent chemoradiotherapy in locally advanced disease because acute exacerbation is very common. [[182]](#r182)
 
 <a id="lm-inf"></a>
 
@@ -952,16 +954,16 @@ Different populations and background therapy; do not compare drugs across rows [
 
 ### Community-acquired pneumonia
 
-- ATS and IDSA disagree. [[180]](#r180)[[27]](#r27) ATS stresses that bacterial co-infection is common when a virus is found, while IDSA says most patients have none and that a brief wait before antibiotics is safe in non-severe illness. [[27]](#r27)
-- Hydrocortisone in severe ICU pneumonia lowered 28-day death, 6.2% vs 11.9% (CAPE COD). [[181]](#r181)
-- In Kenyan hospitals, adjunctive steroids lowered 30-day death, 22.6% vs 26.0%. [[182]](#r182)
+- ATS and IDSA disagree. [[183]](#r183)[[27]](#r27) ATS stresses that bacterial co-infection is common when a virus is found, while IDSA says most patients have none and that a brief wait before antibiotics is safe in non-severe illness. [[27]](#r27)
+- Hydrocortisone in severe ICU pneumonia lowered 28-day death, 6.2% vs 11.9% (CAPE COD). [[184]](#r184)
+- In Kenyan hospitals, adjunctive steroids lowered 30-day death, 22.6% vs 26.0%. [[185]](#r185)
 
 ### Bronchiectasis
 
-- CHEST 2026, for ≥2 exacerbations per year: long-term macrolide, brensocatib, or inhaled antibiotics for ≥3 months. [[183]](#r183) All recommendations are conditional. [[183]](#r183)
-- First Pseudomonas isolate: CHEST makes no recommendation for or against eradication. [[183]](#r183)
-- Brensocatib lowered exacerbations to 1.02 (10 mg) and 1.04 (25 mg) per year vs 1.29 with placebo (ASPEN). [[184]](#r184)
-- Hypertonic saline and carbocisteine did not significantly reduce exacerbations (CLEAR). [[185]](#r185) CHEST still suggests nebulized hypertonic saline for airway clearance. [[183]](#r183)
+- CHEST 2026, for ≥2 exacerbations per year: long-term macrolide, brensocatib, or inhaled antibiotics for ≥3 months. [[186]](#r186) All recommendations are conditional. [[186]](#r186)
+- First Pseudomonas isolate: CHEST makes no recommendation for or against eradication. [[186]](#r186)
+- Brensocatib lowered exacerbations to 1.02 (10 mg) and 1.04 (25 mg) per year vs 1.29 with placebo (ASPEN). [[187]](#r187)
+- Hypertonic saline and carbocisteine did not significantly reduce exacerbations (CLEAR). [[188]](#r188) CHEST still suggests nebulized hypertonic saline for airway clearance. [[186]](#r186)
 
 ### Tuberculosis (ATS/CDC/ERS/IDSA 2025)
 
@@ -974,15 +976,15 @@ Different populations and background therapy; do not compare drugs across rows [
 
 [[28]](#r28)
 
-- In ZeNix, linezolid 600 mg for 26 weeks kept 91% favorable outcomes with less toxicity than 1200 mg (neuropathy 24% vs 38%, myelosuppression 2% vs 22%). [[186]](#r186)
-- A 6-month strategy for rifampicin-resistant TB was non-inferior in South Africa (86.1% vs 86.0% success). [[187]](#r187) With added fluoroquinolone resistance, shortened BDLC was not non-inferior (endTB-Q). [[188]](#r188)
+- In ZeNix, linezolid 600 mg for 26 weeks kept 91% favorable outcomes with less toxicity than 1200 mg (neuropathy 24% vs 38%, myelosuppression 2% vs 22%). [[189]](#r189)
+- A 6-month strategy for rifampicin-resistant TB was non-inferior in South Africa (86.1% vs 86.0% success). [[190]](#r190) With added fluoroquinolone resistance, shortened BDLC was not non-inferior (endTB-Q). [[191]](#r191)
 
 ### Non-tuberculous mycobacteria
 
-- Test macrolide and amikacin susceptibility in M. avium complex, because results track with treatment outcome. [[189]](#r189)
-- Smear-positive or cavitary disease favors starting treatment over watchful waiting. [[189]](#r189)
-- M. abscessus subsp. massiliense lacks a working erm(41) gene and stays macrolide susceptible. [[189]](#r189)
-- Inhaled liposomal amikacin raised culture conversion in refractory MAC disease (29.0% vs 8.9%, CONVERT). [[190]](#r190) Respiratory adverse events were also more common (87.4% vs 50.0%). [[190]](#r190)
+- Test macrolide and amikacin susceptibility in M. avium complex, because results track with treatment outcome. [[192]](#r192)
+- Smear-positive or cavitary disease favors starting treatment over watchful waiting. [[192]](#r192)
+- M. abscessus subsp. massiliense lacks a working erm(41) gene and stays macrolide susceptible. [[192]](#r192)
+- Inhaled liposomal amikacin raised culture conversion in refractory MAC disease (29.0% vs 8.9%, CONVERT). [[193]](#r193) Respiratory adverse events were also more common (87.4% vs 50.0%). [[193]](#r193)
 
 <a id="lm-pv"></a>
 
@@ -999,7 +1001,7 @@ Different populations and background therapy; do not compare drugs across rows [
 | D | Incipient cardiopulmonary failure | Hospitalize; advanced therapy can be considered (D1–2) |
 | E | Cardiopulmonary failure with persistent hypotension | Hospitalize; advanced therapy reasonable (E1) |
 
-[[21]](#r21)[[191]](#r191)
+[[21]](#r21)[[194]](#r194)
 
 - LMWH is preferred over unfractionated heparin, and DOACs over vitamin K antagonists. [[21]](#r21)
 - Extend anticoagulation beyond 3–6 months after a first PE without a major reversible risk factor, or with a persistent one. [[21]](#r21)
@@ -1015,15 +1017,15 @@ Different populations and background therapy; do not compare drugs across rows [
 | HI-PEITHO | Ultrasound-facilitated catheter lysis | 4.0% vs 10.3% | Major, 4.1% within 7 days |
 | PRAGUE-26 | Catheter lysis | 0.7% vs 6.8% | Clinically relevant 4.6% vs 5.0% |
 
-Benefit in the catheter trials came mostly from less decompensation [[192]](#r192)[[22]](#r22)[[23]](#r23)[[24]](#r24)
+Benefit in the catheter trials came mostly from less decompensation [[195]](#r195)[[22]](#r22)[[23]](#r23)[[24]](#r24)
 
-- Large-bore thrombectomy beat catheter lysis on a composite win ratio, but not on death or major bleeding (PEERLESS). [[193]](#r193)
-- ISTH holds that hemodynamic instability is the only established indication for reperfusion. [[194]](#r194)
+- Large-bore thrombectomy beat catheter lysis on a composite win ratio, but not on death or major bleeding (PEERLESS). [[196]](#r196)
+- ISTH holds that hemodynamic instability is the only established indication for reperfusion. [[197]](#r197)
 
 ### Diagnosis
 
-- YEARS safely excluded PE and cut CTPA use by 14 percentage points; 3-month VTE was 0.61%. [[195]](#r195)
-- In cancer, YEARS was as safe as CTPA alone and avoided CTPA in 22%. [[196]](#r196)
+- YEARS safely excluded PE and cut CTPA use by 14 percentage points; 3-month VTE was 0.61%. [[198]](#r198)
+- In cancer, YEARS was as safe as CTPA alone and avoided CTPA in 22%. [[199]](#r199)
 
 ### Pulmonary arterial hypertension
 
@@ -1035,7 +1037,7 @@ Benefit in the catheter trials came mostly from less decompensation [[192]](#r19
 | ZENITH | Class III–IV, high risk of death | Events 17.4% vs 54.7% |
 | HYPERION | Diagnosed &lt;1 year | Events 10.6% vs 36.9% |
 
-[[197]](#r197)[[198]](#r198)[[199]](#r199)
+[[200]](#r200)[[201]](#r201)[[202]](#r202)
 
 
 <a id="lm-onc"></a>
@@ -1055,16 +1057,16 @@ Benefit in the catheter trials came mostly from less decompensation [[192]](#r19
 | Stage III after chemoradiation, LAURA | Osimertinib vs placebo | PFS 39.1 vs 5.6 mo |
 | After EGFR TKI, HARMONi-A | Ivonescimab + chemotherapy vs chemotherapy | OS 16.8 vs 14.1 mo |
 
-[[200]](#r200)[[201]](#r201)[[202]](#r202)[[203]](#r203)[[204]](#r204)
+[[203]](#r203)[[204]](#r204)[[205]](#r205)[[206]](#r206)[[207]](#r207)
 
-- The Taiwan 2025 guideline lists first- and second-line options for non-squamous NSCLC with actionable drivers, graded by level of evidence. [[205]](#r205)
+- The Taiwan 2025 guideline lists first- and second-line options for non-squamous NSCLC with actionable drivers, graded by level of evidence. [[208]](#r208)
 
 ### NSCLC without a driver
 
-- Pembrolizumab plus platinum–pemetrexed improved 12-month survival in non-squamous disease (69.2% vs 49.4%, KEYNOTE-189). [[206]](#r206)
-- Ivonescimab beat pembrolizumab for PFS in PD-L1-positive disease (11.1 vs 5.8 months, HARMONi-2). [[207]](#r207) With chemotherapy in squamous disease, OS was 27.9 vs 23.7 months against tislelizumab (HARMONi-6); both trials were done in China. [[208]](#r208)
-- Unresectable stage III: durvalumab after chemoradiation gave PFS of 16.8 vs 5.6 months (PACIFIC). [[209]](#r209)
-- ASCO keeps two living guidelines for stage IV disease, with and without driver alterations. [[210]](#r210)[[211]](#r211) Check the current version number. [[210]](#r210)
+- Pembrolizumab plus platinum–pemetrexed improved 12-month survival in non-squamous disease (69.2% vs 49.4%, KEYNOTE-189). [[209]](#r209)
+- Ivonescimab beat pembrolizumab for PFS in PD-L1-positive disease (11.1 vs 5.8 months, HARMONi-2). [[210]](#r210) With chemotherapy in squamous disease, OS was 27.9 vs 23.7 months against tislelizumab (HARMONi-6); both trials were done in China. [[211]](#r211)
+- Unresectable stage III: durvalumab after chemoradiation gave PFS of 16.8 vs 5.6 months (PACIFIC). [[212]](#r212)
+- ASCO keeps two living guidelines for stage IV disease, with and without driver alterations. [[213]](#r213)[[214]](#r214) Check the current version number. [[213]](#r213)
 
 ### Small-cell lung cancer
 
@@ -1075,7 +1077,7 @@ Benefit in the catheter trials came mostly from less decompensation [[192]](#r19
 | Extensive stage maintenance (IMforte) | Lurbinectedin + atezolizumab vs atezolizumab | HR 0.73 |
 | Second line | Tarlatamab vs chemotherapy | 13.6 vs 8.3 mo |
 
-[[212]](#r212)[[213]](#r213)[[214]](#r214)
+[[215]](#r215)[[216]](#r216)[[217]](#r217)
 
 
 <a id="lm-rf"></a>
@@ -1092,21 +1094,21 @@ Benefit in the catheter trials came mostly from less decompensation [[192]](#r19
 
 [[26]](#r26)
 
-- High flow vs standard oxygen in 1,110 patients: 28-day death was 14.6% in both groups; intubation was 42.4% vs 48.4%. [[215]](#r215)
-- High flow met non-inferiority to NIV in four of five patient groups (RENOVATE). [[216]](#r216) Results in COPD, immunocompromise and cardiogenic edema remain uncertain. [[216]](#r216)
+- High flow vs standard oxygen in 1,110 patients: 28-day death was 14.6% in both groups; intubation was 42.4% vs 48.4%. [[218]](#r218)
+- High flow met non-inferiority to NIV in four of five patient groups (RENOVATE). [[219]](#r219) Results in COPD, immunocompromise and cardiogenic edema remain uncertain. [[219]](#r219)
 
 ### ARDS
 
-- Tidal volume about 6 mL/kg predicted body weight lowered mortality vs 12 mL/kg (31.0% vs 39.8%). [[217]](#r217)
-- Driving pressure was the ventilator variable most strongly tied to survival. [[218]](#r218)
-- SCCM 2026 conditionally recommends neuromuscular blockade when PaO2/FiO2 is &lt;150. [[219]](#r219) The earlier ROSE trial found no mortality benefit from routine early infusion. [[220]](#r220)
-- Avoid sevoflurane as routine sedation in moderate to severe ARDS: 90-day survival was 47.1% vs 55.7% with propofol. [[221]](#r221) Isoflurane did not lower hospital mortality (SAVE-ICU). [[222]](#r222)
+- Tidal volume about 6 mL/kg predicted body weight lowered mortality vs 12 mL/kg (31.0% vs 39.8%). [[220]](#r220)
+- Driving pressure was the ventilator variable most strongly tied to survival. [[221]](#r221)
+- SCCM 2026 conditionally recommends neuromuscular blockade when PaO2/FiO2 is &lt;150. [[222]](#r222) The earlier ROSE trial found no mortality benefit from routine early infusion. [[223]](#r223)
+- Avoid sevoflurane as routine sedation in moderate to severe ARDS: 90-day survival was 47.1% vs 55.7% with propofol. [[224]](#r224) Isoflurane did not lower hospital mortality (SAVE-ICU). [[225]](#r225)
 
 ### Sleep apnea
 
-- ERS/ESRS 2026: CPAP is strongly recommended with excessive daytime sleepiness. [[223]](#r223) Without it, either CPAP or no treatment is acceptable. [[223]](#r223)
-- CPAP did not prevent cardiovascular events in minimally sleepy patients (SAVE, 17.0% in the CPAP group). [[224]](#r224)
-- Tirzepatide lowered AHI by about 20 events per hour more than placebo in one trial of OSA with obesity (SURMOUNT-OSA trial 1). [[225]](#r225) Orforglipron and retatrutide also lowered AHI in 2026 phase 3 trials. [[226]](#r226)[[227]](#r227)
+- ERS/ESRS 2026: CPAP is strongly recommended with excessive daytime sleepiness. [[226]](#r226) Without it, either CPAP or no treatment is acceptable. [[226]](#r226)
+- CPAP did not prevent cardiovascular events in minimally sleepy patients (SAVE, 17.0% in the CPAP group). [[227]](#r227)
+- Tirzepatide lowered AHI by about 20 events per hour more than placebo in one trial of OSA with obesity (SURMOUNT-OSA trial 1). [[228]](#r228) Orforglipron and retatrutide also lowered AHI in 2026 phase 3 trials. [[229]](#r229)[[230]](#r230)
 
 <a id="ls-lung"></a>
 
@@ -1121,10 +1123,10 @@ Benefit in the catheter trials came mostly from less decompensation [[192]](#r19
 | CALGB 140503 | ≤2 cm, confirmed node-negative | Sublobar non-inferior: DFS HR 1.01; OS HR 0.95 |
 | JCOG1211 (single arm) | Ground-glass dominant, ≤3 cm | 5-y relapse-free survival 98.0% after segmentectomy |
 
-[[29]](#r29)[[30]](#r30)[[228]](#r228)
+[[29]](#r29)[[30]](#r30)[[231]](#r231)
 
-- STS 2026 agreed on 21 statements to define and guide sublobar resection. [[229]](#r229)
-- CHEST 2025: surgery is best for stage I at average or low risk, and minimally invasive surgery is preferred. [[230]](#r230) For high-risk stage I, surgery is still generally favored if safe; SABR and thermal ablation are options (AATS). [[231]](#r231)
+- STS 2026 agreed on 21 statements to define and guide sublobar resection. [[232]](#r232)
+- CHEST 2025: surgery is best for stage I at average or low risk, and minimally invasive surgery is preferred. [[233]](#r233) For high-risk stage I, surgery is still generally favored if safe; SABR and thermal ablation are options (AATS). [[234]](#r234)
 
 ### Immunotherapy around surgery
 
@@ -1136,7 +1138,7 @@ Benefit in the catheter trials came mostly from less decompensation [[192]](#r19
 | RATIONALE-315 | Perioperative tislelizumab | 3-y OS 79.3% vs 69.3% |
 | AEGEAN | Perioperative durvalumab | EFS HR 0.69; OS HR 0.89 |
 
-Compared with chemotherapy-based control arms [[31]](#r31)[[232]](#r232)[[32]](#r32)[[233]](#r233)[[234]](#r234)
+Compared with chemotherapy-based control arms [[31]](#r31)[[235]](#r235)[[32]](#r32)[[236]](#r236)[[237]](#r237)
 
 
 ### Targeted therapy
@@ -1149,17 +1151,17 @@ Compared with chemotherapy-based control arms [[31]](#r31)[[232]](#r232)[[32]](#
 | ALK, after chemotherapy | Ensartinib | Stage II–IIIB disease-free at 24 mo 86.4% vs 53.5% |
 | RET (LIBRETTO-432) | Selpercatinib | Stage II–IIIA event-free at 2 y 92% vs 61% |
 
-[[235]](#r235)[[236]](#r236)[[237]](#r237)[[238]](#r238)
+[[238]](#r238)[[239]](#r239)[[240]](#r240)[[241]](#r241)
 
-- Adjuvant crizotinib did not prolong disease-free survival in resected ALK-positive disease. [[239]](#r239)
-- Neoadjuvant osimertinib raised major pathological response (26% with chemotherapy, 25% alone, 2% with chemotherapy only). [[240]](#r240)
+- Adjuvant crizotinib did not prolong disease-free survival in resected ALK-positive disease. [[242]](#r242)
+- Neoadjuvant osimertinib raised major pathological response (26% with chemotherapy, 25% alone, 2% with chemotherapy only). [[243]](#r243)
 
 ### Mediastinal staging and N2 disease
 
-- ERS/ESGE/ESTS 2026: endosonography before mediastinoscopy, ideally EBUS plus EUS. [[241]](#r241) Do not add mediastinoscopy after a negative endosonography. [[241]](#r241)
-- Systematic EBUS finds nodal disease missed by PET in 8.6%, about 1 in 12 patients. [[242]](#r242)
-- EORTC resectability: single-station N2 is mostly resectable; multistation or bulky N2 is mostly not; invasive N2 and N3 are not. [[243]](#r243)
-- AATS published 13 statements on N2 disease and a revised early-stage consensus in 2026. [[244]](#r244)[[245]](#r245)
+- ERS/ESGE/ESTS 2026: endosonography before mediastinoscopy, ideally EBUS plus EUS. [[244]](#r244) Do not add mediastinoscopy after a negative endosonography. [[244]](#r244)
+- Systematic EBUS finds nodal disease missed by PET in 8.6%, about 1 in 12 patients. [[245]](#r245)
+- EORTC resectability: single-station N2 is mostly resectable; multistation or bulky N2 is mostly not; invasive N2 and N3 are not. [[246]](#r246)
+- AATS published 13 statements on N2 disease and a revised early-stage consensus in 2026. [[247]](#r247)[[248]](#r248)
 
 <a id="ls-eso"></a>
 
@@ -1195,21 +1197,21 @@ SEOM-GEMCAD-TTD 2025 unless stated [[127]](#r127)[[18]](#r18)
 | JCOG1109 NExT, SCC | DCF vs CF | 3-y 72.1% vs 62.6%; HR 0.68 |
 | MATTERHORN, gastric and junction | FLOT ± durvalumab | HR 0.78 with durvalumab |
 
-CRT: chemoradiotherapy. CF: cisplatin–fluorouracil. DCF: CF plus docetaxel [[246]](#r246)[[247]](#r247)[[16]](#r16)[[248]](#r248)[[249]](#r249)
+CRT: chemoradiotherapy. CF: cisplatin–fluorouracil. DCF: CF plus docetaxel [[249]](#r249)[[250]](#r250)[[16]](#r16)[[251]](#r251)[[252]](#r252)
 
-- CROSS regimen: weekly carboplatin–paclitaxel for five cycles with 41.4 Gy in 23 fractions. [[246]](#r246)
-- ESOPEC: FLOT cut distant recurrence (3-year 31.5% vs 47.2%); locoregional recurrence was similar. [[250]](#r250)
-- NExT: adding radiotherapy to cisplatin–fluorouracil did not significantly improve survival (3-year 68.3% vs 62.6%). [[248]](#r248) The triplet caused more febrile neutropenia (16% vs 1%). [[248]](#r248)
-- ESCORT-NEO, SCC: camrelizumab plus chemotherapy raised pathologic complete response to 28.0% and 15.4%, vs 4.7% with chemotherapy. [[251]](#r251) Event-free survival was not yet mature. [[251]](#r251)
+- CROSS regimen: weekly carboplatin–paclitaxel for five cycles with 41.4 Gy in 23 fractions. [[249]](#r249)
+- ESOPEC: FLOT cut distant recurrence (3-year 31.5% vs 47.2%); locoregional recurrence was similar. [[253]](#r253)
+- NExT: adding radiotherapy to cisplatin–fluorouracil did not significantly improve survival (3-year 68.3% vs 62.6%). [[251]](#r251) The triplet caused more febrile neutropenia (16% vs 1%). [[251]](#r251)
+- ESCORT-NEO, SCC: camrelizumab plus chemotherapy raised pathologic complete response to 28.0% and 15.4%, vs 4.7% with chemotherapy. [[254]](#r254) Event-free survival was not yet mature. [[254]](#r254)
 
 ### Residual tumor, complete response and unresectable disease
 
-- CheckMate 577: residual tumor after chemoradiotherapy and resection. [[252]](#r252) Adjuvant nivolumab for up to 1 year doubled median disease-free survival (22.4 vs 11.0 months; HR 0.69). [[252]](#r252)
-- A matched Dutch cohort found better 2-year survival with adjuvant nivolumab (66.8% vs 58.8%); this is observational. [[253]](#r253)
-- SANO: with clinical complete response after chemoradiotherapy, active surveillance was non-inferior to surgery at 2 years (survival 74% vs 71%). [[254]](#r254) Longer follow-up is still needed. [[254]](#r254)
+- CheckMate 577: residual tumor after chemoradiotherapy and resection. [[255]](#r255) Adjuvant nivolumab for up to 1 year doubled median disease-free survival (22.4 vs 11.0 months; HR 0.69). [[255]](#r255)
+- A matched Dutch cohort found better 2-year survival with adjuvant nivolumab (66.8% vs 58.8%); this is observational. [[256]](#r256)
+- SANO: with clinical complete response after chemoradiotherapy, active surveillance was non-inferior to surgery at 2 years (survival 74% vs 71%). [[257]](#r257) Longer follow-up is still needed. [[257]](#r257)
 - After definitive chemoradiotherapy without surgery: endoscopy, biopsy and PET/CT every 3 months; salvage surgery is for selected patients (SEOM 2025). [[127]](#r127)
-- Definitive chemoradiotherapy dose for SCC: a phase 3 trial supports 50 Gy, not routine escalation to 60 Gy. [[255]](#r255)
-- SKYSCRAPER-07, unresectable SCC after definitive chemoradiotherapy: the primary endpoint was not met with atezolizumab plus tiragolumab. [[256]](#r256) Atezolizumab alone vs placebo gave OS HR 0.69 (descriptive). [[256]](#r256)
+- Definitive chemoradiotherapy dose for SCC: a phase 3 trial supports 50 Gy, not routine escalation to 60 Gy. [[258]](#r258)
+- SKYSCRAPER-07, unresectable SCC after definitive chemoradiotherapy: the primary endpoint was not met with atezolizumab plus tiragolumab. [[259]](#r259) Atezolizumab alone vs placebo gave OS HR 0.69 (descriptive). [[259]](#r259)
 
 ### First-line therapy for advanced SCC
 
@@ -1221,9 +1223,9 @@ CRT: chemoradiotherapy. CF: cisplatin–fluorouracil. DCF: CF plus docetaxel [[2
 | KEYNOTE-590, SCC subgroup | Pembrolizumab + chemotherapy | 12.6 vs 9.8 mo; HR 0.72 |
 | SKYSCRAPER-08 | Tiragolumab + atezolizumab + chemotherapy | 15.7 vs 11.1 mo; HR 0.70 |
 
-[[257]](#r257)[[258]](#r258)[[259]](#r259)
+[[260]](#r260)[[261]](#r261)[[262]](#r262)
 
-- KEYNOTE-590: the gain was largest in SCC with PD-L1 CPS ≥10 (13.9 vs 8.8 months; HR 0.57). [[258]](#r258)
+- KEYNOTE-590: the gain was largest in SCC with PD-L1 CPS ≥10 (13.9 vs 8.8 months; HR 0.57). [[261]](#r261)
 - ESMO 2025: tislelizumab plus chemotherapy is also a first-line option when PD-L1 TAP is ≥5%. [[17]](#r17) After platinum–fluoropyrimidine, tislelizumab or nivolumab alone is recommended. [[17]](#r17)
 
 ### Operation
@@ -1237,18 +1239,18 @@ CRT: chemoradiotherapy. CF: cisplatin–fluorouracil. DCF: CF plus docetaxel [[2
 | RAMIE, SCC | Robotic vs thoracoscopic | 5-y OS 69.4% vs 56.2%; non-inferior |
 | Robotic vs MIE, adenocarcinoma | Robotic vs conventional minimally invasive | Median 36 vs 32 nodes; similar complications |
 
-[[260]](#r260)[[261]](#r261)[[262]](#r262)[[263]](#r263)
+[[263]](#r263)[[264]](#r264)[[265]](#r265)[[266]](#r266)
 
-- ICG fluorescence to check conduit perfusion was linked to fewer leaks and less graft necrosis (OR 0.30). [[264]](#r264)
-- Pyloroplasty: pneumonia or leak needing surgery within 30 days was 18% with vs 27% without; the trial stopped early. [[265]](#r265)
+- ICG fluorescence to check conduit perfusion was linked to fewer leaks and less graft necrosis (OR 0.30). [[267]](#r267)
+- Pyloroplasty: pneumonia or leak needing surgery within 30 days was 18% with vs 27% without; the trial stopped early. [[268]](#r268)
 
 ### Recovery and palliation
 
-- After McKeown minimally invasive surgery, oral feeding from day 1 was non-inferior to day 7 for complications (30.0% vs 32.9%). [[266]](#r266)
-- Pain control: paravertebral block was not superior to epidural for recovery on day 3. [[267]](#r267) Epidural needed more vasopressor support on day 1 (38.3% vs 13.3%). [[267]](#r267)
-- Malignant dysphagia: partially or fully covered metal stents are recommended; brachytherapy is a valid alternative when longer survival is expected (ESGE 2021). [[268]](#r268)
-- ESGE advises against stenting as a bridge to surgery or before chemoradiotherapy. [[268]](#r268) A feeding tube is preferable. [[268]](#r268)
-- Malignant fistula to the airway: seal with an esophageal metal stent (ESGE). [[268]](#r268)
+- After McKeown minimally invasive surgery, oral feeding from day 1 was non-inferior to day 7 for complications (30.0% vs 32.9%). [[269]](#r269)
+- Pain control: paravertebral block was not superior to epidural for recovery on day 3. [[270]](#r270) Epidural needed more vasopressor support on day 1 (38.3% vs 13.3%). [[270]](#r270)
+- Malignant dysphagia: partially or fully covered metal stents are recommended; brachytherapy is a valid alternative when longer survival is expected (ESGE 2021). [[271]](#r271)
+- ESGE advises against stenting as a bridge to surgery or before chemoradiotherapy. [[271]](#r271) A feeding tube is preferable. [[271]](#r271)
+- Malignant fistula to the airway: seal with an esophageal metal stent (ESGE). [[271]](#r271)
 
 <a id="ls-pleura"></a>
 
@@ -1256,20 +1258,20 @@ CRT: chemoradiotherapy. CF: cisplatin–fluorouracil. DCF: CF plus docetaxel [[2
 
 ### Pneumothorax and pleural infection
 
-- Moderate-to-large primary spontaneous pneumothorax, age 14–50: with conservative care, 84.6% needed no intervention. [[269]](#r269) The authors note the primary result was not statistically robust to missing data. [[269]](#r269)
-- Pleural infection: t-PA plus DNase cut surgical referral at 3 months (4% vs 16%, MIST2). [[270]](#r270) Either drug alone did not improve drainage. [[270]](#r270)
-- Saline lavage alone needed longer drainage than enzyme therapy (4 vs 3 days, SCOPE). [[271]](#r271)
-- Japan has an empyema guideline that separates acute, chronic and postoperative empyema. [[272]](#r272)
+- Moderate-to-large primary spontaneous pneumothorax, age 14–50: with conservative care, 84.6% needed no intervention. [[272]](#r272) The authors note the primary result was not statistically robust to missing data. [[272]](#r272)
+- Pleural infection: t-PA plus DNase cut surgical referral at 3 months (4% vs 16%, MIST2). [[273]](#r273) Either drug alone did not improve drainage. [[273]](#r273)
+- Saline lavage alone needed longer drainage than enzyme therapy (4 vs 3 days, SCOPE). [[274]](#r274)
+- Japan has an empyema guideline that separates acute, chronic and postoperative empyema. [[275]](#r275)
 
 ### Malignant effusion
 
-- An indwelling catheter gave fewer hospital days than talc pleurodesis (median 10 vs 12, AMPLE). [[273]](#r273)
-- Daily drainage did not improve breathlessness over symptom-guided drainage, but gave more pleurodesis by 60 days (37.2% of patients, AMPLE-2). [[274]](#r274)
-- Adding a catheter to thoracoscopic talc did not shorten stay significantly, but later pleural procedures fell (3% vs 34%, TACTIC). [[275]](#r275)
+- An indwelling catheter gave fewer hospital days than talc pleurodesis (median 10 vs 12, AMPLE). [[276]](#r276)
+- Daily drainage did not improve breathlessness over symptom-guided drainage, but gave more pleurodesis by 60 days (37.2% of patients, AMPLE-2). [[277]](#r277)
+- Adding a catheter to thoracoscopic talc did not shorten stay significantly, but later pleural procedures fell (3% vs 34%, TACTIC). [[278]](#r278)
 
 ### Pleural mesothelioma
 
-- Extended pleurectomy–decortication plus chemotherapy gave shorter survival than chemotherapy alone (19.3 vs 24.8 months, MARS 2). [[276]](#r276)
+- Extended pleurectomy–decortication plus chemotherapy gave shorter survival than chemotherapy alone (19.3 vs 24.8 months, MARS 2). [[279]](#r279)
 
 | First-line trial | Regimen | Median OS |
 |---|---|---|
@@ -1277,23 +1279,23 @@ CRT: chemoradiotherapy. CF: cisplatin–fluorouracil. DCF: CF plus docetaxel [[2
 | Canada/Italy/France | Pembrolizumab + chemotherapy vs chemotherapy | 17.3 vs 16.1 mo |
 | MAPS | Bevacizumab + chemotherapy vs chemotherapy | 18.8 vs 16.1 mo |
 
-[[277]](#r277)[[278]](#r278)[[279]](#r279)
+[[280]](#r280)[[281]](#r281)[[282]](#r282)
 
-- NCCN updated its pleural mesothelioma guideline in 2026. [[280]](#r280)
+- NCCN updated its pleural mesothelioma guideline in 2026. [[283]](#r283)
 
 ### Thymic tumors
 
 - TNM ninth edition for thymic tumors took effect in January 2025. [[120]](#r120)
-- ESMO published a new thymic tumor guideline in 2026 (no PubMed abstract). [[281]](#r281)
-- Early-stage disease: 10-year freedom from recurrence was 90.2% after complete and 92.1% after limited thymectomy, from retrospective data only. [[282]](#r282)
-- Robotic surgery had fewer conversions and complications than VATS, at higher cost. [[283]](#r283)
+- ESMO published a new thymic tumor guideline in 2026 (no PubMed abstract). [[284]](#r284)
+- Early-stage disease: 10-year freedom from recurrence was 90.2% after complete and 92.1% after limited thymectomy, from retrospective data only. [[285]](#r285)
+- Robotic surgery had fewer conversions and complications than VATS, at higher cost. [[286]](#r286)
 
 ### Chest wall and trauma
 
-- Rib fixation was associated with lower mortality in multiple rib fractures, but most data are not randomized (3 trials among 47 studies). [[284]](#r284)
-- Hypoxemia after chest trauma: NIV needed less escalation than standard oxygen (OR 0.42) or high flow (OR 0.72). [[285]](#r285)
-- Small-bore tubes had similar failure to large-bore tubes for traumatic hemothorax or pneumothorax in selected patients (RR 0.95), but the evidence is underpowered. [[286]](#r286)
-- Dexmedetomidine did not improve pain in non-intubated rib fracture patients and was stopped in 47.4% for adverse events. [[287]](#r287)
+- Rib fixation was associated with lower mortality in multiple rib fractures, but most data are not randomized (3 trials among 47 studies). [[287]](#r287)
+- Hypoxemia after chest trauma: NIV needed less escalation than standard oxygen (OR 0.42) or high flow (OR 0.72). [[288]](#r288)
+- Small-bore tubes had similar failure to large-bore tubes for traumatic hemothorax or pneumothorax in selected patients (RR 0.95), but the evidence is underpowered. [[289]](#r289)
+- Dexmedetomidine did not improve pain in non-intubated rib fracture patients and was stopped in 47.4% for adverse events. [[290]](#r290)
 
 <a id="ls-tx"></a>
 
@@ -1301,21 +1303,21 @@ CRT: chemoradiotherapy. CF: cisplatin–fluorouracil. DCF: CF plus docetaxel [[2
 
 ### Lung transplantation
 
-- ESOT 2026 on chronic allograft dysfunction: tacrolimus over cyclosporine, plus azithromycin for prevention. [[288]](#r288) Montelukast can be considered in early BOS; antifibrotics are not supported in BOS. [[288]](#r288)
-- Up to half of recipients develop it within 5 years. [[288]](#r288)
-- PAH: bilateral lung transplant suits most patients; severe RV dysfunction may need VA-ECMO bridging. [[289]](#r289)
-- Frailty assessment is part of candidate evaluation; ISHLT now gives practical advice on tools and follow-through. [[290]](#r290)
+- ESOT 2026 on chronic allograft dysfunction: tacrolimus over cyclosporine, plus azithromycin for prevention. [[291]](#r291) Montelukast can be considered in early BOS; antifibrotics are not supported in BOS. [[291]](#r291)
+- Up to half of recipients develop it within 5 years. [[291]](#r291)
+- PAH: bilateral lung transplant suits most patients; severe RV dysfunction may need VA-ECMO bridging. [[292]](#r292)
+- Frailty assessment is part of candidate evaluation; ISHLT now gives practical advice on tools and follow-through. [[293]](#r293)
 
 ### Lung volume reduction
 
-- Surgery (NETT): no overall survival gain, but more patients improved exercise capacity by >10 W at 24 months (15% vs 3%). [[291]](#r291)
-- Endobronchial valves help only without collateral ventilation. [[292]](#r292) FVC rose by 347 mL and 6-minute walk by 74 m over control, with pneumothorax in 18% (STELVIO). [[292]](#r292)
+- Surgery (NETT): no overall survival gain, but more patients improved exercise capacity by >10 W at 24 months (15% vs 3%). [[294]](#r294)
+- Endobronchial valves help only without collateral ventilation. [[295]](#r295) FVC rose by 347 mL and 6-minute walk by 74 m over control, with pneumothorax in 18% (STELVIO). [[295]](#r295)
 
 ### Perioperative care
 
-- One-lung ventilation: high PEEP did not lower pulmonary complications vs low PEEP (PROTHOR, 53.6% vs 56.4%). [[293]](#r293)
-- Sugammadex gave slightly fewer pulmonary complications or deaths than neostigmine (19.0% vs 21.5%, P = 0.049). [[294]](#r294)
-- ERAS elements with consensus: prehabilitation, opioid-sparing multimodal analgesia, minimally invasive surgery, early drain removal and early mobilization. [[295]](#r295)
+- One-lung ventilation: high PEEP did not lower pulmonary complications vs low PEEP (PROTHOR, 53.6% vs 56.4%). [[296]](#r296)
+- Sugammadex gave slightly fewer pulmonary complications or deaths than neostigmine (19.0% vs 21.5%, P = 0.049). [[297]](#r297)
+- ERAS elements with consensus: prehabilitation, opioid-sparing multimodal analgesia, minimally invasive surgery, early drain removal and early mobilization. [[298]](#r298)
 
 <a id="refs"></a>
 
@@ -1448,171 +1450,174 @@ CRT: chemoradiotherapy. CF: cisplatin–fluorouracil. DCF: CF plus docetaxel [[2
 125. <a id="r125"></a>[Role of precision imaging in esophageal cancer](<https://pubmed.ncbi.nlm.nih.gov/33145093/>). Elsherif et al. J Thorac Dis 2020;12:5159-5176 [doi:10.21037/jtd.2019.08.15](https://doi.org/10.21037/jtd.2019.08.15)（核對依據：全文）
 126. <a id="r126"></a>[Diagnostic Performance of MRI for Esophageal Carcinoma: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/33787334/>). Lee et al. Radiology 2021;299:583-594 [doi:10.1148/radiol.2021202857](https://doi.org/10.1148/radiol.2021202857)（核對依據：摘要）
 127. <a id="r127"></a>[SEOM-GEMCAD-TTD clinical guideline for the diagnosis and treatment of esophageal cancer (update 2025)](<https://pubmed.ncbi.nlm.nih.gov/41784706/>). Fernández-Montes et al. Clin Transl Oncol 2026;28:1595-1609 [doi:10.1007/s12094-026-04291-y](https://doi.org/10.1007/s12094-026-04291-y)（核對依據：全文）
-128. <a id="r128"></a>[Imaging of postoperative complications following Ivor-Lewis esophagectomy](<https://pubmed.ncbi.nlm.nih.gov/34654670/>). Veziant et al. Diagn Interv Imaging 2022;103:67-78 [doi:10.1016/j.diii.2021.09.003](https://doi.org/10.1016/j.diii.2021.09.003)（核對依據：摘要）
-129. <a id="r129"></a>[The clinical suspicion of a leaking intrathoracic esophagogastric anastomosis: the role of CT imaging](<https://pubmed.ncbi.nlm.nih.gov/33447407/>). Plat et al. J Thorac Dis 2020;12:7182-7192 [doi:10.21037/jtd-20-954](https://doi.org/10.21037/jtd-20-954)（核對依據：摘要）
-130. <a id="r130"></a>[Diagnostic performance of a CT-based scoring system for diagnosis of anastomotic leakage after esophagectomy: comparison with subjective CT assessment](<https://pubmed.ncbi.nlm.nih.gov/28357496/>). Goense et al. Eur Radiol 2017;27:4426-4434 [doi:10.1007/s00330-017-4802-3](https://doi.org/10.1007/s00330-017-4802-3)（核對依據：摘要）
-131. <a id="r131"></a>[Half of Anastomotic Leaks After Esophagectomy Are Undetected on Initial Postoperative Esophagram](<https://pubmed.ncbi.nlm.nih.gov/35618049/>). Elliott et al. Ann Thorac Surg 2023;115:719-724 [doi:10.1016/j.athoracsur.2022.04.053](https://doi.org/10.1016/j.athoracsur.2022.04.053)（核對依據：摘要）
-132. <a id="r132"></a>[Diagnostic Accuracy of Imaging Findings in Pleural Empyema: Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/35049844/>). Zettinig et al. J Imaging 2021;8: [doi:10.3390/jimaging8010003](https://doi.org/10.3390/jimaging8010003)（核對依據：全文）
-133. <a id="r133"></a>[Diagnostic Imaging and workup of Malignant Pleural Mesothelioma](<https://pubmed.ncbi.nlm.nih.gov/28845826/>). Cardinale et al. Acta Biomed 2017;88:134-142 [doi:10.23750/abm.v88i2.5558](https://doi.org/10.23750/abm.v88i2.5558)（核對依據：全文）
-134. <a id="r134"></a>[Watch Out for the Early Killers: Imaging Diagnosis of Thoracic Trauma](<https://pubmed.ncbi.nlm.nih.gov/37500576/>). Wong et al. Korean J Radiol 2023;24:752-760 [doi:10.3348/kjr.2022.1021](https://doi.org/10.3348/kjr.2022.1021)（核對依據：全文）
-135. <a id="r135"></a>[Blunt diaphragmatic lesions: Imaging findings and pitfalls](<https://pubmed.ncbi.nlm.nih.gov/27843541/>). Bonatti et al. World J Radiol 2016;8:819-828 [doi:10.4329/wjr.v8.i10.819](https://doi.org/10.4329/wjr.v8.i10.819)（核對依據：全文）
-136. <a id="r136"></a>[Imaging features of intrathoracic complications of lung transplantation: What the radiologists need to know](<https://pubmed.ncbi.nlm.nih.gov/29354209/>). Chia et al. World J Radiol 2017;9:438-447 [doi:10.4329/wjr.v9.i12.438](https://doi.org/10.4329/wjr.v9.i12.438)（核對依據：全文）
-137. <a id="r137"></a>[Cryobiopsy versus conventional bronchoscopic sampling for peripheral pulmonary lesions (Cryo-RCT): an open-label, parallel-group, randomised trial](<https://pubmed.ncbi.nlm.nih.gov/42526470/>). Matsumoto et al. Lancet Respir Med 2026;14:883-893 [doi:10.1016/S2213-2600(26)00191-8](https://doi.org/10.1016/S2213-2600(26)00191-8)（核對依據：摘要）
-138. <a id="r138"></a>[Complication rates of CT-guided transthoracic lung biopsy: meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/27108299/>). Heerink et al. Eur Radiol 2017;27:138-148 [doi:10.1007/s00330-016-4357-8](https://doi.org/10.1007/s00330-016-4357-8)（核對依據：全文）
-139. <a id="r139"></a>[Pneumothorax rates in CT-Guided lung biopsies: a comprehensive systematic review and meta-analysis of risk factors](<https://pubmed.ncbi.nlm.nih.gov/31860329/>). Huo et al. Br J Radiol 2020;93:20190866 [doi:10.1259/bjr.20190866](https://doi.org/10.1259/bjr.20190866)（核對依據：摘要）
-140. <a id="r140"></a>[Post-Biopsy Manoeuvres to Reduce Pneumothorax Incidence in CT-Guided Transthoracic Lung Biopsies: A Systematic Review and Meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/30863965/>). Huo et al. Cardiovasc Intervent Radiol 2019;42:1062-1072 [doi:10.1007/s00270-019-02196-8](https://doi.org/10.1007/s00270-019-02196-8)（核對依據：摘要）
-141. <a id="r141"></a>[Tract Embolization versus No Embolization after CT-Guided Lung Biopsy: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/42142830/>). Araruna Giancristoforo et al. J Vasc Interv Radiol 2026;37:108853 [doi:10.1016/j.jvir.2026.108853](https://doi.org/10.1016/j.jvir.2026.108853)（核對依據：摘要）
-142. <a id="r142"></a>[Tissue Adequacy and Safety of Percutaneous Transthoracic Needle Biopsy for Molecular Analysis in Non-Small Cell Lung Cancer: A Systematic Review and Meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/34564960/>). Nam et al. Korean J Radiol 2021;22:2082-2093 [doi:10.3348/kjr.2021.0244](https://doi.org/10.3348/kjr.2021.0244)（核對依據：摘要）
-143. <a id="r143"></a>[Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42306754/>). Zhang et al. J Thorac Dis 2026;18:476 [doi:10.21037/jtd-2026-1-0304](https://doi.org/10.21037/jtd-2026-1-0304)（核對依據：摘要）
-144. <a id="r144"></a>[Bronchial artery embolization](<https://pubmed.ncbi.nlm.nih.gov/19853230/>). Kalva Tech Vasc Interv Radiol 2009;12:130-8 [doi:10.1053/j.tvir.2009.08.006](https://doi.org/10.1053/j.tvir.2009.08.006)（核對依據：摘要）
-145. <a id="r145"></a>[New insights on Bronchial Artery Embolization (BAE) for hemoptysis: a systematic review](<https://pubmed.ncbi.nlm.nih.gov/41286932/>). Ravetta et al. BMC Pulm Med 2025;25:541 [doi:10.1186/s12890-025-04000-5](https://doi.org/10.1186/s12890-025-04000-5)（核對依據：摘要）
-146. <a id="r146"></a>[Bronchial artery embolization in hemoptysis: a systematic review](<https://pubmed.ncbi.nlm.nih.gov/28703105/>). Panda et al. Diagn Interv Radiol 2017;23:307-317 [doi:10.5152/dir.2017.16454](https://doi.org/10.5152/dir.2017.16454)（核對依據：摘要）
-147. <a id="r147"></a>[ACR Lung-RADS v2022: Assessment Categories and Management Recommendations](<https://pubmed.ncbi.nlm.nih.gov/37820837/>). Christensen et al. J Am Coll Radiol 2024;21:473-488 [doi:10.1016/j.jacr.2023.09.009](https://doi.org/10.1016/j.jacr.2023.09.009)（核對依據：摘要）
-148. <a id="r148"></a>[Algorithmic Approach to the Diagnosis of Organizing Pneumonia: A Correlation of Clinical, Radiologic, and Pathologic Features](<https://pubmed.ncbi.nlm.nih.gov/35038455/>). Cherian et al. Chest 2022;162:156-178 [doi:10.1016/j.chest.2021.12.659](https://doi.org/10.1016/j.chest.2021.12.659)（核對依據：摘要）
-149. <a id="r149"></a>[Pearls and pitfalls in imaging of blunt traumatic thoracic aortic injury: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/29644869/>). Patel et al. Br J Radiol 2018;91:20180130 [doi:10.1259/bjr.20180130](https://doi.org/10.1259/bjr.20180130)（核對依據：摘要）
-150. <a id="r150"></a>[Idiopathic Interstitial Pneumonias and COVID-19 Pneumonia: Review of the Main Radiological Features and Differential Diagnosis](<https://pubmed.ncbi.nlm.nih.gov/34564297/>). Guarnera et al. Tomography 2021;7:397-411 [doi:10.3390/tomography7030035](https://doi.org/10.3390/tomography7030035)（核對依據：全文）
-151. <a id="r151"></a>[GINA Strategy 2021: executive summary and rationale for key changes（僅讀到搜尋摘錄）](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8719459>). PMC8719459（核對依據：網頁）
-152. <a id="r152"></a>[Summary of key changes in the GINA 2026 Strategy Report (table)（僅讀到搜尋摘錄）](<https://publications.ersnet.org/ers-lookup/tab-link/TB1/735492>). European Respiratory Society publications（核對依據：網頁）
-153. <a id="r153"></a>[As-Needed Budesonide-Formoterol versus Maintenance Budesonide in Mild Asthma](<https://pubmed.ncbi.nlm.nih.gov/29768147/>). Bateman et al. N Engl J Med 2018;378:1877-1887 [doi:10.1056/NEJMoa1715275](https://doi.org/10.1056/NEJMoa1715275)（核對依據：摘要）
-154. <a id="r154"></a>[Albuterol-Budesonide Fixed-Dose Combination Rescue Inhaler for Asthma](<https://pubmed.ncbi.nlm.nih.gov/35569035/>). Papi et al. N Engl J Med 2022;386:2071-2083 [doi:10.1056/NEJMoa2203163](https://doi.org/10.1056/NEJMoa2203163)（核對依據：摘要）
-155. <a id="r155"></a>[As-Needed Albuterol-Budesonide in Mild Asthma](<https://pubmed.ncbi.nlm.nih.gov/40388330/>). LaForce et al. N Engl J Med 2025;393:113-124 [doi:10.1056/NEJMoa2504544](https://doi.org/10.1056/NEJMoa2504544)（核對依據：摘要）
-156. <a id="r156"></a>[Budesonide-formoterol versus salbutamol as reliever therapy in children with mild asthma (CARE): a 52-week, open-label, multicentre, superiority, randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/41033330/>). Hatter et al. Lancet 2025;406:1473-1483 [doi:10.1016/S0140-6736(25)00861-X](https://doi.org/10.1016/S0140-6736(25)00861-X)（核對依據：摘要）
-157. <a id="r157"></a>[Biologic Management in Severe Asthma for Adults: An American College of Chest Physicians Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/41005695/>). Oberle et al. Chest 2026;169:336-348 [doi:10.1016/j.chest.2025.08.042](https://doi.org/10.1016/j.chest.2025.08.042)（核對依據：摘要）
-158. <a id="r158"></a>[Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma](<https://pubmed.ncbi.nlm.nih.gov/33979488/>). Menzies-Gow et al. N Engl J Med 2021;384:1800-1809 [doi:10.1056/NEJMoa2034975](https://doi.org/10.1056/NEJMoa2034975)（核對依據：摘要）
-159. <a id="r159"></a>[Twice-Yearly Depemokimab in Severe Asthma with an Eosinophilic Phenotype](<https://pubmed.ncbi.nlm.nih.gov/39248309/>). Jackson et al. N Engl J Med 2024;391:2337-2349 [doi:10.1056/NEJMoa2406673](https://doi.org/10.1056/NEJMoa2406673)（核對依據：摘要）
-160. <a id="r160"></a>[Efficacy and safety of tezepelumab versus placebo in reducing oral corticosteroid use in adults with severe, oral corticosteroid-dependent asthma (SUNRISE): a multicentre, placebo-controlled, double-blind, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/42150582/>). Wechsler et al. Lancet Respir Med 2026;14:481-492 [doi:10.1016/S2213-2600(26)00076-7](https://doi.org/10.1016/S2213-2600(26)00076-7)（核對依據：摘要）
-161. <a id="r161"></a>[GOLD Science Committee recommendations for the use of pre- and post-bronchodilator spirometry for the diagnosis of COPD](<https://pubmed.ncbi.nlm.nih.gov/39638416/>). Singh et al. Eur Respir J 2025;65 [doi:10.1183/13993003.01603-2024](https://doi.org/10.1183/13993003.01603-2024)（核對依據：全文）
-162. <a id="r162"></a>[2027 GOLD COPD report](<https://pubmed.ncbi.nlm.nih.gov/43063959/>). Venkatesan. Lancet Respir Med 2026 [doi:10.1016/S2213-2600(26)00368-1](https://doi.org/10.1016/S2213-2600(26)00368-1)（核對依據：僅書目（PubMed 無摘要））
-163. <a id="r163"></a>[Triple Inhaled Therapy at Two Glucocorticoid Doses in Moderate-to-Very-Severe COPD](<https://pubmed.ncbi.nlm.nih.gov/32579807/>). Rabe et al. N Engl J Med 2020;383:35-48 [doi:10.1056/NEJMoa1916046](https://doi.org/10.1056/NEJMoa1916046)（核對依據：摘要）
-164. <a id="r164"></a>[Dupilumab for COPD with Type 2 Inflammation Indicated by Eosinophil Counts](<https://pubmed.ncbi.nlm.nih.gov/37272521/>). Bhatt et al. N Engl J Med 2023;389:205-214 [doi:10.1056/NEJMoa2303951](https://doi.org/10.1056/NEJMoa2303951)（核對依據：摘要）
-165. <a id="r165"></a>[Dupilumab for COPD with Blood Eosinophil Evidence of Type 2 Inflammation](<https://pubmed.ncbi.nlm.nih.gov/38767614/>). Bhatt et al. N Engl J Med 2024;390:2274-2283 [doi:10.1056/NEJMoa2401304](https://doi.org/10.1056/NEJMoa2401304)（核對依據：摘要）
-166. <a id="r166"></a>[Mepolizumab to Prevent Exacerbations of COPD with an Eosinophilic Phenotype](<https://pubmed.ncbi.nlm.nih.gov/40305712/>). Sciurba et al. N Engl J Med 2025;392:1710-1720 [doi:10.1056/NEJMoa2413181](https://doi.org/10.1056/NEJMoa2413181)（核對依據：摘要）
-167. <a id="r167"></a>[Effect of Home Noninvasive Ventilation With Oxygen Therapy vs Oxygen Therapy Alone on Hospital Readmission or Death After an Acute COPD Exacerbation: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/28528348/>). Murphy et al. JAMA 2017;317:2177-2186 [doi:10.1001/jama.2017.4451](https://doi.org/10.1001/jama.2017.4451)（核對依據：摘要）
-168. <a id="r168"></a>[The JRS guideline for the management of chronic obstructive pulmonary disease 7th edition 2026](<https://pubmed.ncbi.nlm.nih.gov/42447589/>). Sugiura et al. Respir Investig 2026;64:101482 [doi:10.1016/j.resinv.2026.101482](https://doi.org/10.1016/j.resinv.2026.101482)（核對依據：摘要）
-169. <a id="r169"></a>[Efficacy and safety of nintedanib in idiopathic pulmonary fibrosis](<https://pubmed.ncbi.nlm.nih.gov/24836310/>). Richeldi et al. N Engl J Med 2014;370:2071-82 [doi:10.1056/NEJMoa1402584](https://doi.org/10.1056/NEJMoa1402584)（核對依據：摘要）
-170. <a id="r170"></a>[Nintedanib in Progressive Fibrosing Interstitial Lung Diseases](<https://pubmed.ncbi.nlm.nih.gov/31566307/>). Flaherty et al. N Engl J Med 2019;381:1718-1727 [doi:10.1056/NEJMoa1908681](https://doi.org/10.1056/NEJMoa1908681)（核對依據：摘要）
-171. <a id="r171"></a>[Nerandomilast in Patients with Idiopathic Pulmonary Fibrosis](<https://pubmed.ncbi.nlm.nih.gov/40387033/>). Richeldi et al. N Engl J Med 2025;392:2193-2202 [doi:10.1056/NEJMoa2414108](https://doi.org/10.1056/NEJMoa2414108)（核對依據：摘要）
-172. <a id="r172"></a>[Nerandomilast in Patients with Progressive Pulmonary Fibrosis](<https://pubmed.ncbi.nlm.nih.gov/40388329/>). Maher et al. N Engl J Med 2025;392:2203-2214 [doi:10.1056/NEJMoa2503643](https://doi.org/10.1056/NEJMoa2503643)（核對依據：摘要）
-173. <a id="r173"></a>[Inhaled Treprostinil for Idiopathic Pulmonary Fibrosis](<https://pubmed.ncbi.nlm.nih.gov/41812190/>). Nathan et al. N Engl J Med 2026;395:127-137 [doi:10.1056/NEJMoa2512911](https://doi.org/10.1056/NEJMoa2512911)（核對依據：摘要）
-174. <a id="r174"></a>[Phase 3 Trials of Inhaled Treprostinil for Idiopathic Pulmonary Fibrosis](<https://pubmed.ncbi.nlm.nih.gov/42149993/>). Nathan et al. N Engl J Med 2026;395:115-126 [doi:10.1056/NEJMoa2501488](https://doi.org/10.1056/NEJMoa2501488)（核對依據：摘要）
-175. <a id="r175"></a>[A phase 3 trial of pirfenidone in patients with idiopathic pulmonary fibrosis](<https://pubmed.ncbi.nlm.nih.gov/24836312/>). King et al. N Engl J Med 2014;370:2083-92 [doi:10.1056/NEJMoa1402582](https://doi.org/10.1056/NEJMoa1402582)（核對依據：摘要）
-176. <a id="r176"></a>[ERS/EULAR clinical practice guidelines for connective tissue disease-associated interstitial lung disease](<https://pubmed.ncbi.nlm.nih.gov/40907995/>). Antoniou et al. Eur Respir J 2026;67 [doi:10.1183/13993003.02533-2024](https://doi.org/10.1183/13993003.02533-2024)（核對依據：全文）
-177. <a id="r177"></a>[First-Line Treatment of Pulmonary Sarcoidosis with Prednisone or Methotrexate](<https://pubmed.ncbi.nlm.nih.gov/40387020/>). Kahlmann et al. N Engl J Med 2025;393:231-242 [doi:10.1056/NEJMoa2501443](https://doi.org/10.1056/NEJMoa2501443)（核對依據：摘要）
-178. <a id="r178"></a>[Ambulatory oxygen for treatment of exertional hypoxaemia in pulmonary fibrosis (PFOX): a multicentre, randomised, sham-controlled trial](<https://pubmed.ncbi.nlm.nih.gov/41765033/>). Holland et al. Lancet Respir Med 2026;14:317-326 [doi:10.1016/S2213-2600(26)00005-6](https://doi.org/10.1016/S2213-2600(26)00005-6)（核對依據：摘要）
-179. <a id="r179"></a>[ERS clinical practice guidelines for the management of patients with idiopathic pulmonary fibrosis and lung cancer](<https://pubmed.ncbi.nlm.nih.gov/43057869/>). Tzouvelekis et al. Eur Respir J 2026 [doi:10.1183/13993003.01271-2026](https://doi.org/10.1183/13993003.01271-2026)（核對依據：摘要）
-180. <a id="r180"></a>[Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/40679934/>). Jones et al. Am J Respir Crit Care Med 2026;212:24-44 [doi:10.1164/rccm.202507-1692ST](https://doi.org/10.1164/rccm.202507-1692ST)（核對依據：摘要）
-181. <a id="r181"></a>[Hydrocortisone in Severe Community-Acquired Pneumonia](<https://pubmed.ncbi.nlm.nih.gov/36942789/>). Dequin et al. N Engl J Med 2023;388:1931-1941 [doi:10.1056/NEJMoa2215145](https://doi.org/10.1056/NEJMoa2215145)（核對依據：摘要）
-182. <a id="r182"></a>[A Pragmatic Trial of Glucocorticoids for Community-Acquired Pneumonia](<https://pubmed.ncbi.nlm.nih.gov/41159889/>). Lucinde et al. N Engl J Med 2025;393:2187-2197 [doi:10.1056/NEJMoa2507100](https://doi.org/10.1056/NEJMoa2507100)（核對依據：摘要）
-183. <a id="r183"></a>[Management of Adult Bronchiectasis: An American College of Chest Physicians Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/42480819/>). Thomson et al. Chest 2026;170:1060-1073 [doi:10.1016/j.chest.2026.06.057](https://doi.org/10.1016/j.chest.2026.06.057)（核對依據：全文）
-184. <a id="r184"></a>[Phase 3 Trial of the DPP-1 Inhibitor Brensocatib in Bronchiectasis](<https://pubmed.ncbi.nlm.nih.gov/40267423/>). Chalmers et al. N Engl J Med 2025;392:1569-1581 [doi:10.1056/NEJMoa2411664](https://doi.org/10.1056/NEJMoa2411664)（核對依據：摘要）
-185. <a id="r185"></a>[Hypertonic Saline or Carbocisteine in Bronchiectasis](<https://pubmed.ncbi.nlm.nih.gov/41020514/>). Bradley et al. N Engl J Med 2025;393:1565-1577 [doi:10.1056/NEJMoa2510095](https://doi.org/10.1056/NEJMoa2510095)（核對依據：摘要）
-186. <a id="r186"></a>[Bedaquiline-Pretomanid-Linezolid Regimens for Drug-Resistant Tuberculosis](<https://pubmed.ncbi.nlm.nih.gov/36053506/>). Conradie et al. N Engl J Med 2022;387:810-823 [doi:10.1056/NEJMoa2119430](https://doi.org/10.1056/NEJMoa2119430)（核對依據：摘要）
-187. <a id="r187"></a>[A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis](<https://pubmed.ncbi.nlm.nih.gov/42341301/>). Conradie et al. N Engl J Med 2026;394:2429-2439 [doi:10.1056/NEJMoa2503687](https://doi.org/10.1056/NEJMoa2503687)（核對依據：摘要）
-188. <a id="r188"></a>[Bedaquiline, delamanid, linezolid, and clofazimine for rifampicin-resistant and fluoroquinolone-resistant tuberculosis (endTB-Q): an open-label, multicentre, stratified, non-inferiority, randomised, controlled, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/40683298/>). Guglielmetti et al. Lancet Respir Med 2025;13:809-820 [doi:10.1016/S2213-2600(25)00194-8](https://doi.org/10.1016/S2213-2600(25)00194-8)（核對依據：摘要）
-189. <a id="r189"></a>[Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline](<https://pubmed.ncbi.nlm.nih.gov/32636299/>). Daley et al. Eur Respir J 2020;56 [doi:10.1183/13993003.00535-2020](https://doi.org/10.1183/13993003.00535-2020)（核對依據：全文）
-190. <a id="r190"></a>[Amikacin Liposome Inhalation Suspension for Treatment-Refractory Lung Disease Caused by Mycobacterium avium Complex (CONVERT). A Prospective, Open-Label, Randomized Study](<https://pubmed.ncbi.nlm.nih.gov/30216086/>). Griffith et al. Am J Respir Crit Care Med 2018;198:1559-1569 [doi:10.1164/rccm.201807-1318OC](https://doi.org/10.1164/rccm.201807-1318OC)（核對依據：摘要）
-191. <a id="r191"></a>[2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](<https://pubmed.ncbi.nlm.nih.gov/41712677/>). Writing Committee Members et al. Circulation 2026;153:e977-e1051 [doi:10.1161/CIR.0000000000001415](https://doi.org/10.1161/CIR.0000000000001415)（核對依據：摘要）
-192. <a id="r192"></a>[Fibrinolysis for patients with intermediate-risk pulmonary embolism](<https://pubmed.ncbi.nlm.nih.gov/24716681/>). Meyer et al. N Engl J Med 2014;370:1402-11 [doi:10.1056/NEJMoa1302097](https://doi.org/10.1056/NEJMoa1302097)（核對依據：摘要）
-193. <a id="r193"></a>[Large-Bore Mechanical Thrombectomy Versus Catheter-Directed Thrombolysis in the Management of Intermediate-Risk Pulmonary Embolism: Primary Results of the PEERLESS Randomized Controlled Trial](<https://pubmed.ncbi.nlm.nih.gov/39470698/>). Jaber et al. Circulation 2025;151:260-273 [doi:10.1161/CIRCULATIONAHA.124.072364](https://doi.org/10.1161/CIRCULATIONAHA.124.072364)（核對依據：摘要）
-194. <a id="r194"></a>[Evidence-based risk stratification of patients with acute pulmonary embolism: communication from the ISTH SSC Subcommittee on Predictive and Diagnostic Variables in Thrombotic Disease](<https://pubmed.ncbi.nlm.nih.gov/41354154/>). Talerico et al. J Thromb Haemost 2026;24:1181-1189 [doi:10.1016/j.jtha.2025.10.036](https://doi.org/10.1016/j.jtha.2025.10.036)（核對依據：摘要）
-195. <a id="r195"></a>[Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study](<https://pubmed.ncbi.nlm.nih.gov/28549662/>). van der Hulle et al. Lancet 2017;390:289-297 [doi:10.1016/S0140-6736(17)30885-1](https://doi.org/10.1016/S0140-6736(17)30885-1)（核對依據：摘要）
-196. <a id="r196"></a>[YEARS Algorithm for Diagnosis of Suspected Pulmonary Embolism in Patients With Cancer: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42437322/>). Akerboom et al. JAMA 2026;336:655-663 [doi:10.1001/jama.2026.10676](https://doi.org/10.1001/jama.2026.10676)（核對依據：摘要）
-197. <a id="r197"></a>[Phase 3 Trial of Sotatercept for Treatment of Pulmonary Arterial Hypertension](<https://pubmed.ncbi.nlm.nih.gov/36877098/>). Hoeper et al. N Engl J Med 2023;388:1478-1490 [doi:10.1056/NEJMoa2213558](https://doi.org/10.1056/NEJMoa2213558)（核對依據：摘要）
-198. <a id="r198"></a>[Sotatercept in Patients with Pulmonary Arterial Hypertension at High Risk for Death](<https://pubmed.ncbi.nlm.nih.gov/40167274/>). Humbert et al. N Engl J Med 2025;392:1987-2000 [doi:10.1056/NEJMoa2415160](https://doi.org/10.1056/NEJMoa2415160)（核對依據：摘要）
-199. <a id="r199"></a>[Sotatercept for Pulmonary Arterial Hypertension within the First Year after Diagnosis](<https://pubmed.ncbi.nlm.nih.gov/41025556/>). McLaughlin et al. N Engl J Med 2025;393:1599-1611 [doi:10.1056/NEJMoa2508170](https://doi.org/10.1056/NEJMoa2508170)（核對依據：摘要）
-200. <a id="r200"></a>[Osimertinib with or without Chemotherapy in EGFR-Mutated Advanced NSCLC](<https://pubmed.ncbi.nlm.nih.gov/37937763/>). Planchard et al. N Engl J Med 2023;389:1935-1948 [doi:10.1056/NEJMoa2306434](https://doi.org/10.1056/NEJMoa2306434)（核對依據：摘要）
-201. <a id="r201"></a>[Overall Survival with Amivantamab-Lazertinib in EGFR-Mutated Advanced NSCLC](<https://pubmed.ncbi.nlm.nih.gov/40923797/>). Yang et al. N Engl J Med 2025;393:1681-1693 [doi:10.1056/NEJMoa2503001](https://doi.org/10.1056/NEJMoa2503001)（核對依據：摘要）
-202. <a id="r202"></a>[Osimertinib With or Without Chemotherapy in Advanced Non-Small Cell Lung Cancer With EGFR and Concurrent TP53 Mutations: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42574006/>). Zhou et al. JAMA 2026;336:838-847 [doi:10.1001/jama.2026.10599](https://doi.org/10.1001/jama.2026.10599)（核對依據：摘要）
-203. <a id="r203"></a>[Osimertinib after Chemoradiotherapy in Stage III EGFR-Mutated NSCLC](<https://pubmed.ncbi.nlm.nih.gov/38828946/>). Lu et al. N Engl J Med 2024;391:585-597 [doi:10.1056/NEJMoa2402614](https://doi.org/10.1056/NEJMoa2402614)（核對依據：摘要）
-204. <a id="r204"></a>[Bispecific Antibody Ivonescimab Added to Chemotherapy in EGFR-Variant Non-Small Cell Lung Cancer: The HARMONi-A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42307937/>). HARMONi-A Study Investigators et al. JAMA 2026;336:306-314 [doi:10.1001/jama.2026.7745](https://doi.org/10.1001/jama.2026.7745)（核對依據：摘要）
-205. <a id="r205"></a>[2025 Taiwan guidelines on the drug therapy of lung cancer: Advanced non-squamous cell carcinoma with actionable oncogenic drivers](<https://pubmed.ncbi.nlm.nih.gov/41708470/>). Wu et al. J Formos Med Assoc 2027;126:34-43 [doi:10.1016/j.jfma.2026.02.009](https://doi.org/10.1016/j.jfma.2026.02.009)（核對依據：摘要）
-206. <a id="r206"></a>[Pembrolizumab plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/29658856/>). Gandhi et al. N Engl J Med 2018;378:2078-2092 [doi:10.1056/NEJMoa1801005](https://doi.org/10.1056/NEJMoa1801005)（核對依據：摘要）
-207. <a id="r207"></a>[Ivonescimab versus pembrolizumab for PD-L1-positive non-small cell lung cancer (HARMONi-2): a randomised, double-blind, phase 3 study in China](<https://pubmed.ncbi.nlm.nih.gov/40057343/>). Xiong et al. Lancet 2025;405:839-849 [doi:10.1016/S0140-6736(24)02722-3](https://doi.org/10.1016/S0140-6736(24)02722-3)（核對依據：摘要）
-208. <a id="r208"></a>[Ivonescimab plus chemotherapy versus tislelizumab plus chemotherapy in advanced squamous non-small-cell lung cancer (HARMONi-6): interim overall survival analysis of a randomised, double-blind, phase 3 trial in China](<https://pubmed.ncbi.nlm.nih.gov/42218899/>). Lu et al. Lancet 2026;407:2620-2629 [doi:10.1016/S0140-6736(26)00966-9](https://doi.org/10.1016/S0140-6736(26)00966-9)（核對依據：摘要）
-209. <a id="r209"></a>[Durvalumab after Chemoradiotherapy in Stage III Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/28885881/>). Antonia et al. N Engl J Med 2017;377:1919-1929 [doi:10.1056/NEJMoa1709937](https://doi.org/10.1056/NEJMoa1709937)（核對依據：摘要）
-210. <a id="r210"></a>[Therapy for Stage IV Non-Small Cell Lung Cancer With Driver Alterations: ASCO Living Guideline, Version 2026.3.4](<https://pubmed.ncbi.nlm.nih.gov/42956324/>). Reuss et al. J Clin Oncol 2026 [doi:10.1200/JCO-26-02597](https://doi.org/10.1200/JCO-26-02597)（核對依據：摘要）
-211. <a id="r211"></a>[Therapy for Stage IV Non-Small Cell Lung Cancer Without Driver Alterations: ASCO Living Guideline, 2026.3.0](<https://pubmed.ncbi.nlm.nih.gov/41632927/>). Reuss et al. J Clin Oncol 2026;44:e56-e88 [doi:10.1200/JCO-25-02825](https://doi.org/10.1200/JCO-25-02825)（核對依據：摘要）
-212. <a id="r212"></a>[Durvalumab after Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/39268857/>). Cheng et al. N Engl J Med 2024;391:1313-1327 [doi:10.1056/NEJMoa2404873](https://doi.org/10.1056/NEJMoa2404873)（核對依據：摘要）
-213. <a id="r213"></a>[Efficacy and safety of first-line maintenance therapy with lurbinectedin plus atezolizumab in extensive-stage small-cell lung cancer (IMforte): a randomised, multicentre, open-label, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/40473449/>). Paz-Ares et al. Lancet 2025;405:2129-2143 [doi:10.1016/S0140-6736(25)01011-6](https://doi.org/10.1016/S0140-6736(25)01011-6)（核對依據：摘要）
-214. <a id="r214"></a>[Tarlatamab in Small-Cell Lung Cancer after Platinum-Based Chemotherapy](<https://pubmed.ncbi.nlm.nih.gov/40454646/>). Mountzios et al. N Engl J Med 2025;393:349-361 [doi:10.1056/NEJMoa2502099](https://doi.org/10.1056/NEJMoa2502099)（核對依據：摘要）
-215. <a id="r215"></a>[High-Flow or Standard Oxygen in Acute Hypoxemic Respiratory Failure](<https://pubmed.ncbi.nlm.nih.gov/41841715/>). Frat et al. N Engl J Med 2026;394:2095-2106 [doi:10.1056/NEJMoa2516087](https://doi.org/10.1056/NEJMoa2516087)（核對依據：摘要）
-216. <a id="r216"></a>[High-Flow Nasal Oxygen vs Noninvasive Ventilation in Patients With Acute Respiratory Failure: The RENOVATE Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/39657981/>). RENOVATE Investigators and the BRICNet Authors et al. JAMA 2025;333:875-890 [doi:10.1001/jama.2024.26244](https://doi.org/10.1001/jama.2024.26244)（核對依據：摘要）
-217. <a id="r217"></a>[Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome](<https://pubmed.ncbi.nlm.nih.gov/10793162/>). Acute Respiratory Distress Syndrome Network et al. N Engl J Med 2000;342:1301-8 [doi:10.1056/NEJM200005043421801](https://doi.org/10.1056/NEJM200005043421801)（核對依據：摘要）
-218. <a id="r218"></a>[Driving pressure and survival in the acute respiratory distress syndrome](<https://pubmed.ncbi.nlm.nih.gov/25693014/>). Amato et al. N Engl J Med 2015;372:747-55 [doi:10.1056/NEJMsa1410639](https://doi.org/10.1056/NEJMsa1410639)（核對依據：摘要）
-219. <a id="r219"></a>[Society of Critical Care Medicine Guidelines for the Administration of Neuromuscular Blockade in Adults With Acute Respiratory Distress Syndrome](<https://pubmed.ncbi.nlm.nih.gov/41773929/>). Erstad et al. Crit Care Med 2026;54:634-643 [doi:10.1097/CCM.0000000000007002](https://doi.org/10.1097/CCM.0000000000007002)（核對依據：摘要）
-220. <a id="r220"></a>[Early Neuromuscular Blockade in the Acute Respiratory Distress Syndrome](<https://pubmed.ncbi.nlm.nih.gov/31112383/>). National Heart, Lung, and Blood Institute PETAL Clinical Trials Network et al. N Engl J Med 2019;380:1997-2008 [doi:10.1056/NEJMoa1901686](https://doi.org/10.1056/NEJMoa1901686)（核對依據：摘要）
-221. <a id="r221"></a>[Inhaled Sedation in Acute Respiratory Distress Syndrome: The SESAR Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/40098564/>). Jabaudon et al. JAMA 2025;333:1608-1617 [doi:10.1001/jama.2025.3169](https://doi.org/10.1001/jama.2025.3169)（核對依據：摘要）
-222. <a id="r222"></a>[Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42872958/>). Jerath et al. JAMA 2026;336:2144-2153 [doi:10.1001/jama.2026.18471](https://doi.org/10.1001/jama.2026.18471)（核對依據：摘要）
-223. <a id="r223"></a>[ERS/ESRS clinical practice guideline for continuous positive airway pressure for the treatment of adult obstructive sleep apnoea](<https://pubmed.ncbi.nlm.nih.gov/42860272/>). Testelmans et al. Eur Respir J 2026;68 [doi:10.1183/13993003.01186-2026](https://doi.org/10.1183/13993003.01186-2026)（核對依據：摘要）
-224. <a id="r224"></a>[CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea](<https://pubmed.ncbi.nlm.nih.gov/27571048/>). McEvoy et al. N Engl J Med 2016;375:919-31 [doi:10.1056/NEJMoa1606599](https://doi.org/10.1056/NEJMoa1606599)（核對依據：摘要）
-225. <a id="r225"></a>[Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity](<https://pubmed.ncbi.nlm.nih.gov/38912654/>). Malhotra et al. N Engl J Med 2024;391:1193-1205 [doi:10.1056/NEJMoa2404881](https://doi.org/10.1056/NEJMoa2404881)（核對依據：摘要）
-226. <a id="r226"></a>[Orforglipron for Obstructive Sleep Apnea: Results From 2 Randomized Clinical Trials (ATTAIN-OSA)](<https://pubmed.ncbi.nlm.nih.gov/43002161/>). Malhotra et al. JAMA 2026 [doi:10.1001/jama.2026.24080](https://doi.org/10.1001/jama.2026.24080)（核對依據：摘要）
-227. <a id="r227"></a>[Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea](<https://pubmed.ncbi.nlm.nih.gov/42904878/>). Grunstein et al. N Engl J Med 2026 [doi:10.1056/NEJMoa2611477](https://doi.org/10.1056/NEJMoa2611477)（核對依據：摘要）
-228. <a id="r228"></a>[Segmentectomy for ground-glass-dominant lung cancer with a tumour diameter of 3 cm or less including ground-glass opacity (JCOG1211): a multicentre, single-arm, confirmatory, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/36893780/>). Aokage et al. Lancet Respir Med 2023;11:540-549 [doi:10.1016/S2213-2600(23)00041-3](https://doi.org/10.1016/S2213-2600(23)00041-3)（核對依據：摘要）
-229. <a id="r229"></a>[The Society of Thoracic Surgeons Expert Consensus Document (2026) on Addressing Definition and Practices of Sublobar Resection in Non-Small Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/42320552/>). Khullar et al. Ann Thorac Surg 2026;122:531-548 [doi:10.1016/j.athoracsur.2026.06.015](https://doi.org/10.1016/j.athoracsur.2026.06.015)（核對依據：摘要）
-230. <a id="r230"></a>[Management of Patients With Early-Stage Non-Small Cell Lung Cancer: An American College of Chest Physicians Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/40562304/>). Howington et al. Chest 2025;168:810-827 [doi:10.1016/j.chest.2025.06.023](https://doi.org/10.1016/j.chest.2025.06.023)（核對依據：摘要）
-231. <a id="r231"></a>[Treatment of High-Risk Patients with Stage I Non-Small Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/39672521/>). Pennathur et al. Semin Thorac Cardiovasc Surg 2025;37:67-74 [doi:10.1053/j.semtcvs.2024.10.002](https://doi.org/10.1053/j.semtcvs.2024.10.002)（核對依據：摘要）
-232. <a id="r232"></a>[Neoadjuvant Nivolumab plus Chemotherapy in Resectable Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/35403841/>). Forde et al. N Engl J Med 2022;386:1973-1985 [doi:10.1056/NEJMoa2202170](https://doi.org/10.1056/NEJMoa2202170)（核對依據：摘要）
-233. <a id="r233"></a>[Perioperative tislelizumab plus neoadjuvant chemotherapy for patients with resectable non-small-cell lung cancer: final analysis of the randomized RATIONALE-315 trial](<https://pubmed.ncbi.nlm.nih.gov/41344593/>). Wang et al. Ann Oncol 2026;37:544-554 [doi:10.1016/j.annonc.2025.11.017](https://doi.org/10.1016/j.annonc.2025.11.017)（核對依據：摘要）
-234. <a id="r234"></a>[Perioperative Durvalumab for Resectable Non-Small Cell Lung Cancer: Updated Outcomes From the Phase III AEGEAN Trial](<https://pubmed.ncbi.nlm.nih.gov/42664473/>). Heymach et al. J Clin Oncol 2026;44:3406-3413 [doi:10.1200/JCO-25-02659](https://doi.org/10.1200/JCO-25-02659)（核對依據：摘要）
-235. <a id="r235"></a>[Osimertinib in Resected EGFR-Mutated Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/32955177/>). Wu et al. N Engl J Med 2020;383:1711-1723 [doi:10.1056/NEJMoa2027071](https://doi.org/10.1056/NEJMoa2027071)（核對依據：摘要）
-236. <a id="r236"></a>[Alectinib in Resected ALK-Positive Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/38598794/>). Wu et al. N Engl J Med 2024;390:1265-1276 [doi:10.1056/NEJMoa2310532](https://doi.org/10.1056/NEJMoa2310532)（核對依據：摘要）
-237. <a id="r237"></a>[Ensartinib in Resected ALK-Positive Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/42418775/>). Yue et al. N Engl J Med 2026;395:151-161 [doi:10.1056/NEJMoa2518990](https://doi.org/10.1056/NEJMoa2518990)（核對依據：摘要）
-238. <a id="r238"></a>[Selpercatinib in Early-Stage RET Fusion-Positive Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/42223087/>). Wu et al. N Engl J Med 2026;395:660-670 [doi:10.1056/NEJMoa2602628](https://doi.org/10.1056/NEJMoa2602628)（核對依據：摘要）
-239. <a id="r239"></a>[Crizotinib versus observation or placebo for surgically resected early-stage ALK-positive non-small-cell lung cancer (Eastern Cooperative Oncology Group-American College of Radiology Imaging Network E4512): a phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/42641639/>). Gerber et al. Lancet Respir Med 2026;14:972-982 [doi:10.1016/S2213-2600(26)00192-X](https://doi.org/10.1016/S2213-2600(26)00192-X)（核對依據：摘要）
-240. <a id="r240"></a>[Neoadjuvant Osimertinib for Resectable EGFR-Mutated Non-Small Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/40454705/>). He et al. J Clin Oncol 2025;43:2875-2887 [doi:10.1200/JCO-25-00883](https://doi.org/10.1200/JCO-25-00883)（核對依據：摘要）
-241. <a id="r241"></a>[ERS/ESGE/ESTS clinical practice guidelines on endobronchial and oesophageal endosonography for the diagnosis and staging of lung cancer](<https://pubmed.ncbi.nlm.nih.gov/42167778/>). Korevaar et al. Eur Respir J 2026;68 [doi:10.1183/13993003.00097-2026](https://doi.org/10.1183/13993003.00097-2026)（核對依據：摘要）
-242. <a id="r242"></a>[Rates of Nodal Upstaging following Systematic Endobronchial Ultrasound Lymph Node Staging in Non-Metastatic Non-Small Cell Lung Cancer: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/43194618/>). Zhu et al. Respiration 2026;105:1290-1303 [doi:10.1159/000551141](https://doi.org/10.1159/000551141)（核對依據：摘要）
-243. <a id="r243"></a>[Consensus definition of stage III non-small-cell lung cancer technical resectability to standardise inclusion criteria for clinical trials: a multisocietal EORTC-Lung Cancer Group collaboration](<https://pubmed.ncbi.nlm.nih.gov/41895314/>). Dingemans et al. Lancet Respir Med 2026;14:453-462 [doi:10.1016/S2213-2600(26)00051-2](https://doi.org/10.1016/S2213-2600(26)00051-2)（核對依據：摘要）
-244. <a id="r244"></a>[The 2026 American Association for Thoracic Surgery Expert Consensus Document: Evaluation and management of N2+ non-small cell lung cancer](<https://pubmed.ncbi.nlm.nih.gov/42081972/>). Linden et al. J Thorac Cardiovasc Surg 2026;172:450-466.e2 [doi:10.1016/j.jtcvs.2026.03.622](https://doi.org/10.1016/j.jtcvs.2026.03.622)（核對依據：摘要）
-245. <a id="r245"></a>[2026 Revised recommendations of the American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: Staging and multidisciplinary management of patients with early-stage non-small cell lung cancer](<https://pubmed.ncbi.nlm.nih.gov/42790620/>). Kidane et al. J Thorac Cardiovasc Surg 2026;172:1432-1454 [doi:10.1016/j.jtcvs.2026.08.024](https://doi.org/10.1016/j.jtcvs.2026.08.024)（核對依據：摘要）
-246. <a id="r246"></a>[Ten-Year Outcome of Neoadjuvant Chemoradiotherapy Plus Surgery for Esophageal Cancer: The Randomized Controlled CROSS Trial](<https://pubmed.ncbi.nlm.nih.gov/33891478/>). Eyck et al. J Clin Oncol 2021;39:1995-2004 [doi:10.1200/JCO.20.03614](https://doi.org/10.1200/JCO.20.03614)（核對依據：摘要）
-247. <a id="r247"></a>[Long-term Efficacy of Neoadjuvant Chemoradiotherapy Plus Surgery for the Treatment of Locally Advanced Esophageal Squamous Cell Carcinoma: The NEOCRTEC5010 Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/34160577/>). Yang et al. JAMA Surg 2021;156:721-729 [doi:10.1001/jamasurg.2021.2373](https://doi.org/10.1001/jamasurg.2021.2373)（核對依據：摘要）
-248. <a id="r248"></a>[Doublet chemotherapy, triplet chemotherapy, or doublet chemotherapy combined with radiotherapy as neoadjuvant treatment for locally advanced oesophageal cancer (JCOG1109 NExT): a randomised, controlled, open-label, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/38876133/>). Kato et al. Lancet 2024;404:55-66 [doi:10.1016/S0140-6736(24)00745-1](https://doi.org/10.1016/S0140-6736(24)00745-1)（核對依據：摘要）
-249. <a id="r249"></a>[Perioperative durvalumab plus fluorouracil, leucovorin, oxaliplatin, and docetaxel for resectable gastric and gastro-oesophageal junction adenocarcinoma (MATTERHORN): final results of overall survival and event-free survival by pathological response in a global, randomised, double-blind, placebo-controlled, multicentre, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/42716074/>). Janjigian et al. Lancet 2026;408:1114-1128 [doi:10.1016/S0140-6736(26)01254-7](https://doi.org/10.1016/S0140-6736(26)01254-7)（核對依據：摘要）
-250. <a id="r250"></a>[Recurrence Patterns of Esophageal Adenocarcinoma in the Phase III ESOPEC Trial Comparing Perioperative Chemotherapy With Preoperative Chemoradiotherapy](<https://pubmed.ncbi.nlm.nih.gov/40632972/>). Hoeppner et al. J Clin Oncol 2025;43:3451-3456 [doi:10.1200/JCO-25-00948](https://doi.org/10.1200/JCO-25-00948)（核對依據：摘要）
-251. <a id="r251"></a>[Neoadjuvant chemotherapy with or without camrelizumab in resectable esophageal squamous cell carcinoma: the randomized phase 3 ESCORT-NEO/NCCES01 trial](<https://pubmed.ncbi.nlm.nih.gov/38956195/>). Qin et al. Nat Med 2024;30:2549-2557 [doi:10.1038/s41591-024-03064-w](https://doi.org/10.1038/s41591-024-03064-w)（核對依據：摘要）
-252. <a id="r252"></a>[Adjuvant Nivolumab in Resected Esophageal or Gastroesophageal Junction Cancer](<https://pubmed.ncbi.nlm.nih.gov/33789008/>). Kelly et al. N Engl J Med 2021;384:1191-1203 [doi:10.1056/NEJMoa2032125](https://doi.org/10.1056/NEJMoa2032125)（核對依據：摘要）
-253. <a id="r253"></a>[Adjuvant nivolumab after chemoradiotherapy and resection for patients with esophageal cancer: A real-world matched comparison of overall survival](<https://pubmed.ncbi.nlm.nih.gov/40985858/>). Verhoeven et al. Int J Cancer 2026;158:1292-1301 [doi:10.1002/ijc.70168](https://doi.org/10.1002/ijc.70168)（核對依據：摘要）
-254. <a id="r254"></a>[Neoadjuvant chemoradiotherapy followed by active surveillance versus standard surgery for oesophageal cancer (SANO trial): a multicentre, stepped-wedge, cluster-randomised, non-inferiority, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/40112851/>). van der Wilk et al. Lancet Oncol 2025;26:425-436 [doi:10.1016/S1470-2045(25)00027-0](https://doi.org/10.1016/S1470-2045(25)00027-0)（核對依據：摘要）
-255. <a id="r255"></a>[Long-term outcomes and exploratory analysis from a randomized phase 3 trial of radiation dose escalation in definitive chemoradiotherapy for locally advanced esophageal squamous cell carcinoma](<https://pubmed.ncbi.nlm.nih.gov/42442129/>). Cheng et al. Drug Resist Updat 2026;88:101446 [doi:10.1016/j.drup.2026.101446](https://doi.org/10.1016/j.drup.2026.101446)（核對依據：摘要）
-256. <a id="r256"></a>[Atezolizumab with or without tiragolumab in unresectable esophageal squamous-cell carcinoma following definitive concurrent chemoradiotherapy (SKYSCRAPER-07): a randomised, phase III study](<https://pubmed.ncbi.nlm.nih.gov/42628839/>). Xu et al. Ann Oncol 2026;37:1489-1501 [doi:10.1016/j.annonc.2026.07.413](https://doi.org/10.1016/j.annonc.2026.07.413)（核對依據：摘要）
-257. <a id="r257"></a>[Nivolumab plus chemotherapy or ipilimumab versus chemotherapy as first-line treatment for advanced esophageal squamous cell carcinoma: 5-year follow-up results from CheckMate 648](<https://pubmed.ncbi.nlm.nih.gov/42575473/>). Kato et al. Ann Oncol 2026;37:1502-1512 [doi:10.1016/j.annonc.2026.08.001](https://doi.org/10.1016/j.annonc.2026.08.001)（核對依據：摘要）
-258. <a id="r258"></a>[Pembrolizumab plus chemotherapy versus chemotherapy alone for first-line treatment of advanced oesophageal cancer (KEYNOTE-590): a randomised, placebo-controlled, phase 3 study](<https://pubmed.ncbi.nlm.nih.gov/34454674/>). Sun et al. Lancet 2021;398:759-771 [doi:10.1016/S0140-6736(21)01234-4](https://doi.org/10.1016/S0140-6736(21)01234-4)（核對依據：摘要）
-259. <a id="r259"></a>[Tiragolumab plus atezolizumab and chemotherapy as first-line treatment for patients with unresectable oesophageal squamous cell carcinoma (SKYSCRAPER-08): a randomised, double-blind, placebo-controlled, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/41449142/>). Hsu et al. Lancet Oncol 2026;27:103-115 [doi:10.1016/S1470-2045(25)00401-2](https://doi.org/10.1016/S1470-2045(25)00401-2)（核對依據：摘要）
-260. <a id="r260"></a>[Hybrid Minimally Invasive Esophagectomy for Esophageal Cancer](<https://pubmed.ncbi.nlm.nih.gov/30625052/>). Mariette et al. N Engl J Med 2019;380:152-162 [doi:10.1056/NEJMoa1805101](https://doi.org/10.1056/NEJMoa1805101)（核對依據：摘要）
-261. <a id="r261"></a>[Robot-assisted Minimally Invasive Thoracolaparoscopic Esophagectomy Versus Open Transthoracic Esophagectomy for Resectable Esophageal Cancer: A Randomized Controlled Trial](<https://pubmed.ncbi.nlm.nih.gov/30308612/>). van der Sluis et al. Ann Surg 2019;269:621-630 [doi:10.1097/SLA.0000000000003031](https://doi.org/10.1097/SLA.0000000000003031)（核對依據：摘要）
-262. <a id="r262"></a>[Robot-assisted versus conventional minimally invasive oesophagectomy for oesophageal squamous cell carcinoma (RAMIE): a multicentre, open-label, randomised, phase 3, non-inferiority trial](<https://pubmed.ncbi.nlm.nih.gov/41932350/>). Yang et al. Lancet Gastroenterol Hepatol 2026;11:452-462 [doi:10.1016/S2468-1253(25)00402-9](https://doi.org/10.1016/S2468-1253(25)00402-9)（核對依據：摘要）
-263. <a id="r263"></a>[Robotic vs Thoracolaparoscopic Esophagectomy for Esophageal Cancer: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42814447/>). Berlth et al. JAMA Surg 2026;161:1135-1142 [doi:10.1001/jamasurg.2026.4478](https://doi.org/10.1001/jamasurg.2026.4478)（核對依據：摘要）
-264. <a id="r264"></a>[Fluorescent imaging using indocyanine green during esophagectomy to prevent surgical morbidity: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/31080655/>). Slooter et al. J Thorac Dis 2019;11:S755-S765 [doi:10.21037/jtd.2019.01.30](https://doi.org/10.21037/jtd.2019.01.30)（核對依據：摘要）
-265. <a id="r265"></a>[A Phase III Randomized Controlled Trial of Pyloroplasty Versus No Pyloroplasty in Patients Undergoing Minimally Invasive Esophagectomy or Robot-assisted Minimally Invasive Esophagectomy](<https://pubmed.ncbi.nlm.nih.gov/41413794/>). Luketich et al. Ann Surg 2026;283:569-580 [doi:10.1097/SLA.0000000000006997](https://doi.org/10.1097/SLA.0000000000006997)（核對依據：摘要）
-266. <a id="r266"></a>[Early Oral Feeding Following McKeown Minimally Invasive Esophagectomy: An Open-label, Randomized, Controlled, Noninferiority Trial](<https://pubmed.ncbi.nlm.nih.gov/28549015/>). Sun et al. Ann Surg 2018;267:435-442 [doi:10.1097/SLA.0000000000002304](https://doi.org/10.1097/SLA.0000000000002304)（核對依據：摘要）
-267. <a id="r267"></a>[Paravertebral Versus EPidural Analgesia in Minimally Invasive Esophageal ResectioN (PEPMEN): A Randomized Controlled Multicenter Trial](<https://pubmed.ncbi.nlm.nih.gov/39360422/>). Feenstra et al. Ann Surg 2025;282:29-36 [doi:10.1097/SLA.0000000000006551](https://doi.org/10.1097/SLA.0000000000006551)（核對依據：摘要）
-268. <a id="r268"></a>[Esophageal stenting for benign and malignant disease: European Society of Gastrointestinal Endoscopy (ESGE) Guideline - Update 2021](<https://pubmed.ncbi.nlm.nih.gov/33930932/>). Spaander et al. Endoscopy 2021;53:751-762 [doi:10.1055/a-1475-0063](https://doi.org/10.1055/a-1475-0063)（核對依據：摘要）
-269. <a id="r269"></a>[Conservative versus Interventional Treatment for Spontaneous Pneumothorax](<https://pubmed.ncbi.nlm.nih.gov/31995686/>). Brown et al. N Engl J Med 2020;382:405-415 [doi:10.1056/NEJMoa1910775](https://doi.org/10.1056/NEJMoa1910775)（核對依據：摘要）
-270. <a id="r270"></a>[Intrapleural use of tissue plasminogen activator and DNase in pleural infection](<https://pubmed.ncbi.nlm.nih.gov/21830966/>). Rahman et al. N Engl J Med 2011;365:518-26 [doi:10.1056/NEJMoa1012740](https://doi.org/10.1056/NEJMoa1012740)（核對依據：摘要）
-271. <a id="r271"></a>[Saline lavage alone prolongs drainage compared with intrapleural enzyme therapy in pleural infection: the SCOPE randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/41713953/>). Porcel et al. Eur Respir J 2026;67 [doi:10.1183/13993003.01715-2025](https://doi.org/10.1183/13993003.01715-2025)（核對依據：摘要）
-272. <a id="r272"></a>[Guidelines for the treatment of empyema (The Japanese Association for Chest Surgery)](<https://pubmed.ncbi.nlm.nih.gov/39969668/>). Shiraishi et al. Gen Thorac Cardiovasc Surg 2025;73:312-327 [doi:10.1007/s11748-025-02119-0](https://doi.org/10.1007/s11748-025-02119-0)（核對依據：摘要）
-273. <a id="r273"></a>[Effect of an Indwelling Pleural Catheter vs Talc Pleurodesis on Hospitalization Days in Patients With Malignant Pleural Effusion: The AMPLE Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/29164255/>). Thomas et al. JAMA 2017;318:1903-1912 [doi:10.1001/jama.2017.17426](https://doi.org/10.1001/jama.2017.17426)（核對依據：摘要）
-274. <a id="r274"></a>[Aggressive versus symptom-guided drainage of malignant pleural effusion via indwelling pleural catheters (AMPLE-2): an open-label randomised trial](<https://pubmed.ncbi.nlm.nih.gov/30037711/>). Muruganandan et al. Lancet Respir Med 2018;6:671-680 [doi:10.1016/S2213-2600(18)30288-1](https://doi.org/10.1016/S2213-2600(18)30288-1)（核對依據：摘要）
-275. <a id="r275"></a>[Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus medical thoracoscopy with talc poudrage alone for patients with symptomatic malignant pleural effusion (TACTIC): a randomised, controlled phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/41763237/>). Dipper et al. Lancet Respir Med 2026;14:341-349 [doi:10.1016/S2213-2600(25)00409-6](https://doi.org/10.1016/S2213-2600(25)00409-6)（核對依據：摘要）
-276. <a id="r276"></a>[Extended pleurectomy decortication and chemotherapy versus chemotherapy alone for pleural mesothelioma (MARS 2): a phase 3 randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/38740044/>). Lim et al. Lancet Respir Med 2024;12:457-466 [doi:10.1016/S2213-2600(24)00119-X](https://doi.org/10.1016/S2213-2600(24)00119-X)（核對依據：摘要）
-277. <a id="r277"></a>[First-line nivolumab plus ipilimumab in unresectable malignant pleural mesothelioma (CheckMate 743): a multicentre, randomised, open-label, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/33485464/>). Baas et al. Lancet 2021;397:375-386 [doi:10.1016/S0140-6736(20)32714-8](https://doi.org/10.1016/S0140-6736(20)32714-8)（核對依據：摘要）
-278. <a id="r278"></a>[Pembrolizumab plus chemotherapy versus chemotherapy in untreated advanced pleural mesothelioma in Canada, Italy, and France: a phase 3, open-label, randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/37931632/>). Chu et al. Lancet 2023;402:2295-2306 [doi:10.1016/S0140-6736(23)01613-6](https://doi.org/10.1016/S0140-6736(23)01613-6)（核對依據：摘要）
-279. <a id="r279"></a>[Bevacizumab for newly diagnosed pleural mesothelioma in the Mesothelioma Avastin Cisplatin Pemetrexed Study (MAPS): a randomised, controlled, open-label, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/26719230/>). Zalcman et al. Lancet 2016;387:1405-1414 [doi:10.1016/S0140-6736(15)01238-6](https://doi.org/10.1016/S0140-6736(15)01238-6)（核對依據：摘要）
-280. <a id="r280"></a>[Mesothelioma: Pleural, Version 3.2026, NCCN Clinical Practice Guidelines In Oncology](<https://pubmed.ncbi.nlm.nih.gov/42607715/>). Stevenson et al. J Natl Compr Canc Netw 2026;24 [doi:10.6004/jnccn.2026.0038](https://doi.org/10.6004/jnccn.2026.0038)（核對依據：摘要）
-281. <a id="r281"></a>[Thymic epithelial tumours: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up](<https://pubmed.ncbi.nlm.nih.gov/43165941/>). Girard et al. ESMO Open 2026;11:108635 [doi:10.1016/j.esmoop.2026.108635](https://doi.org/10.1016/j.esmoop.2026.108635)（核對依據：僅書目（PubMed 無摘要））
-282. <a id="r282"></a>[Oncological Outcomes of Complete Versus Limited Thymectomy in Early Stage Thymic Epithelial Tumors: A Systematic Review and Individual Patient Data Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41938082/>). Tajè et al. JTO Clin Res Rep 2026;7:100954 [doi:10.1016/j.jtocrr.2026.100954](https://doi.org/10.1016/j.jtocrr.2026.100954)（核對依據：摘要）
-283. <a id="r283"></a>[Comparative meta-analysis of robot- and video-assisted surgery for thymoma: efficacy, learning curve, and economic burden in 7347 patients](<https://pubmed.ncbi.nlm.nih.gov/41318539/>). Shen et al. World J Surg Oncol 2025;24:14 [doi:10.1186/s12957-025-04132-2](https://doi.org/10.1186/s12957-025-04132-2)（核對依據：摘要）
-284. <a id="r284"></a>[Clinical outcome analysis for surgical fixation versus conservative treatment on rib fractures: a systematic evaluation and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/39910551/>). Zhao et al. World J Emerg Surg 2025;20:10 [doi:10.1186/s13017-025-00581-y](https://doi.org/10.1186/s13017-025-00581-y)（核對依據：摘要）
-285. <a id="r285"></a>[Noninvasive respiratory support strategies in chest trauma: A systematic review and network meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/41989256/>). Taniguchi et al. J Trauma Acute Care Surg 2026;101:340-347 [doi:10.1097/TA.0000000000004987](https://doi.org/10.1097/TA.0000000000004987)（核對依據：摘要）
-286. <a id="r286"></a>[Small versus large bore chest tube in traumatic hemothorax, hemopneumothorax, and pneumothorax: a meta-analysis of randomized controlled trials with trial sequential analysis](<https://pubmed.ncbi.nlm.nih.gov/41287089/>). Granieri et al. World J Emerg Surg 2025;20:87 [doi:10.1186/s13017-025-00655-x](https://doi.org/10.1186/s13017-025-00655-x)（核對依據：摘要）
-287. <a id="r287"></a>[Dexmedetomidine for Analgesia in Nonintubated Patients With Traumatic Rib Fractures: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/40900569/>). Nahmias et al. JAMA Surg 2025;160:1047-1056 [doi:10.1001/jamasurg.2025.3221](https://doi.org/10.1001/jamasurg.2025.3221)（核對依據：摘要）
-288. <a id="r288"></a>[European society for organ transplantation clinical practice guideline on prevention and treatment of chronic lung allograft dysfunction](<https://pubmed.ncbi.nlm.nih.gov/42827470/>). Bos et al. Transpl Int 2026;39:16959 [doi:10.3389/ti.2026.16959](https://doi.org/10.3389/ti.2026.16959)（核對依據：摘要）
-289. <a id="r289"></a>[Approach to Lung Transplantation in Pulmonary Arterial Hypertension: A Delphi Consensus on Behalf of the Transplant Task Force of the Pulmonary Vascular Research Institute](<https://pubmed.ncbi.nlm.nih.gov/40276473/>). Kolaitis et al. Pulm Circ 2025;15:e70088 [doi:10.1002/pul2.70088](https://doi.org/10.1002/pul2.70088)（核對依據：摘要）
-290. <a id="r290"></a>[Assessing and Addressing Frailty in Candidates for Lung Transplantation: An ISHLT Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/42622599/>). Anderson et al. J Heart Lung Transplant 2026;45:e221-e239 [doi:10.1016/j.healun.2026.05.033](https://doi.org/10.1016/j.healun.2026.05.033)（核對依據：摘要）
-291. <a id="r291"></a>[A randomized trial comparing lung-volume-reduction surgery with medical therapy for severe emphysema](<https://pubmed.ncbi.nlm.nih.gov/12759479/>). Fishman et al. N Engl J Med 2003;348:2059-73 [doi:10.1056/NEJMoa030287](https://doi.org/10.1056/NEJMoa030287)（核對依據：摘要）
-292. <a id="r292"></a>[Endobronchial Valves for Emphysema without Interlobar Collateral Ventilation](<https://pubmed.ncbi.nlm.nih.gov/26650153/>). Klooster et al. N Engl J Med 2015;373:2325-35 [doi:10.1056/NEJMoa1507807](https://doi.org/10.1056/NEJMoa1507807)（核對依據：摘要）
-293. <a id="r293"></a>[Effects of intraoperative higher versus lower positive end-expiratory pressure during one-lung ventilation for thoracic surgery on postoperative pulmonary complications (PROTHOR): a multicentre, international, randomised, controlled, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/41240959/>). Writing Committee et al. Lancet Respir Med 2026;14:17-28 [doi:10.1016/S2213-2600(25)00330-3](https://doi.org/10.1016/S2213-2600(25)00330-3)（核對依據：摘要）
-294. <a id="r294"></a>[Sugammadex versus neostigmine for reversal of neuromuscular blockade and postoperative pulmonary complications (SNaPP): an international, randomised, controlled, phase 4 trial](<https://pubmed.ncbi.nlm.nih.gov/42263720/>). Leslie et al. Lancet Respir Med 2026;14:761-774 [doi:10.1016/S2213-2600(26)00158-X](https://doi.org/10.1016/S2213-2600(26)00158-X)（核對依據：摘要）
-295. <a id="r295"></a>[Standardized Recommendations for the Implementation of Enhanced Recovery Protocols in Thoracic Surgery in Spain: A Delphi Consensus Study](<https://pubmed.ncbi.nlm.nih.gov/41701146/>). Martínez-Hernández et al. Eur J Cardiothorac Surg 2026;68 [doi:10.1093/ejcts/ezag083](https://doi.org/10.1093/ejcts/ezag083)（核對依據：摘要）
+128. <a id="r128"></a>[Sensitivity and Specificity of Chest CT for Detection of Esophageal Cancer](<https://pubmed.ncbi.nlm.nih.gov/42838881/>). Siddiqui et al. Acad Radiol 2026 [doi:10.1016/j.acra.2026.09.034](https://doi.org/10.1016/j.acra.2026.09.034)（核對依據：摘要）
+129. <a id="r129"></a>[MRI outperforms CT for tracheal and vascular invasion staging in esophageal cancer](<https://pubmed.ncbi.nlm.nih.gov/41137917/>). Kono et al. Eur Radiol 2026;36:2842-2850 [doi:10.1007/s00330-025-12080-4](https://doi.org/10.1007/s00330-025-12080-4)（核對依據：摘要）
+130. <a id="r130"></a>[Evaluation of MRI for initial staging of esophageal cancer: the STIRMCO study](<https://pubmed.ncbi.nlm.nih.gov/40379940/>). Levy et al. Eur Radiol 2025;35:6917-6927 [doi:10.1007/s00330-025-11549-6](https://doi.org/10.1007/s00330-025-11549-6)（核對依據：摘要）
+131. <a id="r131"></a>[Imaging of postoperative complications following Ivor-Lewis esophagectomy](<https://pubmed.ncbi.nlm.nih.gov/34654670/>). Veziant et al. Diagn Interv Imaging 2022;103:67-78 [doi:10.1016/j.diii.2021.09.003](https://doi.org/10.1016/j.diii.2021.09.003)（核對依據：摘要）
+132. <a id="r132"></a>[The clinical suspicion of a leaking intrathoracic esophagogastric anastomosis: the role of CT imaging](<https://pubmed.ncbi.nlm.nih.gov/33447407/>). Plat et al. J Thorac Dis 2020;12:7182-7192 [doi:10.21037/jtd-20-954](https://doi.org/10.21037/jtd-20-954)（核對依據：摘要）
+133. <a id="r133"></a>[Diagnostic performance of a CT-based scoring system for diagnosis of anastomotic leakage after esophagectomy: comparison with subjective CT assessment](<https://pubmed.ncbi.nlm.nih.gov/28357496/>). Goense et al. Eur Radiol 2017;27:4426-4434 [doi:10.1007/s00330-017-4802-3](https://doi.org/10.1007/s00330-017-4802-3)（核對依據：摘要）
+134. <a id="r134"></a>[Half of Anastomotic Leaks After Esophagectomy Are Undetected on Initial Postoperative Esophagram](<https://pubmed.ncbi.nlm.nih.gov/35618049/>). Elliott et al. Ann Thorac Surg 2023;115:719-724 [doi:10.1016/j.athoracsur.2022.04.053](https://doi.org/10.1016/j.athoracsur.2022.04.053)（核對依據：摘要）
+135. <a id="r135"></a>[Diagnostic Accuracy of Imaging Findings in Pleural Empyema: Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/35049844/>). Zettinig et al. J Imaging 2021;8: [doi:10.3390/jimaging8010003](https://doi.org/10.3390/jimaging8010003)（核對依據：全文）
+136. <a id="r136"></a>[Diagnostic Imaging and workup of Malignant Pleural Mesothelioma](<https://pubmed.ncbi.nlm.nih.gov/28845826/>). Cardinale et al. Acta Biomed 2017;88:134-142 [doi:10.23750/abm.v88i2.5558](https://doi.org/10.23750/abm.v88i2.5558)（核對依據：全文）
+137. <a id="r137"></a>[Watch Out for the Early Killers: Imaging Diagnosis of Thoracic Trauma](<https://pubmed.ncbi.nlm.nih.gov/37500576/>). Wong et al. Korean J Radiol 2023;24:752-760 [doi:10.3348/kjr.2022.1021](https://doi.org/10.3348/kjr.2022.1021)（核對依據：全文）
+138. <a id="r138"></a>[Blunt diaphragmatic lesions: Imaging findings and pitfalls](<https://pubmed.ncbi.nlm.nih.gov/27843541/>). Bonatti et al. World J Radiol 2016;8:819-828 [doi:10.4329/wjr.v8.i10.819](https://doi.org/10.4329/wjr.v8.i10.819)（核對依據：全文）
+139. <a id="r139"></a>[Imaging features of intrathoracic complications of lung transplantation: What the radiologists need to know](<https://pubmed.ncbi.nlm.nih.gov/29354209/>). Chia et al. World J Radiol 2017;9:438-447 [doi:10.4329/wjr.v9.i12.438](https://doi.org/10.4329/wjr.v9.i12.438)（核對依據：全文）
+140. <a id="r140"></a>[Cryobiopsy versus conventional bronchoscopic sampling for peripheral pulmonary lesions (Cryo-RCT): an open-label, parallel-group, randomised trial](<https://pubmed.ncbi.nlm.nih.gov/42526470/>). Matsumoto et al. Lancet Respir Med 2026;14:883-893 [doi:10.1016/S2213-2600(26)00191-8](https://doi.org/10.1016/S2213-2600(26)00191-8)（核對依據：摘要）
+141. <a id="r141"></a>[Complication rates of CT-guided transthoracic lung biopsy: meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/27108299/>). Heerink et al. Eur Radiol 2017;27:138-148 [doi:10.1007/s00330-016-4357-8](https://doi.org/10.1007/s00330-016-4357-8)（核對依據：全文）
+142. <a id="r142"></a>[Pneumothorax rates in CT-Guided lung biopsies: a comprehensive systematic review and meta-analysis of risk factors](<https://pubmed.ncbi.nlm.nih.gov/31860329/>). Huo et al. Br J Radiol 2020;93:20190866 [doi:10.1259/bjr.20190866](https://doi.org/10.1259/bjr.20190866)（核對依據：摘要）
+143. <a id="r143"></a>[Post-Biopsy Manoeuvres to Reduce Pneumothorax Incidence in CT-Guided Transthoracic Lung Biopsies: A Systematic Review and Meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/30863965/>). Huo et al. Cardiovasc Intervent Radiol 2019;42:1062-1072 [doi:10.1007/s00270-019-02196-8](https://doi.org/10.1007/s00270-019-02196-8)（核對依據：摘要）
+144. <a id="r144"></a>[Tract Embolization versus No Embolization after CT-Guided Lung Biopsy: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/42142830/>). Araruna Giancristoforo et al. J Vasc Interv Radiol 2026;37:108853 [doi:10.1016/j.jvir.2026.108853](https://doi.org/10.1016/j.jvir.2026.108853)（核對依據：摘要）
+145. <a id="r145"></a>[Tissue Adequacy and Safety of Percutaneous Transthoracic Needle Biopsy for Molecular Analysis in Non-Small Cell Lung Cancer: A Systematic Review and Meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/34564960/>). Nam et al. Korean J Radiol 2021;22:2082-2093 [doi:10.3348/kjr.2021.0244](https://doi.org/10.3348/kjr.2021.0244)（核對依據：摘要）
+146. <a id="r146"></a>[Effectiveness and safety of cryoablation therapy for early-stage lung cancer patients: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42306754/>). Zhang et al. J Thorac Dis 2026;18:476 [doi:10.21037/jtd-2026-1-0304](https://doi.org/10.21037/jtd-2026-1-0304)（核對依據：摘要）
+147. <a id="r147"></a>[Bronchial artery embolization](<https://pubmed.ncbi.nlm.nih.gov/19853230/>). Kalva Tech Vasc Interv Radiol 2009;12:130-8 [doi:10.1053/j.tvir.2009.08.006](https://doi.org/10.1053/j.tvir.2009.08.006)（核對依據：摘要）
+148. <a id="r148"></a>[New insights on Bronchial Artery Embolization (BAE) for hemoptysis: a systematic review](<https://pubmed.ncbi.nlm.nih.gov/41286932/>). Ravetta et al. BMC Pulm Med 2025;25:541 [doi:10.1186/s12890-025-04000-5](https://doi.org/10.1186/s12890-025-04000-5)（核對依據：摘要）
+149. <a id="r149"></a>[Bronchial artery embolization in hemoptysis: a systematic review](<https://pubmed.ncbi.nlm.nih.gov/28703105/>). Panda et al. Diagn Interv Radiol 2017;23:307-317 [doi:10.5152/dir.2017.16454](https://doi.org/10.5152/dir.2017.16454)（核對依據：摘要）
+150. <a id="r150"></a>[ACR Lung-RADS v2022: Assessment Categories and Management Recommendations](<https://pubmed.ncbi.nlm.nih.gov/37820837/>). Christensen et al. J Am Coll Radiol 2024;21:473-488 [doi:10.1016/j.jacr.2023.09.009](https://doi.org/10.1016/j.jacr.2023.09.009)（核對依據：摘要）
+151. <a id="r151"></a>[Algorithmic Approach to the Diagnosis of Organizing Pneumonia: A Correlation of Clinical, Radiologic, and Pathologic Features](<https://pubmed.ncbi.nlm.nih.gov/35038455/>). Cherian et al. Chest 2022;162:156-178 [doi:10.1016/j.chest.2021.12.659](https://doi.org/10.1016/j.chest.2021.12.659)（核對依據：摘要）
+152. <a id="r152"></a>[Pearls and pitfalls in imaging of blunt traumatic thoracic aortic injury: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/29644869/>). Patel et al. Br J Radiol 2018;91:20180130 [doi:10.1259/bjr.20180130](https://doi.org/10.1259/bjr.20180130)（核對依據：摘要）
+153. <a id="r153"></a>[Idiopathic Interstitial Pneumonias and COVID-19 Pneumonia: Review of the Main Radiological Features and Differential Diagnosis](<https://pubmed.ncbi.nlm.nih.gov/34564297/>). Guarnera et al. Tomography 2021;7:397-411 [doi:10.3390/tomography7030035](https://doi.org/10.3390/tomography7030035)（核對依據：全文）
+154. <a id="r154"></a>[GINA Strategy 2021: executive summary and rationale for key changes（僅讀到搜尋摘錄）](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8719459>). PMC8719459（核對依據：網頁）
+155. <a id="r155"></a>[Summary of key changes in the GINA 2026 Strategy Report (table)（僅讀到搜尋摘錄）](<https://publications.ersnet.org/ers-lookup/tab-link/TB1/735492>). European Respiratory Society publications（核對依據：網頁）
+156. <a id="r156"></a>[As-Needed Budesonide-Formoterol versus Maintenance Budesonide in Mild Asthma](<https://pubmed.ncbi.nlm.nih.gov/29768147/>). Bateman et al. N Engl J Med 2018;378:1877-1887 [doi:10.1056/NEJMoa1715275](https://doi.org/10.1056/NEJMoa1715275)（核對依據：摘要）
+157. <a id="r157"></a>[Albuterol-Budesonide Fixed-Dose Combination Rescue Inhaler for Asthma](<https://pubmed.ncbi.nlm.nih.gov/35569035/>). Papi et al. N Engl J Med 2022;386:2071-2083 [doi:10.1056/NEJMoa2203163](https://doi.org/10.1056/NEJMoa2203163)（核對依據：摘要）
+158. <a id="r158"></a>[As-Needed Albuterol-Budesonide in Mild Asthma](<https://pubmed.ncbi.nlm.nih.gov/40388330/>). LaForce et al. N Engl J Med 2025;393:113-124 [doi:10.1056/NEJMoa2504544](https://doi.org/10.1056/NEJMoa2504544)（核對依據：摘要）
+159. <a id="r159"></a>[Budesonide-formoterol versus salbutamol as reliever therapy in children with mild asthma (CARE): a 52-week, open-label, multicentre, superiority, randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/41033330/>). Hatter et al. Lancet 2025;406:1473-1483 [doi:10.1016/S0140-6736(25)00861-X](https://doi.org/10.1016/S0140-6736(25)00861-X)（核對依據：摘要）
+160. <a id="r160"></a>[Biologic Management in Severe Asthma for Adults: An American College of Chest Physicians Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/41005695/>). Oberle et al. Chest 2026;169:336-348 [doi:10.1016/j.chest.2025.08.042](https://doi.org/10.1016/j.chest.2025.08.042)（核對依據：摘要）
+161. <a id="r161"></a>[Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma](<https://pubmed.ncbi.nlm.nih.gov/33979488/>). Menzies-Gow et al. N Engl J Med 2021;384:1800-1809 [doi:10.1056/NEJMoa2034975](https://doi.org/10.1056/NEJMoa2034975)（核對依據：摘要）
+162. <a id="r162"></a>[Twice-Yearly Depemokimab in Severe Asthma with an Eosinophilic Phenotype](<https://pubmed.ncbi.nlm.nih.gov/39248309/>). Jackson et al. N Engl J Med 2024;391:2337-2349 [doi:10.1056/NEJMoa2406673](https://doi.org/10.1056/NEJMoa2406673)（核對依據：摘要）
+163. <a id="r163"></a>[Efficacy and safety of tezepelumab versus placebo in reducing oral corticosteroid use in adults with severe, oral corticosteroid-dependent asthma (SUNRISE): a multicentre, placebo-controlled, double-blind, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/42150582/>). Wechsler et al. Lancet Respir Med 2026;14:481-492 [doi:10.1016/S2213-2600(26)00076-7](https://doi.org/10.1016/S2213-2600(26)00076-7)（核對依據：摘要）
+164. <a id="r164"></a>[GOLD Science Committee recommendations for the use of pre- and post-bronchodilator spirometry for the diagnosis of COPD](<https://pubmed.ncbi.nlm.nih.gov/39638416/>). Singh et al. Eur Respir J 2025;65 [doi:10.1183/13993003.01603-2024](https://doi.org/10.1183/13993003.01603-2024)（核對依據：全文）
+165. <a id="r165"></a>[2027 GOLD COPD report](<https://pubmed.ncbi.nlm.nih.gov/43063959/>). Venkatesan. Lancet Respir Med 2026 [doi:10.1016/S2213-2600(26)00368-1](https://doi.org/10.1016/S2213-2600(26)00368-1)（核對依據：僅書目（PubMed 無摘要））
+166. <a id="r166"></a>[Triple Inhaled Therapy at Two Glucocorticoid Doses in Moderate-to-Very-Severe COPD](<https://pubmed.ncbi.nlm.nih.gov/32579807/>). Rabe et al. N Engl J Med 2020;383:35-48 [doi:10.1056/NEJMoa1916046](https://doi.org/10.1056/NEJMoa1916046)（核對依據：摘要）
+167. <a id="r167"></a>[Dupilumab for COPD with Type 2 Inflammation Indicated by Eosinophil Counts](<https://pubmed.ncbi.nlm.nih.gov/37272521/>). Bhatt et al. N Engl J Med 2023;389:205-214 [doi:10.1056/NEJMoa2303951](https://doi.org/10.1056/NEJMoa2303951)（核對依據：摘要）
+168. <a id="r168"></a>[Dupilumab for COPD with Blood Eosinophil Evidence of Type 2 Inflammation](<https://pubmed.ncbi.nlm.nih.gov/38767614/>). Bhatt et al. N Engl J Med 2024;390:2274-2283 [doi:10.1056/NEJMoa2401304](https://doi.org/10.1056/NEJMoa2401304)（核對依據：摘要）
+169. <a id="r169"></a>[Mepolizumab to Prevent Exacerbations of COPD with an Eosinophilic Phenotype](<https://pubmed.ncbi.nlm.nih.gov/40305712/>). Sciurba et al. N Engl J Med 2025;392:1710-1720 [doi:10.1056/NEJMoa2413181](https://doi.org/10.1056/NEJMoa2413181)（核對依據：摘要）
+170. <a id="r170"></a>[Effect of Home Noninvasive Ventilation With Oxygen Therapy vs Oxygen Therapy Alone on Hospital Readmission or Death After an Acute COPD Exacerbation: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/28528348/>). Murphy et al. JAMA 2017;317:2177-2186 [doi:10.1001/jama.2017.4451](https://doi.org/10.1001/jama.2017.4451)（核對依據：摘要）
+171. <a id="r171"></a>[The JRS guideline for the management of chronic obstructive pulmonary disease 7th edition 2026](<https://pubmed.ncbi.nlm.nih.gov/42447589/>). Sugiura et al. Respir Investig 2026;64:101482 [doi:10.1016/j.resinv.2026.101482](https://doi.org/10.1016/j.resinv.2026.101482)（核對依據：摘要）
+172. <a id="r172"></a>[Efficacy and safety of nintedanib in idiopathic pulmonary fibrosis](<https://pubmed.ncbi.nlm.nih.gov/24836310/>). Richeldi et al. N Engl J Med 2014;370:2071-82 [doi:10.1056/NEJMoa1402584](https://doi.org/10.1056/NEJMoa1402584)（核對依據：摘要）
+173. <a id="r173"></a>[Nintedanib in Progressive Fibrosing Interstitial Lung Diseases](<https://pubmed.ncbi.nlm.nih.gov/31566307/>). Flaherty et al. N Engl J Med 2019;381:1718-1727 [doi:10.1056/NEJMoa1908681](https://doi.org/10.1056/NEJMoa1908681)（核對依據：摘要）
+174. <a id="r174"></a>[Nerandomilast in Patients with Idiopathic Pulmonary Fibrosis](<https://pubmed.ncbi.nlm.nih.gov/40387033/>). Richeldi et al. N Engl J Med 2025;392:2193-2202 [doi:10.1056/NEJMoa2414108](https://doi.org/10.1056/NEJMoa2414108)（核對依據：摘要）
+175. <a id="r175"></a>[Nerandomilast in Patients with Progressive Pulmonary Fibrosis](<https://pubmed.ncbi.nlm.nih.gov/40388329/>). Maher et al. N Engl J Med 2025;392:2203-2214 [doi:10.1056/NEJMoa2503643](https://doi.org/10.1056/NEJMoa2503643)（核對依據：摘要）
+176. <a id="r176"></a>[Inhaled Treprostinil for Idiopathic Pulmonary Fibrosis](<https://pubmed.ncbi.nlm.nih.gov/41812190/>). Nathan et al. N Engl J Med 2026;395:127-137 [doi:10.1056/NEJMoa2512911](https://doi.org/10.1056/NEJMoa2512911)（核對依據：摘要）
+177. <a id="r177"></a>[Phase 3 Trials of Inhaled Treprostinil for Idiopathic Pulmonary Fibrosis](<https://pubmed.ncbi.nlm.nih.gov/42149993/>). Nathan et al. N Engl J Med 2026;395:115-126 [doi:10.1056/NEJMoa2501488](https://doi.org/10.1056/NEJMoa2501488)（核對依據：摘要）
+178. <a id="r178"></a>[A phase 3 trial of pirfenidone in patients with idiopathic pulmonary fibrosis](<https://pubmed.ncbi.nlm.nih.gov/24836312/>). King et al. N Engl J Med 2014;370:2083-92 [doi:10.1056/NEJMoa1402582](https://doi.org/10.1056/NEJMoa1402582)（核對依據：摘要）
+179. <a id="r179"></a>[ERS/EULAR clinical practice guidelines for connective tissue disease-associated interstitial lung disease](<https://pubmed.ncbi.nlm.nih.gov/40907995/>). Antoniou et al. Eur Respir J 2026;67 [doi:10.1183/13993003.02533-2024](https://doi.org/10.1183/13993003.02533-2024)（核對依據：全文）
+180. <a id="r180"></a>[First-Line Treatment of Pulmonary Sarcoidosis with Prednisone or Methotrexate](<https://pubmed.ncbi.nlm.nih.gov/40387020/>). Kahlmann et al. N Engl J Med 2025;393:231-242 [doi:10.1056/NEJMoa2501443](https://doi.org/10.1056/NEJMoa2501443)（核對依據：摘要）
+181. <a id="r181"></a>[Ambulatory oxygen for treatment of exertional hypoxaemia in pulmonary fibrosis (PFOX): a multicentre, randomised, sham-controlled trial](<https://pubmed.ncbi.nlm.nih.gov/41765033/>). Holland et al. Lancet Respir Med 2026;14:317-326 [doi:10.1016/S2213-2600(26)00005-6](https://doi.org/10.1016/S2213-2600(26)00005-6)（核對依據：摘要）
+182. <a id="r182"></a>[ERS clinical practice guidelines for the management of patients with idiopathic pulmonary fibrosis and lung cancer](<https://pubmed.ncbi.nlm.nih.gov/43057869/>). Tzouvelekis et al. Eur Respir J 2026 [doi:10.1183/13993003.01271-2026](https://doi.org/10.1183/13993003.01271-2026)（核對依據：摘要）
+183. <a id="r183"></a>[Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/40679934/>). Jones et al. Am J Respir Crit Care Med 2026;212:24-44 [doi:10.1164/rccm.202507-1692ST](https://doi.org/10.1164/rccm.202507-1692ST)（核對依據：摘要）
+184. <a id="r184"></a>[Hydrocortisone in Severe Community-Acquired Pneumonia](<https://pubmed.ncbi.nlm.nih.gov/36942789/>). Dequin et al. N Engl J Med 2023;388:1931-1941 [doi:10.1056/NEJMoa2215145](https://doi.org/10.1056/NEJMoa2215145)（核對依據：摘要）
+185. <a id="r185"></a>[A Pragmatic Trial of Glucocorticoids for Community-Acquired Pneumonia](<https://pubmed.ncbi.nlm.nih.gov/41159889/>). Lucinde et al. N Engl J Med 2025;393:2187-2197 [doi:10.1056/NEJMoa2507100](https://doi.org/10.1056/NEJMoa2507100)（核對依據：摘要）
+186. <a id="r186"></a>[Management of Adult Bronchiectasis: An American College of Chest Physicians Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/42480819/>). Thomson et al. Chest 2026;170:1060-1073 [doi:10.1016/j.chest.2026.06.057](https://doi.org/10.1016/j.chest.2026.06.057)（核對依據：全文）
+187. <a id="r187"></a>[Phase 3 Trial of the DPP-1 Inhibitor Brensocatib in Bronchiectasis](<https://pubmed.ncbi.nlm.nih.gov/40267423/>). Chalmers et al. N Engl J Med 2025;392:1569-1581 [doi:10.1056/NEJMoa2411664](https://doi.org/10.1056/NEJMoa2411664)（核對依據：摘要）
+188. <a id="r188"></a>[Hypertonic Saline or Carbocisteine in Bronchiectasis](<https://pubmed.ncbi.nlm.nih.gov/41020514/>). Bradley et al. N Engl J Med 2025;393:1565-1577 [doi:10.1056/NEJMoa2510095](https://doi.org/10.1056/NEJMoa2510095)（核對依據：摘要）
+189. <a id="r189"></a>[Bedaquiline-Pretomanid-Linezolid Regimens for Drug-Resistant Tuberculosis](<https://pubmed.ncbi.nlm.nih.gov/36053506/>). Conradie et al. N Engl J Med 2022;387:810-823 [doi:10.1056/NEJMoa2119430](https://doi.org/10.1056/NEJMoa2119430)（核對依據：摘要）
+190. <a id="r190"></a>[A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis](<https://pubmed.ncbi.nlm.nih.gov/42341301/>). Conradie et al. N Engl J Med 2026;394:2429-2439 [doi:10.1056/NEJMoa2503687](https://doi.org/10.1056/NEJMoa2503687)（核對依據：摘要）
+191. <a id="r191"></a>[Bedaquiline, delamanid, linezolid, and clofazimine for rifampicin-resistant and fluoroquinolone-resistant tuberculosis (endTB-Q): an open-label, multicentre, stratified, non-inferiority, randomised, controlled, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/40683298/>). Guglielmetti et al. Lancet Respir Med 2025;13:809-820 [doi:10.1016/S2213-2600(25)00194-8](https://doi.org/10.1016/S2213-2600(25)00194-8)（核對依據：摘要）
+192. <a id="r192"></a>[Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline](<https://pubmed.ncbi.nlm.nih.gov/32636299/>). Daley et al. Eur Respir J 2020;56 [doi:10.1183/13993003.00535-2020](https://doi.org/10.1183/13993003.00535-2020)（核對依據：全文）
+193. <a id="r193"></a>[Amikacin Liposome Inhalation Suspension for Treatment-Refractory Lung Disease Caused by Mycobacterium avium Complex (CONVERT). A Prospective, Open-Label, Randomized Study](<https://pubmed.ncbi.nlm.nih.gov/30216086/>). Griffith et al. Am J Respir Crit Care Med 2018;198:1559-1569 [doi:10.1164/rccm.201807-1318OC](https://doi.org/10.1164/rccm.201807-1318OC)（核對依據：摘要）
+194. <a id="r194"></a>[2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](<https://pubmed.ncbi.nlm.nih.gov/41712677/>). Writing Committee Members et al. Circulation 2026;153:e977-e1051 [doi:10.1161/CIR.0000000000001415](https://doi.org/10.1161/CIR.0000000000001415)（核對依據：摘要）
+195. <a id="r195"></a>[Fibrinolysis for patients with intermediate-risk pulmonary embolism](<https://pubmed.ncbi.nlm.nih.gov/24716681/>). Meyer et al. N Engl J Med 2014;370:1402-11 [doi:10.1056/NEJMoa1302097](https://doi.org/10.1056/NEJMoa1302097)（核對依據：摘要）
+196. <a id="r196"></a>[Large-Bore Mechanical Thrombectomy Versus Catheter-Directed Thrombolysis in the Management of Intermediate-Risk Pulmonary Embolism: Primary Results of the PEERLESS Randomized Controlled Trial](<https://pubmed.ncbi.nlm.nih.gov/39470698/>). Jaber et al. Circulation 2025;151:260-273 [doi:10.1161/CIRCULATIONAHA.124.072364](https://doi.org/10.1161/CIRCULATIONAHA.124.072364)（核對依據：摘要）
+197. <a id="r197"></a>[Evidence-based risk stratification of patients with acute pulmonary embolism: communication from the ISTH SSC Subcommittee on Predictive and Diagnostic Variables in Thrombotic Disease](<https://pubmed.ncbi.nlm.nih.gov/41354154/>). Talerico et al. J Thromb Haemost 2026;24:1181-1189 [doi:10.1016/j.jtha.2025.10.036](https://doi.org/10.1016/j.jtha.2025.10.036)（核對依據：摘要）
+198. <a id="r198"></a>[Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study](<https://pubmed.ncbi.nlm.nih.gov/28549662/>). van der Hulle et al. Lancet 2017;390:289-297 [doi:10.1016/S0140-6736(17)30885-1](https://doi.org/10.1016/S0140-6736(17)30885-1)（核對依據：摘要）
+199. <a id="r199"></a>[YEARS Algorithm for Diagnosis of Suspected Pulmonary Embolism in Patients With Cancer: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42437322/>). Akerboom et al. JAMA 2026;336:655-663 [doi:10.1001/jama.2026.10676](https://doi.org/10.1001/jama.2026.10676)（核對依據：摘要）
+200. <a id="r200"></a>[Phase 3 Trial of Sotatercept for Treatment of Pulmonary Arterial Hypertension](<https://pubmed.ncbi.nlm.nih.gov/36877098/>). Hoeper et al. N Engl J Med 2023;388:1478-1490 [doi:10.1056/NEJMoa2213558](https://doi.org/10.1056/NEJMoa2213558)（核對依據：摘要）
+201. <a id="r201"></a>[Sotatercept in Patients with Pulmonary Arterial Hypertension at High Risk for Death](<https://pubmed.ncbi.nlm.nih.gov/40167274/>). Humbert et al. N Engl J Med 2025;392:1987-2000 [doi:10.1056/NEJMoa2415160](https://doi.org/10.1056/NEJMoa2415160)（核對依據：摘要）
+202. <a id="r202"></a>[Sotatercept for Pulmonary Arterial Hypertension within the First Year after Diagnosis](<https://pubmed.ncbi.nlm.nih.gov/41025556/>). McLaughlin et al. N Engl J Med 2025;393:1599-1611 [doi:10.1056/NEJMoa2508170](https://doi.org/10.1056/NEJMoa2508170)（核對依據：摘要）
+203. <a id="r203"></a>[Osimertinib with or without Chemotherapy in EGFR-Mutated Advanced NSCLC](<https://pubmed.ncbi.nlm.nih.gov/37937763/>). Planchard et al. N Engl J Med 2023;389:1935-1948 [doi:10.1056/NEJMoa2306434](https://doi.org/10.1056/NEJMoa2306434)（核對依據：摘要）
+204. <a id="r204"></a>[Overall Survival with Amivantamab-Lazertinib in EGFR-Mutated Advanced NSCLC](<https://pubmed.ncbi.nlm.nih.gov/40923797/>). Yang et al. N Engl J Med 2025;393:1681-1693 [doi:10.1056/NEJMoa2503001](https://doi.org/10.1056/NEJMoa2503001)（核對依據：摘要）
+205. <a id="r205"></a>[Osimertinib With or Without Chemotherapy in Advanced Non-Small Cell Lung Cancer With EGFR and Concurrent TP53 Mutations: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42574006/>). Zhou et al. JAMA 2026;336:838-847 [doi:10.1001/jama.2026.10599](https://doi.org/10.1001/jama.2026.10599)（核對依據：摘要）
+206. <a id="r206"></a>[Osimertinib after Chemoradiotherapy in Stage III EGFR-Mutated NSCLC](<https://pubmed.ncbi.nlm.nih.gov/38828946/>). Lu et al. N Engl J Med 2024;391:585-597 [doi:10.1056/NEJMoa2402614](https://doi.org/10.1056/NEJMoa2402614)（核對依據：摘要）
+207. <a id="r207"></a>[Bispecific Antibody Ivonescimab Added to Chemotherapy in EGFR-Variant Non-Small Cell Lung Cancer: The HARMONi-A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42307937/>). HARMONi-A Study Investigators et al. JAMA 2026;336:306-314 [doi:10.1001/jama.2026.7745](https://doi.org/10.1001/jama.2026.7745)（核對依據：摘要）
+208. <a id="r208"></a>[2025 Taiwan guidelines on the drug therapy of lung cancer: Advanced non-squamous cell carcinoma with actionable oncogenic drivers](<https://pubmed.ncbi.nlm.nih.gov/41708470/>). Wu et al. J Formos Med Assoc 2027;126:34-43 [doi:10.1016/j.jfma.2026.02.009](https://doi.org/10.1016/j.jfma.2026.02.009)（核對依據：摘要）
+209. <a id="r209"></a>[Pembrolizumab plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/29658856/>). Gandhi et al. N Engl J Med 2018;378:2078-2092 [doi:10.1056/NEJMoa1801005](https://doi.org/10.1056/NEJMoa1801005)（核對依據：摘要）
+210. <a id="r210"></a>[Ivonescimab versus pembrolizumab for PD-L1-positive non-small cell lung cancer (HARMONi-2): a randomised, double-blind, phase 3 study in China](<https://pubmed.ncbi.nlm.nih.gov/40057343/>). Xiong et al. Lancet 2025;405:839-849 [doi:10.1016/S0140-6736(24)02722-3](https://doi.org/10.1016/S0140-6736(24)02722-3)（核對依據：摘要）
+211. <a id="r211"></a>[Ivonescimab plus chemotherapy versus tislelizumab plus chemotherapy in advanced squamous non-small-cell lung cancer (HARMONi-6): interim overall survival analysis of a randomised, double-blind, phase 3 trial in China](<https://pubmed.ncbi.nlm.nih.gov/42218899/>). Lu et al. Lancet 2026;407:2620-2629 [doi:10.1016/S0140-6736(26)00966-9](https://doi.org/10.1016/S0140-6736(26)00966-9)（核對依據：摘要）
+212. <a id="r212"></a>[Durvalumab after Chemoradiotherapy in Stage III Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/28885881/>). Antonia et al. N Engl J Med 2017;377:1919-1929 [doi:10.1056/NEJMoa1709937](https://doi.org/10.1056/NEJMoa1709937)（核對依據：摘要）
+213. <a id="r213"></a>[Therapy for Stage IV Non-Small Cell Lung Cancer With Driver Alterations: ASCO Living Guideline, Version 2026.3.4](<https://pubmed.ncbi.nlm.nih.gov/42956324/>). Reuss et al. J Clin Oncol 2026 [doi:10.1200/JCO-26-02597](https://doi.org/10.1200/JCO-26-02597)（核對依據：摘要）
+214. <a id="r214"></a>[Therapy for Stage IV Non-Small Cell Lung Cancer Without Driver Alterations: ASCO Living Guideline, 2026.3.0](<https://pubmed.ncbi.nlm.nih.gov/41632927/>). Reuss et al. J Clin Oncol 2026;44:e56-e88 [doi:10.1200/JCO-25-02825](https://doi.org/10.1200/JCO-25-02825)（核對依據：摘要）
+215. <a id="r215"></a>[Durvalumab after Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/39268857/>). Cheng et al. N Engl J Med 2024;391:1313-1327 [doi:10.1056/NEJMoa2404873](https://doi.org/10.1056/NEJMoa2404873)（核對依據：摘要）
+216. <a id="r216"></a>[Efficacy and safety of first-line maintenance therapy with lurbinectedin plus atezolizumab in extensive-stage small-cell lung cancer (IMforte): a randomised, multicentre, open-label, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/40473449/>). Paz-Ares et al. Lancet 2025;405:2129-2143 [doi:10.1016/S0140-6736(25)01011-6](https://doi.org/10.1016/S0140-6736(25)01011-6)（核對依據：摘要）
+217. <a id="r217"></a>[Tarlatamab in Small-Cell Lung Cancer after Platinum-Based Chemotherapy](<https://pubmed.ncbi.nlm.nih.gov/40454646/>). Mountzios et al. N Engl J Med 2025;393:349-361 [doi:10.1056/NEJMoa2502099](https://doi.org/10.1056/NEJMoa2502099)（核對依據：摘要）
+218. <a id="r218"></a>[High-Flow or Standard Oxygen in Acute Hypoxemic Respiratory Failure](<https://pubmed.ncbi.nlm.nih.gov/41841715/>). Frat et al. N Engl J Med 2026;394:2095-2106 [doi:10.1056/NEJMoa2516087](https://doi.org/10.1056/NEJMoa2516087)（核對依據：摘要）
+219. <a id="r219"></a>[High-Flow Nasal Oxygen vs Noninvasive Ventilation in Patients With Acute Respiratory Failure: The RENOVATE Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/39657981/>). RENOVATE Investigators and the BRICNet Authors et al. JAMA 2025;333:875-890 [doi:10.1001/jama.2024.26244](https://doi.org/10.1001/jama.2024.26244)（核對依據：摘要）
+220. <a id="r220"></a>[Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome](<https://pubmed.ncbi.nlm.nih.gov/10793162/>). Acute Respiratory Distress Syndrome Network et al. N Engl J Med 2000;342:1301-8 [doi:10.1056/NEJM200005043421801](https://doi.org/10.1056/NEJM200005043421801)（核對依據：摘要）
+221. <a id="r221"></a>[Driving pressure and survival in the acute respiratory distress syndrome](<https://pubmed.ncbi.nlm.nih.gov/25693014/>). Amato et al. N Engl J Med 2015;372:747-55 [doi:10.1056/NEJMsa1410639](https://doi.org/10.1056/NEJMsa1410639)（核對依據：摘要）
+222. <a id="r222"></a>[Society of Critical Care Medicine Guidelines for the Administration of Neuromuscular Blockade in Adults With Acute Respiratory Distress Syndrome](<https://pubmed.ncbi.nlm.nih.gov/41773929/>). Erstad et al. Crit Care Med 2026;54:634-643 [doi:10.1097/CCM.0000000000007002](https://doi.org/10.1097/CCM.0000000000007002)（核對依據：摘要）
+223. <a id="r223"></a>[Early Neuromuscular Blockade in the Acute Respiratory Distress Syndrome](<https://pubmed.ncbi.nlm.nih.gov/31112383/>). National Heart, Lung, and Blood Institute PETAL Clinical Trials Network et al. N Engl J Med 2019;380:1997-2008 [doi:10.1056/NEJMoa1901686](https://doi.org/10.1056/NEJMoa1901686)（核對依據：摘要）
+224. <a id="r224"></a>[Inhaled Sedation in Acute Respiratory Distress Syndrome: The SESAR Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/40098564/>). Jabaudon et al. JAMA 2025;333:1608-1617 [doi:10.1001/jama.2025.3169](https://doi.org/10.1001/jama.2025.3169)（核對依據：摘要）
+225. <a id="r225"></a>[Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42872958/>). Jerath et al. JAMA 2026;336:2144-2153 [doi:10.1001/jama.2026.18471](https://doi.org/10.1001/jama.2026.18471)（核對依據：摘要）
+226. <a id="r226"></a>[ERS/ESRS clinical practice guideline for continuous positive airway pressure for the treatment of adult obstructive sleep apnoea](<https://pubmed.ncbi.nlm.nih.gov/42860272/>). Testelmans et al. Eur Respir J 2026;68 [doi:10.1183/13993003.01186-2026](https://doi.org/10.1183/13993003.01186-2026)（核對依據：摘要）
+227. <a id="r227"></a>[CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea](<https://pubmed.ncbi.nlm.nih.gov/27571048/>). McEvoy et al. N Engl J Med 2016;375:919-31 [doi:10.1056/NEJMoa1606599](https://doi.org/10.1056/NEJMoa1606599)（核對依據：摘要）
+228. <a id="r228"></a>[Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity](<https://pubmed.ncbi.nlm.nih.gov/38912654/>). Malhotra et al. N Engl J Med 2024;391:1193-1205 [doi:10.1056/NEJMoa2404881](https://doi.org/10.1056/NEJMoa2404881)（核對依據：摘要）
+229. <a id="r229"></a>[Orforglipron for Obstructive Sleep Apnea: Results From 2 Randomized Clinical Trials (ATTAIN-OSA)](<https://pubmed.ncbi.nlm.nih.gov/43002161/>). Malhotra et al. JAMA 2026 [doi:10.1001/jama.2026.24080](https://doi.org/10.1001/jama.2026.24080)（核對依據：摘要）
+230. <a id="r230"></a>[Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea](<https://pubmed.ncbi.nlm.nih.gov/42904878/>). Grunstein et al. N Engl J Med 2026 [doi:10.1056/NEJMoa2611477](https://doi.org/10.1056/NEJMoa2611477)（核對依據：摘要）
+231. <a id="r231"></a>[Segmentectomy for ground-glass-dominant lung cancer with a tumour diameter of 3 cm or less including ground-glass opacity (JCOG1211): a multicentre, single-arm, confirmatory, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/36893780/>). Aokage et al. Lancet Respir Med 2023;11:540-549 [doi:10.1016/S2213-2600(23)00041-3](https://doi.org/10.1016/S2213-2600(23)00041-3)（核對依據：摘要）
+232. <a id="r232"></a>[The Society of Thoracic Surgeons Expert Consensus Document (2026) on Addressing Definition and Practices of Sublobar Resection in Non-Small Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/42320552/>). Khullar et al. Ann Thorac Surg 2026;122:531-548 [doi:10.1016/j.athoracsur.2026.06.015](https://doi.org/10.1016/j.athoracsur.2026.06.015)（核對依據：摘要）
+233. <a id="r233"></a>[Management of Patients With Early-Stage Non-Small Cell Lung Cancer: An American College of Chest Physicians Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/40562304/>). Howington et al. Chest 2025;168:810-827 [doi:10.1016/j.chest.2025.06.023](https://doi.org/10.1016/j.chest.2025.06.023)（核對依據：摘要）
+234. <a id="r234"></a>[Treatment of High-Risk Patients with Stage I Non-Small Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/39672521/>). Pennathur et al. Semin Thorac Cardiovasc Surg 2025;37:67-74 [doi:10.1053/j.semtcvs.2024.10.002](https://doi.org/10.1053/j.semtcvs.2024.10.002)（核對依據：摘要）
+235. <a id="r235"></a>[Neoadjuvant Nivolumab plus Chemotherapy in Resectable Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/35403841/>). Forde et al. N Engl J Med 2022;386:1973-1985 [doi:10.1056/NEJMoa2202170](https://doi.org/10.1056/NEJMoa2202170)（核對依據：摘要）
+236. <a id="r236"></a>[Perioperative tislelizumab plus neoadjuvant chemotherapy for patients with resectable non-small-cell lung cancer: final analysis of the randomized RATIONALE-315 trial](<https://pubmed.ncbi.nlm.nih.gov/41344593/>). Wang et al. Ann Oncol 2026;37:544-554 [doi:10.1016/j.annonc.2025.11.017](https://doi.org/10.1016/j.annonc.2025.11.017)（核對依據：摘要）
+237. <a id="r237"></a>[Perioperative Durvalumab for Resectable Non-Small Cell Lung Cancer: Updated Outcomes From the Phase III AEGEAN Trial](<https://pubmed.ncbi.nlm.nih.gov/42664473/>). Heymach et al. J Clin Oncol 2026;44:3406-3413 [doi:10.1200/JCO-25-02659](https://doi.org/10.1200/JCO-25-02659)（核對依據：摘要）
+238. <a id="r238"></a>[Osimertinib in Resected EGFR-Mutated Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/32955177/>). Wu et al. N Engl J Med 2020;383:1711-1723 [doi:10.1056/NEJMoa2027071](https://doi.org/10.1056/NEJMoa2027071)（核對依據：摘要）
+239. <a id="r239"></a>[Alectinib in Resected ALK-Positive Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/38598794/>). Wu et al. N Engl J Med 2024;390:1265-1276 [doi:10.1056/NEJMoa2310532](https://doi.org/10.1056/NEJMoa2310532)（核對依據：摘要）
+240. <a id="r240"></a>[Ensartinib in Resected ALK-Positive Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/42418775/>). Yue et al. N Engl J Med 2026;395:151-161 [doi:10.1056/NEJMoa2518990](https://doi.org/10.1056/NEJMoa2518990)（核對依據：摘要）
+241. <a id="r241"></a>[Selpercatinib in Early-Stage RET Fusion-Positive Non-Small-Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/42223087/>). Wu et al. N Engl J Med 2026;395:660-670 [doi:10.1056/NEJMoa2602628](https://doi.org/10.1056/NEJMoa2602628)（核對依據：摘要）
+242. <a id="r242"></a>[Crizotinib versus observation or placebo for surgically resected early-stage ALK-positive non-small-cell lung cancer (Eastern Cooperative Oncology Group-American College of Radiology Imaging Network E4512): a phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/42641639/>). Gerber et al. Lancet Respir Med 2026;14:972-982 [doi:10.1016/S2213-2600(26)00192-X](https://doi.org/10.1016/S2213-2600(26)00192-X)（核對依據：摘要）
+243. <a id="r243"></a>[Neoadjuvant Osimertinib for Resectable EGFR-Mutated Non-Small Cell Lung Cancer](<https://pubmed.ncbi.nlm.nih.gov/40454705/>). He et al. J Clin Oncol 2025;43:2875-2887 [doi:10.1200/JCO-25-00883](https://doi.org/10.1200/JCO-25-00883)（核對依據：摘要）
+244. <a id="r244"></a>[ERS/ESGE/ESTS clinical practice guidelines on endobronchial and oesophageal endosonography for the diagnosis and staging of lung cancer](<https://pubmed.ncbi.nlm.nih.gov/42167778/>). Korevaar et al. Eur Respir J 2026;68 [doi:10.1183/13993003.00097-2026](https://doi.org/10.1183/13993003.00097-2026)（核對依據：摘要）
+245. <a id="r245"></a>[Rates of Nodal Upstaging following Systematic Endobronchial Ultrasound Lymph Node Staging in Non-Metastatic Non-Small Cell Lung Cancer: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/43194618/>). Zhu et al. Respiration 2026;105:1290-1303 [doi:10.1159/000551141](https://doi.org/10.1159/000551141)（核對依據：摘要）
+246. <a id="r246"></a>[Consensus definition of stage III non-small-cell lung cancer technical resectability to standardise inclusion criteria for clinical trials: a multisocietal EORTC-Lung Cancer Group collaboration](<https://pubmed.ncbi.nlm.nih.gov/41895314/>). Dingemans et al. Lancet Respir Med 2026;14:453-462 [doi:10.1016/S2213-2600(26)00051-2](https://doi.org/10.1016/S2213-2600(26)00051-2)（核對依據：摘要）
+247. <a id="r247"></a>[The 2026 American Association for Thoracic Surgery Expert Consensus Document: Evaluation and management of N2+ non-small cell lung cancer](<https://pubmed.ncbi.nlm.nih.gov/42081972/>). Linden et al. J Thorac Cardiovasc Surg 2026;172:450-466.e2 [doi:10.1016/j.jtcvs.2026.03.622](https://doi.org/10.1016/j.jtcvs.2026.03.622)（核對依據：摘要）
+248. <a id="r248"></a>[2026 Revised recommendations of the American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: Staging and multidisciplinary management of patients with early-stage non-small cell lung cancer](<https://pubmed.ncbi.nlm.nih.gov/42790620/>). Kidane et al. J Thorac Cardiovasc Surg 2026;172:1432-1454 [doi:10.1016/j.jtcvs.2026.08.024](https://doi.org/10.1016/j.jtcvs.2026.08.024)（核對依據：摘要）
+249. <a id="r249"></a>[Ten-Year Outcome of Neoadjuvant Chemoradiotherapy Plus Surgery for Esophageal Cancer: The Randomized Controlled CROSS Trial](<https://pubmed.ncbi.nlm.nih.gov/33891478/>). Eyck et al. J Clin Oncol 2021;39:1995-2004 [doi:10.1200/JCO.20.03614](https://doi.org/10.1200/JCO.20.03614)（核對依據：摘要）
+250. <a id="r250"></a>[Long-term Efficacy of Neoadjuvant Chemoradiotherapy Plus Surgery for the Treatment of Locally Advanced Esophageal Squamous Cell Carcinoma: The NEOCRTEC5010 Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/34160577/>). Yang et al. JAMA Surg 2021;156:721-729 [doi:10.1001/jamasurg.2021.2373](https://doi.org/10.1001/jamasurg.2021.2373)（核對依據：摘要）
+251. <a id="r251"></a>[Doublet chemotherapy, triplet chemotherapy, or doublet chemotherapy combined with radiotherapy as neoadjuvant treatment for locally advanced oesophageal cancer (JCOG1109 NExT): a randomised, controlled, open-label, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/38876133/>). Kato et al. Lancet 2024;404:55-66 [doi:10.1016/S0140-6736(24)00745-1](https://doi.org/10.1016/S0140-6736(24)00745-1)（核對依據：摘要）
+252. <a id="r252"></a>[Perioperative durvalumab plus fluorouracil, leucovorin, oxaliplatin, and docetaxel for resectable gastric and gastro-oesophageal junction adenocarcinoma (MATTERHORN): final results of overall survival and event-free survival by pathological response in a global, randomised, double-blind, placebo-controlled, multicentre, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/42716074/>). Janjigian et al. Lancet 2026;408:1114-1128 [doi:10.1016/S0140-6736(26)01254-7](https://doi.org/10.1016/S0140-6736(26)01254-7)（核對依據：摘要）
+253. <a id="r253"></a>[Recurrence Patterns of Esophageal Adenocarcinoma in the Phase III ESOPEC Trial Comparing Perioperative Chemotherapy With Preoperative Chemoradiotherapy](<https://pubmed.ncbi.nlm.nih.gov/40632972/>). Hoeppner et al. J Clin Oncol 2025;43:3451-3456 [doi:10.1200/JCO-25-00948](https://doi.org/10.1200/JCO-25-00948)（核對依據：摘要）
+254. <a id="r254"></a>[Neoadjuvant chemotherapy with or without camrelizumab in resectable esophageal squamous cell carcinoma: the randomized phase 3 ESCORT-NEO/NCCES01 trial](<https://pubmed.ncbi.nlm.nih.gov/38956195/>). Qin et al. Nat Med 2024;30:2549-2557 [doi:10.1038/s41591-024-03064-w](https://doi.org/10.1038/s41591-024-03064-w)（核對依據：摘要）
+255. <a id="r255"></a>[Adjuvant Nivolumab in Resected Esophageal or Gastroesophageal Junction Cancer](<https://pubmed.ncbi.nlm.nih.gov/33789008/>). Kelly et al. N Engl J Med 2021;384:1191-1203 [doi:10.1056/NEJMoa2032125](https://doi.org/10.1056/NEJMoa2032125)（核對依據：摘要）
+256. <a id="r256"></a>[Adjuvant nivolumab after chemoradiotherapy and resection for patients with esophageal cancer: A real-world matched comparison of overall survival](<https://pubmed.ncbi.nlm.nih.gov/40985858/>). Verhoeven et al. Int J Cancer 2026;158:1292-1301 [doi:10.1002/ijc.70168](https://doi.org/10.1002/ijc.70168)（核對依據：摘要）
+257. <a id="r257"></a>[Neoadjuvant chemoradiotherapy followed by active surveillance versus standard surgery for oesophageal cancer (SANO trial): a multicentre, stepped-wedge, cluster-randomised, non-inferiority, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/40112851/>). van der Wilk et al. Lancet Oncol 2025;26:425-436 [doi:10.1016/S1470-2045(25)00027-0](https://doi.org/10.1016/S1470-2045(25)00027-0)（核對依據：摘要）
+258. <a id="r258"></a>[Long-term outcomes and exploratory analysis from a randomized phase 3 trial of radiation dose escalation in definitive chemoradiotherapy for locally advanced esophageal squamous cell carcinoma](<https://pubmed.ncbi.nlm.nih.gov/42442129/>). Cheng et al. Drug Resist Updat 2026;88:101446 [doi:10.1016/j.drup.2026.101446](https://doi.org/10.1016/j.drup.2026.101446)（核對依據：摘要）
+259. <a id="r259"></a>[Atezolizumab with or without tiragolumab in unresectable esophageal squamous-cell carcinoma following definitive concurrent chemoradiotherapy (SKYSCRAPER-07): a randomised, phase III study](<https://pubmed.ncbi.nlm.nih.gov/42628839/>). Xu et al. Ann Oncol 2026;37:1489-1501 [doi:10.1016/j.annonc.2026.07.413](https://doi.org/10.1016/j.annonc.2026.07.413)（核對依據：摘要）
+260. <a id="r260"></a>[Nivolumab plus chemotherapy or ipilimumab versus chemotherapy as first-line treatment for advanced esophageal squamous cell carcinoma: 5-year follow-up results from CheckMate 648](<https://pubmed.ncbi.nlm.nih.gov/42575473/>). Kato et al. Ann Oncol 2026;37:1502-1512 [doi:10.1016/j.annonc.2026.08.001](https://doi.org/10.1016/j.annonc.2026.08.001)（核對依據：摘要）
+261. <a id="r261"></a>[Pembrolizumab plus chemotherapy versus chemotherapy alone for first-line treatment of advanced oesophageal cancer (KEYNOTE-590): a randomised, placebo-controlled, phase 3 study](<https://pubmed.ncbi.nlm.nih.gov/34454674/>). Sun et al. Lancet 2021;398:759-771 [doi:10.1016/S0140-6736(21)01234-4](https://doi.org/10.1016/S0140-6736(21)01234-4)（核對依據：摘要）
+262. <a id="r262"></a>[Tiragolumab plus atezolizumab and chemotherapy as first-line treatment for patients with unresectable oesophageal squamous cell carcinoma (SKYSCRAPER-08): a randomised, double-blind, placebo-controlled, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/41449142/>). Hsu et al. Lancet Oncol 2026;27:103-115 [doi:10.1016/S1470-2045(25)00401-2](https://doi.org/10.1016/S1470-2045(25)00401-2)（核對依據：摘要）
+263. <a id="r263"></a>[Hybrid Minimally Invasive Esophagectomy for Esophageal Cancer](<https://pubmed.ncbi.nlm.nih.gov/30625052/>). Mariette et al. N Engl J Med 2019;380:152-162 [doi:10.1056/NEJMoa1805101](https://doi.org/10.1056/NEJMoa1805101)（核對依據：摘要）
+264. <a id="r264"></a>[Robot-assisted Minimally Invasive Thoracolaparoscopic Esophagectomy Versus Open Transthoracic Esophagectomy for Resectable Esophageal Cancer: A Randomized Controlled Trial](<https://pubmed.ncbi.nlm.nih.gov/30308612/>). van der Sluis et al. Ann Surg 2019;269:621-630 [doi:10.1097/SLA.0000000000003031](https://doi.org/10.1097/SLA.0000000000003031)（核對依據：摘要）
+265. <a id="r265"></a>[Robot-assisted versus conventional minimally invasive oesophagectomy for oesophageal squamous cell carcinoma (RAMIE): a multicentre, open-label, randomised, phase 3, non-inferiority trial](<https://pubmed.ncbi.nlm.nih.gov/41932350/>). Yang et al. Lancet Gastroenterol Hepatol 2026;11:452-462 [doi:10.1016/S2468-1253(25)00402-9](https://doi.org/10.1016/S2468-1253(25)00402-9)（核對依據：摘要）
+266. <a id="r266"></a>[Robotic vs Thoracolaparoscopic Esophagectomy for Esophageal Cancer: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42814447/>). Berlth et al. JAMA Surg 2026;161:1135-1142 [doi:10.1001/jamasurg.2026.4478](https://doi.org/10.1001/jamasurg.2026.4478)（核對依據：摘要）
+267. <a id="r267"></a>[Fluorescent imaging using indocyanine green during esophagectomy to prevent surgical morbidity: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/31080655/>). Slooter et al. J Thorac Dis 2019;11:S755-S765 [doi:10.21037/jtd.2019.01.30](https://doi.org/10.21037/jtd.2019.01.30)（核對依據：摘要）
+268. <a id="r268"></a>[A Phase III Randomized Controlled Trial of Pyloroplasty Versus No Pyloroplasty in Patients Undergoing Minimally Invasive Esophagectomy or Robot-assisted Minimally Invasive Esophagectomy](<https://pubmed.ncbi.nlm.nih.gov/41413794/>). Luketich et al. Ann Surg 2026;283:569-580 [doi:10.1097/SLA.0000000000006997](https://doi.org/10.1097/SLA.0000000000006997)（核對依據：摘要）
+269. <a id="r269"></a>[Early Oral Feeding Following McKeown Minimally Invasive Esophagectomy: An Open-label, Randomized, Controlled, Noninferiority Trial](<https://pubmed.ncbi.nlm.nih.gov/28549015/>). Sun et al. Ann Surg 2018;267:435-442 [doi:10.1097/SLA.0000000000002304](https://doi.org/10.1097/SLA.0000000000002304)（核對依據：摘要）
+270. <a id="r270"></a>[Paravertebral Versus EPidural Analgesia in Minimally Invasive Esophageal ResectioN (PEPMEN): A Randomized Controlled Multicenter Trial](<https://pubmed.ncbi.nlm.nih.gov/39360422/>). Feenstra et al. Ann Surg 2025;282:29-36 [doi:10.1097/SLA.0000000000006551](https://doi.org/10.1097/SLA.0000000000006551)（核對依據：摘要）
+271. <a id="r271"></a>[Esophageal stenting for benign and malignant disease: European Society of Gastrointestinal Endoscopy (ESGE) Guideline - Update 2021](<https://pubmed.ncbi.nlm.nih.gov/33930932/>). Spaander et al. Endoscopy 2021;53:751-762 [doi:10.1055/a-1475-0063](https://doi.org/10.1055/a-1475-0063)（核對依據：摘要）
+272. <a id="r272"></a>[Conservative versus Interventional Treatment for Spontaneous Pneumothorax](<https://pubmed.ncbi.nlm.nih.gov/31995686/>). Brown et al. N Engl J Med 2020;382:405-415 [doi:10.1056/NEJMoa1910775](https://doi.org/10.1056/NEJMoa1910775)（核對依據：摘要）
+273. <a id="r273"></a>[Intrapleural use of tissue plasminogen activator and DNase in pleural infection](<https://pubmed.ncbi.nlm.nih.gov/21830966/>). Rahman et al. N Engl J Med 2011;365:518-26 [doi:10.1056/NEJMoa1012740](https://doi.org/10.1056/NEJMoa1012740)（核對依據：摘要）
+274. <a id="r274"></a>[Saline lavage alone prolongs drainage compared with intrapleural enzyme therapy in pleural infection: the SCOPE randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/41713953/>). Porcel et al. Eur Respir J 2026;67 [doi:10.1183/13993003.01715-2025](https://doi.org/10.1183/13993003.01715-2025)（核對依據：摘要）
+275. <a id="r275"></a>[Guidelines for the treatment of empyema (The Japanese Association for Chest Surgery)](<https://pubmed.ncbi.nlm.nih.gov/39969668/>). Shiraishi et al. Gen Thorac Cardiovasc Surg 2025;73:312-327 [doi:10.1007/s11748-025-02119-0](https://doi.org/10.1007/s11748-025-02119-0)（核對依據：摘要）
+276. <a id="r276"></a>[Effect of an Indwelling Pleural Catheter vs Talc Pleurodesis on Hospitalization Days in Patients With Malignant Pleural Effusion: The AMPLE Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/29164255/>). Thomas et al. JAMA 2017;318:1903-1912 [doi:10.1001/jama.2017.17426](https://doi.org/10.1001/jama.2017.17426)（核對依據：摘要）
+277. <a id="r277"></a>[Aggressive versus symptom-guided drainage of malignant pleural effusion via indwelling pleural catheters (AMPLE-2): an open-label randomised trial](<https://pubmed.ncbi.nlm.nih.gov/30037711/>). Muruganandan et al. Lancet Respir Med 2018;6:671-680 [doi:10.1016/S2213-2600(18)30288-1](https://doi.org/10.1016/S2213-2600(18)30288-1)（核對依據：摘要）
+278. <a id="r278"></a>[Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus medical thoracoscopy with talc poudrage alone for patients with symptomatic malignant pleural effusion (TACTIC): a randomised, controlled phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/41763237/>). Dipper et al. Lancet Respir Med 2026;14:341-349 [doi:10.1016/S2213-2600(25)00409-6](https://doi.org/10.1016/S2213-2600(25)00409-6)（核對依據：摘要）
+279. <a id="r279"></a>[Extended pleurectomy decortication and chemotherapy versus chemotherapy alone for pleural mesothelioma (MARS 2): a phase 3 randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/38740044/>). Lim et al. Lancet Respir Med 2024;12:457-466 [doi:10.1016/S2213-2600(24)00119-X](https://doi.org/10.1016/S2213-2600(24)00119-X)（核對依據：摘要）
+280. <a id="r280"></a>[First-line nivolumab plus ipilimumab in unresectable malignant pleural mesothelioma (CheckMate 743): a multicentre, randomised, open-label, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/33485464/>). Baas et al. Lancet 2021;397:375-386 [doi:10.1016/S0140-6736(20)32714-8](https://doi.org/10.1016/S0140-6736(20)32714-8)（核對依據：摘要）
+281. <a id="r281"></a>[Pembrolizumab plus chemotherapy versus chemotherapy in untreated advanced pleural mesothelioma in Canada, Italy, and France: a phase 3, open-label, randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/37931632/>). Chu et al. Lancet 2023;402:2295-2306 [doi:10.1016/S0140-6736(23)01613-6](https://doi.org/10.1016/S0140-6736(23)01613-6)（核對依據：摘要）
+282. <a id="r282"></a>[Bevacizumab for newly diagnosed pleural mesothelioma in the Mesothelioma Avastin Cisplatin Pemetrexed Study (MAPS): a randomised, controlled, open-label, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/26719230/>). Zalcman et al. Lancet 2016;387:1405-1414 [doi:10.1016/S0140-6736(15)01238-6](https://doi.org/10.1016/S0140-6736(15)01238-6)（核對依據：摘要）
+283. <a id="r283"></a>[Mesothelioma: Pleural, Version 3.2026, NCCN Clinical Practice Guidelines In Oncology](<https://pubmed.ncbi.nlm.nih.gov/42607715/>). Stevenson et al. J Natl Compr Canc Netw 2026;24 [doi:10.6004/jnccn.2026.0038](https://doi.org/10.6004/jnccn.2026.0038)（核對依據：摘要）
+284. <a id="r284"></a>[Thymic epithelial tumours: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up](<https://pubmed.ncbi.nlm.nih.gov/43165941/>). Girard et al. ESMO Open 2026;11:108635 [doi:10.1016/j.esmoop.2026.108635](https://doi.org/10.1016/j.esmoop.2026.108635)（核對依據：僅書目（PubMed 無摘要））
+285. <a id="r285"></a>[Oncological Outcomes of Complete Versus Limited Thymectomy in Early Stage Thymic Epithelial Tumors: A Systematic Review and Individual Patient Data Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41938082/>). Tajè et al. JTO Clin Res Rep 2026;7:100954 [doi:10.1016/j.jtocrr.2026.100954](https://doi.org/10.1016/j.jtocrr.2026.100954)（核對依據：摘要）
+286. <a id="r286"></a>[Comparative meta-analysis of robot- and video-assisted surgery for thymoma: efficacy, learning curve, and economic burden in 7347 patients](<https://pubmed.ncbi.nlm.nih.gov/41318539/>). Shen et al. World J Surg Oncol 2025;24:14 [doi:10.1186/s12957-025-04132-2](https://doi.org/10.1186/s12957-025-04132-2)（核對依據：摘要）
+287. <a id="r287"></a>[Clinical outcome analysis for surgical fixation versus conservative treatment on rib fractures: a systematic evaluation and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/39910551/>). Zhao et al. World J Emerg Surg 2025;20:10 [doi:10.1186/s13017-025-00581-y](https://doi.org/10.1186/s13017-025-00581-y)（核對依據：摘要）
+288. <a id="r288"></a>[Noninvasive respiratory support strategies in chest trauma: A systematic review and network meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/41989256/>). Taniguchi et al. J Trauma Acute Care Surg 2026;101:340-347 [doi:10.1097/TA.0000000000004987](https://doi.org/10.1097/TA.0000000000004987)（核對依據：摘要）
+289. <a id="r289"></a>[Small versus large bore chest tube in traumatic hemothorax, hemopneumothorax, and pneumothorax: a meta-analysis of randomized controlled trials with trial sequential analysis](<https://pubmed.ncbi.nlm.nih.gov/41287089/>). Granieri et al. World J Emerg Surg 2025;20:87 [doi:10.1186/s13017-025-00655-x](https://doi.org/10.1186/s13017-025-00655-x)（核對依據：摘要）
+290. <a id="r290"></a>[Dexmedetomidine for Analgesia in Nonintubated Patients With Traumatic Rib Fractures: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/40900569/>). Nahmias et al. JAMA Surg 2025;160:1047-1056 [doi:10.1001/jamasurg.2025.3221](https://doi.org/10.1001/jamasurg.2025.3221)（核對依據：摘要）
+291. <a id="r291"></a>[European society for organ transplantation clinical practice guideline on prevention and treatment of chronic lung allograft dysfunction](<https://pubmed.ncbi.nlm.nih.gov/42827470/>). Bos et al. Transpl Int 2026;39:16959 [doi:10.3389/ti.2026.16959](https://doi.org/10.3389/ti.2026.16959)（核對依據：摘要）
+292. <a id="r292"></a>[Approach to Lung Transplantation in Pulmonary Arterial Hypertension: A Delphi Consensus on Behalf of the Transplant Task Force of the Pulmonary Vascular Research Institute](<https://pubmed.ncbi.nlm.nih.gov/40276473/>). Kolaitis et al. Pulm Circ 2025;15:e70088 [doi:10.1002/pul2.70088](https://doi.org/10.1002/pul2.70088)（核對依據：摘要）
+293. <a id="r293"></a>[Assessing and Addressing Frailty in Candidates for Lung Transplantation: An ISHLT Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/42622599/>). Anderson et al. J Heart Lung Transplant 2026;45:e221-e239 [doi:10.1016/j.healun.2026.05.033](https://doi.org/10.1016/j.healun.2026.05.033)（核對依據：摘要）
+294. <a id="r294"></a>[A randomized trial comparing lung-volume-reduction surgery with medical therapy for severe emphysema](<https://pubmed.ncbi.nlm.nih.gov/12759479/>). Fishman et al. N Engl J Med 2003;348:2059-73 [doi:10.1056/NEJMoa030287](https://doi.org/10.1056/NEJMoa030287)（核對依據：摘要）
+295. <a id="r295"></a>[Endobronchial Valves for Emphysema without Interlobar Collateral Ventilation](<https://pubmed.ncbi.nlm.nih.gov/26650153/>). Klooster et al. N Engl J Med 2015;373:2325-35 [doi:10.1056/NEJMoa1507807](https://doi.org/10.1056/NEJMoa1507807)（核對依據：摘要）
+296. <a id="r296"></a>[Effects of intraoperative higher versus lower positive end-expiratory pressure during one-lung ventilation for thoracic surgery on postoperative pulmonary complications (PROTHOR): a multicentre, international, randomised, controlled, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/41240959/>). Writing Committee et al. Lancet Respir Med 2026;14:17-28 [doi:10.1016/S2213-2600(25)00330-3](https://doi.org/10.1016/S2213-2600(25)00330-3)（核對依據：摘要）
+297. <a id="r297"></a>[Sugammadex versus neostigmine for reversal of neuromuscular blockade and postoperative pulmonary complications (SNaPP): an international, randomised, controlled, phase 4 trial](<https://pubmed.ncbi.nlm.nih.gov/42263720/>). Leslie et al. Lancet Respir Med 2026;14:761-774 [doi:10.1016/S2213-2600(26)00158-X](https://doi.org/10.1016/S2213-2600(26)00158-X)（核對依據：摘要）
+298. <a id="r298"></a>[Standardized Recommendations for the Implementation of Enhanced Recovery Protocols in Thoracic Surgery in Spain: A Delphi Consensus Study](<https://pubmed.ncbi.nlm.nih.gov/41701146/>). Martínez-Hernández et al. Eur J Cardiothorac Surg 2026;68 [doi:10.1093/ejcts/ezag083](https://doi.org/10.1093/ejcts/ezag083)（核對依據：摘要）

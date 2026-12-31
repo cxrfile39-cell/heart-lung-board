@@ -3841,5 +3841,26 @@
   "doi": "10.1148/radiol.250531",
   "pmc": "PMC12501632",
   "lv": "全文節錄"
+ },
+ "42838881": {
+  "t": "Sensitivity and Specificity of Chest CT for Detection of Esophageal Cancer",
+  "s": "Siddiqui et al. Acad Radiol 2026",
+  "doi": "10.1016/j.acra.2026.09.034",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41137917": {
+  "t": "MRI outperforms CT for tracheal and vascular invasion staging in esophageal cancer",
+  "s": "Kono et al. Eur Radiol 2026;36:2842-2850",
+  "doi": "10.1007/s00330-025-12080-4",
+  "pmc": "PMC13035738",
+  "lv": "摘要"
+ },
+ "40379940": {
+  "t": "Evaluation of MRI for initial staging of esophageal cancer: the STIRMCO study",
+  "s": "Levy et al. Eur Radiol 2025;35:6917-6927",
+  "doi": "10.1007/s00330-025-11549-6",
+  "pmc": "PMC12559062",
+  "lv": "摘要"
  }
 }
