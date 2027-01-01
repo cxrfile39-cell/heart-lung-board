@@ -4,6 +4,19 @@
 import hashlib, html, json, pathlib, re, sys
 D = pathlib.Path(__file__).resolve().parent
 
+# 章節 → MRI 原理互動教室（mri-board）的章節
+MRI = {
+    "hr-cmr": [("cardiac", "心臟 MRI"), ("contrast", "影像對比"), ("flow", "血流與血管攝影"), ("artifact", "假影"), ("safety", "MRI 安全")],
+    "hr-cmp": [("cardiac", "心臟 MRI"), ("contrast", "影像對比")],
+    "hr-aorta": [("flow", "血流與血管攝影")],
+    "hr-chd": [("flow", "血流與血管攝影"), ("cardiac", "心臟 MRI")],
+    "lr-med": [("fat", "脂肪抑制與 Dixon（chemical shift）"), ("contrast", "影像對比")],
+    "lr-eso": [("diffusion", "擴散影像")],
+}
+def mri(cid):
+    if cid not in MRI: return ""
+    return '<div class="ex">MRI 原理：' + "、".join(f'<a href="https://cxrfile39-cell.github.io/mri-board/#{h}" target="_blank" rel="noopener">{n}</a>' for h, n in MRI[cid]) + "</div>"
+
 def rad_merge(CH, key):
     """併入「放射重點筆記補充」章（rad_<頁>.py，由 rad_sync.py 每週產生），放在最後一個放射章節之後。"""
     p = D / f"rad_{key}.py"
@@ -77,7 +90,7 @@ def make(key0, P):
         subs = "".join(f'<a href="#{c["id"]}-s{k}">{e(x[0])}</a>' for k, x in enumerate(c["secs"], 1))
         nav.append(f'<details data-c="{c["id"]}"><summary><span>{e(c["name"])}</span><i data-p="{c["id"]}"></i></summary>{subs}</details>')
         sn = 0
-        b = [f'<section class="ch" id="{c["id"]}"><header><h2>{e(c["name"])}</h2>' + (f'<div class="ex tx">{e(c["note"])}</div>' if c["note"] else "") + "</header>"]
+        b = [f'<section class="ch" id="{c["id"]}"><header><h2>{e(c["name"])}</h2>' + (f'<div class="ex tx">{e(c["note"])}</div>' if c["note"] else "") + mri(c["id"]) + "</header>"]
         k = 0
         for title, items in c["secs"]:
             sn += 1

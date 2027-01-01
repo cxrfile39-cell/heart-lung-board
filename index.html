@@ -330,6 +330,7 @@ header:not(.ctl) .ctrl{display:none}
 @media (max-width:700px){.big a.nh svg{display:none}}@media (max-width:430px){.big a svg{display:none}}
 @media (min-width:1100px){.big{grid-template-columns:1fr 1fr}#themeBtn span{display:none}#themeBtn{padding:6px 8px}.big a.nh{font-size:13.5px!important}}
 .orgs{background:color-mix(in srgb,var(--ink) 9%,var(--head,var(--panel)))}html:not(.dk) .tbtn,html:not(.dk) header input[type=text],html:not(.dk) header .seg,html:not(.dk) header select{background:var(--panel)}
+.mri{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;padding:8px 14px;border-bottom:1px solid var(--line);font-size:14px}.mri b{font-weight:600;color:var(--mut)}.mri a{color:#1c5296;padding:3px 0;text-underline-offset:3px}html.dk .mri a{color:#8fbdf0}
 </style>
 <script>try{if(localStorage.getItem("hl_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
@@ -379,7 +380,8 @@ header:not(.ctl) .ctrl{display:none}
 <li><b>四區分組</b>：Original 區含 Original、RCT、Clinical Trial、Case Report、Commentary、News；Review 區為 Review；Meta-analysis 區含 Meta-analysis、Systematic Review；Consensus / Guideline 區含 Guideline、Consensus、RADS、Statement、FDA 通報。每區先顯示 2 篇與篇數，點擊展開。</li>
 </ul>
 <h3>小功能</h3><ul>
-<li><b>📅 國際會議</b>：心臟與肺臟國際會議的日期、地點與投稿截止日，可依器官與科別篩選，每週一自動更新。</li>
+<li><b>MRI 原理</b>：心臟 MRI、心肌病變影像、主動脈影像、食道癌影像面板，以及筆記的相關章節，都有連結通往「MRI 原理互動教室」的對應章節。</li>
+      <li><b>📅 國際會議</b>：心臟與肺臟國際會議的日期、地點與投稿截止日，可依器官與科別篩選，每週一自動更新。</li>
       <li><b>📖 重點筆記</b>：心臟、肺臟各一頁英文重點，每一句都附 PubMed 或官方來源，可搜尋、可勾選已熟悉。</li>
 <li><b>⭐ 收藏</b>：點文章右邊的 ☆ 收藏（重點指引與最新文章都可以），收藏存在你的瀏覽器，下次打開還在；點上方「⭐ 收藏」可看全部收藏。收藏的重點指引超過一個月也會一直顯示。</li>
 <li><b>📥 匯出引用</b>：收藏頁的「匯出全部收藏」或每個面板右上角的「RIS」，下載 .ris 檔，可直接匯入 EndNote、Zotero、Mendeley。</li>
@@ -652,6 +654,9 @@ const LINKS={
   lrad:[["Fleischner Society","https://fleischnersociety.org/"],["ESTI","https://www.myesti.org/"],["ACR Appropriateness Criteria","https://acsearch.acr.org/list"],["放射科指引面板","https://cxrfile39-cell.github.io/radiology-board/"]]};
 /* 面板 → 健保給付頁的對應段落（nhi.html 的分類代號） */
 const NHI={acs:["h-thr","抗血小板與抗凝血"],ccs:["h-thr","抗血小板與抗凝血"],hf:["h-hf","心衰竭與心肌病變用藥"],af:["h-thr","口服抗凝血劑"],vt:["h-hf","心衰竭與抗心律不整藥"],htn:["h-lip","降血脂藥物"],htx:["h-tx","移植用藥"],asthma:["l-air","氣喘生物製劑與吸入劑"],copd:["l-air","吸入劑與生物製劑"],ild:["l-ild","抗肺纖維化藥物"],cap:["l-inf","抗感染藥物"],tb:["l-inf","結核用藥"],pe:["l-ph","肺動脈高壓用藥"],lcmed:["l-onc","肺癌用藥"],adj:["l-onc","肺癌用藥"],eso:["l-onc","食道癌用藥"],pleura:["l-onc","肺癌與間皮瘤用藥"],ltx:["h-tx","移植用藥"]};
+/* 面板 → MRI 原理互動教室（mri-board）的章節 */
+const MRI={cmr:[["cardiac","心臟 MRI"],["contrast","影像對比"],["flow","血流與血管攝影"],["artifact","假影"],["safety","MRI 安全"]],cmp:[["cardiac","心臟 MRI"],["contrast","影像對比"]],aoct:[["flow","血流與血管攝影"]],esoimg:[["diffusion","擴散影像"]]};
+const mriHTML=s=>MRI[s.id]?`<div class="mri"><b>MRI 原理</b>${MRI[s.id].map(([h,n])=>`<a href="https://cxrfile39-cell.github.io/mri-board/#${h}" target="_blank" rel="noopener">${n}</a>`).join("")}</div>`:"";
 function linksHTML(s){
   const latest = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))}${winQ()}`), guide = PM(`${s.q} AND ${IMG} AND ${GUIDE}${winQ()}`), rev = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))} AND review[pt]${winQ()}`);
   const w = state.win ? `近 ${state.win} 天` : "不限期間";
@@ -674,7 +679,7 @@ function panelHTML(s, custom){
   const nPin = Object.values(pins).filter(v=>v.panel===s.id).length;
   return `<section class="panel ${custom?"":"g-"+s.grp}"><div class="ph"><h2>${s.par?`<small class="ptag">${esc(s.par)}${s.sub?" · "+esc(s.sub):""}</small>`:""}${esc(s.name)}</h2><span><span class="tag">${custom?"custom":(nPin+" ★")}</span><button class="pexp" data-pexp="${esc(s.id)}" title="把這個分頁目前顯示的文章匯出成 RIS（EndNote／Zotero）">RIS</button><button class="x" ${custom?`data-rmc="${esc(s.kw)}"`:`data-rm="${s.id}"`} aria-label="關閉">×</button></span></div>
     <div class="tabs">${tabs.map(([k,l])=>`<button class="${tab===k?'on':''}" data-t="${k}" data-s="${esc(s.id)}">${l}</button>`).join("")}</div>
-    <div class="body">${body}</div></section>`;
+    ${mriHTML(s)}<div class="body">${body}</div></section>`;
 }
 function nextRun(){ // 每週一 08:23 台北 = 週一 00:23 UTC
   const n=new Date(), t=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate(),0,23));

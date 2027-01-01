@@ -1,5 +1,5 @@
 // 讓網站可「安裝」成 App：先上網抓最新內容，離線時才用上次的備份。
-const CACHE = "heartlung-v11";
+const CACHE = "heartlung-v12";
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", e => {
