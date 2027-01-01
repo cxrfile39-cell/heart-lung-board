@@ -182,18 +182,25 @@ MP(["pc","flow","血流與血管攝影"]),
 ["肋膜積液旁的亮影疊在心臟上","長 T1 液體的鬼影","對調相位方向 [[32160925 x]]"],
 ["心肌小樑很多","Hypertrabeculation 是一種表現，不是診斷；健康人也會有","看功能、LGE 與家族史 [[34265334 x]]"]]}]},
 {id:"rep",t:"報告範本",b:[
-`<div class="rep">Clinical: Chest pain, elevated troponin, non-obstructed coronary arteries.
-Technique: 1.5T. Cine, T2-STIR, native T1 and T2 mapping, LGE (PSIR, 12 min after 0.15 mmol/kg). Good quality.
+`<div class="rep" lang="en">Example (fictional values; replace with your local reference ranges) [[x]]
 
+CLINICAL: Chest pain, elevated troponin, non-obstructed coronary arteries.
+
+TECHNIQUE: 1.5T. Cine, T2-STIR, native T1 and T2 mapping, and LGE (PSIR, 12 min after 0.15 mmol/kg of gadolinium contrast). Good image quality.
+
+FINDINGS:
 LV: EDV 84 mL/m², ESV 36 mL/m², EF 57%, mass 58 g/m². Maximal wall thickness 10 mm. Mild hypokinesis of the mid inferolateral wall.
 RV: EDV 80 mL/m², EF 55%.
 T2: Increased signal in the basal to mid inferolateral wall. T2 58 ms (local normal 45–53).
-T1: 1,090 ms in the same region (local normal 950–1,050).
+Native T1: 1,090 ms in the same region (local normal 950–1,050).
 LGE: Subepicardial, basal to mid inferolateral wall (segments 5 and 11), sparing the subendocardium. No microvascular obstruction.
-Valves and pericardium: No significant regurgitation. Trace effusion.
-Extracardiac: None.
+Valves and pericardium: No significant regurgitation. Trace pericardial effusion. No pericardial enhancement.
+Thrombus: None.
+Extracardiac: No significant finding.
 
-Impression: Acute myocarditis (T2- and T1-based criteria both met). Preserved LVEF. No infarction.</div>`,`<p class="sm">範本的數字是虛構的示範，本地正常值請換成自己醫院的。[[x]]</p>`,
+IMPRESSION:
+1. Acute myocarditis (both T2-based and T1-based criteria are met).
+2. Preserved LVEF (57%). No evidence of myocardial infarction.</div>`,
 {v:`<p>Impression 第一行寫診斷，第二行寫會改變處置的數字：EF、LGE 有沒有、量多少、有沒有血栓。[[x]]</p>`}]},
 {id:"quiz",t:"案例練習",b:[`<p>影像是電腦模擬的示意圖，都是中段短軸，中隔在左、側壁在右。<span id="score"></span></p>`,{quiz:[
 {h:"24 歲，感冒後胸痛",s:"Troponin 上升，冠狀動脈正常。最可能？",im:[{fn:"lge",c:"延遲顯影",pat:"epi",seed:4},{fn:"t2",c:"T2 加權",pat:"epi",edema:true,seed:4}],o:["急性梗塞","急性心肌炎","HCM","類澱粉"],a:1,x:"側壁心外膜下 LGE，避開心內膜下，同一處有水腫。T1 與 T2 指標都符合。 [[30545455 29025554]]"},
