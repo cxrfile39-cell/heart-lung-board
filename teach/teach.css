@@ -80,3 +80,5 @@ svg.bull{display:block;width:100%;max-width:300px;margin:0 auto}.bull .sg{stroke
 .im.i3{grid-template-columns:repeat(3,1fr)}
 @media (max-width:900px){[data-lab=vol] .vw,[data-lab=seg] .vw{position:static}[data-lab=flow] canvas{max-width:56%;margin:0 auto}[data-lab=flow] svg.dg,[data-lab=ti] svg.dg{max-height:150px;margin:6px 0}}
 @media (max-width:600px){.vw{top:100px}thead th{top:101px}.fit th,.fit td{padding:8px 9px}.n3 th:not(:first-child){width:27%}.n3 td:not(:first-child){white-space:nowrap}}
+#cp{z-index:50}#cp .btn{display:flex;width:max-content;margin-left:auto}body:has(#cp:not([hidden])) #appRl,body:has(#cp:not([hidden])) #upd{display:none!important}sup:not(.x){white-space:nowrap}
+@media (max-width:420px){.fit td,.fit th{overflow-wrap:anywhere}.fit{table-layout:fixed;width:100%}}

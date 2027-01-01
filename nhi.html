@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=3">
 <meta name="theme-color" content="#dde7f3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <script>try{if(localStorage.getItem("hl_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
 <style>
@@ -73,7 +73,9 @@ mark{background:var(--mark);color:inherit;border-radius:2px}
 <script>
 const SRC="/-nhi-drug-rules/", $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const get=f=>fetch(SRC+"data/"+f,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(f+" "+r.status);return r.json()});
+/* 一次最多抓 4 個檔；每個檔失敗會自動再試 3 次 */
+let act=0;const wq=[],slot=()=>act<4?(act++,Promise.resolve()):new Promise(r=>wq.push(r)),free=()=>{const n=wq.shift();n?n():act--};
+const get=async f=>{await slot();try{for(let i=0;;i++){try{const r=await fetch(SRC+"data/"+f,{cache:i?"reload":"default"});if(!r.ok)throw new Error(f+" "+r.status);return await r.json()}catch(e){if(i>2)throw e;await new Promise(r=>setTimeout(r,500*2**i))}}}finally{free()}};
 const sd=d=>d.split("/").map(Number).join(".");
 /* 依藥名與條文內容分類，不依條號，健保署改條號也不受影響。fn 收到 {t:標題, x:標題＋條文, ch:章} */
 const LC=/肺癌|肺腺癌|小細胞癌|間皮瘤|間皮細胞瘤|胸腺|食道(鱗狀|癌|腺癌)/, TX=/心臟移植|肺臟移植|心肺移植|肺移植/;
@@ -139,17 +141,19 @@ function route(first){
 $$(".org button").forEach(b=>b.addEventListener("click",()=>{org=b.dataset.org;history.replaceState(null,"","#"+org);try{localStorage.setItem("hl_nhi",org)}catch(e){}draw()}));
 try{if(localStorage.getItem("hl_nhi")==="lung") org="lung"}catch(e){}
 addEventListener("hashchange",()=>route());
-(async()=>{
-  route(true);
+const load=async()=>{
+  $("#m").innerHTML='<p class="msg">讀取條文中…</p>';
   try{
     const M=await get("meta.json"), chs=M.chapters.map(c=>c.ch).filter(c=>c>0);
     const [C,...R]=await Promise.all([get("changes.json"),...chs.map(c=>get(`ch${String(c).padStart(2,"0")}.json`))]);
     ALL={M,C,rules:R.flatMap((d,i)=>d.rules.map(r=>Object.assign(r,{ch:chs[i],t:r.title,x:r.title+r.lines.join("")})))};
     route(true);
   }catch(e){
-    $("#m").innerHTML=`<p class="msg">暫時讀不到條文（${E(e.message)}）。請直接開啟<a href="${SRC}">健保藥品給付規定網站</a>，或稍後再試。</p>`;
+    $("#m").innerHTML=`<p class="msg">暫時讀不到條文（${E(e.message)}）。請直接開啟<a href="${SRC}">健保藥品給付規定網站</a>，或按「再試一次」。</p><p><button class="home" type="button" id="rt">再試一次</button></p>`;
+    $("#rt").onclick=load;
   }
-})();
+};
+route(true);load();
 document.addEventListener("click",e=>{if(e.target.id==="more"){$("#new").classList.add("all");return}const b=e.target.closest("[data-full]");if(!b)return;const bd=b.closest(".bd");bd.querySelector(".tx").innerHTML=D[b.dataset.full].lines.map(para).join("");bd.querySelector(".note")?.remove();b.remove();mark($("#q").value.trim())});
 function unmark(){$$("main mark").forEach(m=>{const p=m.parentNode;m.replaceWith(m.textContent);p.normalize()})}
 function mark(q){unmark();if(!q)return;const l=q.toLowerCase();$$(".r:not(.hide)").forEach(r=>{const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),a=[];while(w.nextNode())a.push(w.currentNode);a.forEach(n=>{const i=n.data.toLowerCase().indexOf(l);if(i<0)return;const m=n.splitText(i);m.splitText(q.length);const k=document.createElement("mark");k.textContent=m.data;m.replaceWith(k)})})}
@@ -174,5 +178,5 @@ $("#q").addEventListener("input",e=>{const q=e.target.value.trim(),l=q.toLowerCa
     }).catch(function(){});
 })();
 </script>
-</body>
+<script src="nowrap.js?v=1"></script><script src="reload.js?v=1"></script></body>
 </html>
