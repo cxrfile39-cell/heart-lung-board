@@ -10,6 +10,7 @@
 | `handbook/` | 心臟、肺臟重點筆記（見 `handbook/README.md`） | 每週一由 Claude 排程更新 |
 | `nhi.html` | 心肺用藥健保給付規定，讀取同網域 `/-nhi-drug-rules/data/` | 該站改網址或格式時才動 |
 | `meetings.html`、`meetings.json` | 心肺國際會議日期、地點、截止日（`o`：1 為官網確認，0 為第三方資料） | `meetings.json` 每週一由 Claude 排程更新 |
+| `teach/`（cmr.html、cmr.js、refs.js、terms.js、sim.js、teach.js、teach.css） | 心臟 MRI 教學。引用寫 `[[PMID]]`，整張表同一來源時在表格加 `c:"PMID"`，編者整理寫 `[[x]]`；新名詞加在 terms.js，會自動補英文；影像由 sim.js 計算，捲到才畫。改檔後 cmr.html 的 `?v=` 與 sw.js 版號加一 | 手動 |
 | `scripts/build_feed.mjs` | 查詢 PubMed 的程式 | |
 
 - Secret `NCBI_API_KEY`（選用）：Settings → Secrets and variables → Actions；沒有也能跑，只是較慢。

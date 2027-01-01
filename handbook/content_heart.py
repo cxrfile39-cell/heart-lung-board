@@ -444,7 +444,7 @@ chap("hm-hf", "心內｜心衰竭與心肌病變 Heart failure and cardiomyopath
   ("The Taiwan 2023 consensus covers prioritization, rapid sequencing and in-hospital start of foundational drugs. For HFpEF, the 2024 guideline recommends empagliflozin or dapagliflozin.", "37229331 | 38532817"),
  ]),
  ("Hypertrophic cardiomyopathy", [
-  ("AHA/ACC published a 2026 HCM guideline that updates the 2020 recommendations. Its evidence search ran to May 2023, so check newer myosin inhibitor trials separately.", "43191139 | 43191139"),
+  ("AHA/ACC published a 2026 HCM guideline that updates the 2020 recommendations. Its evidence search ran to May 2023, so check newer myosin inhibitor trials separately. The journals attached an expression of concern to it on 23 December 2026; the reason was not readable, so cross-check with the 2024 version.", "43191139 | 43191139 | 43233291"),
   ("Obstructive HCM: mavacamten met its functional endpoint in 37% vs 17% (EXPLORER-HCM). As monotherapy, aficamten beat metoprolol for peak VO2, with a difference of 2.3 mL/kg/min (MAPLE-HCM).", "32871100 | 40888697"),
   ("Non-obstructive HCM: aficamten improved KCCQ (difference 3.0 points) and exercise capacity (ACACIA-HCM), whereas mavacamten did not (ODYSSEY-HCM).", "42663312 40888717"),
   ("Sudden death risk is highest in end-stage HCM (EF <50%), with 5-year events of 18.5% in a cohort of 3,611. Five-year events in ACC/AHA 2024 class 1, 2a, 2b and 3 groups were 23.8%, 7.2%, 5.7% and 2.3%.", "40088231 | 40088231"),

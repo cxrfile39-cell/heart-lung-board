@@ -331,6 +331,7 @@ header:not(.ctl) .ctrl{display:none}
 @media (min-width:1100px){.big{grid-template-columns:1fr 1fr}#themeBtn span{display:none}#themeBtn{padding:6px 8px}.big a.nh{font-size:13.5px!important}}
 .orgs{background:color-mix(in srgb,var(--ink) 9%,var(--head,var(--panel)))}html:not(.dk) .tbtn,html:not(.dk) header input[type=text],html:not(.dk) header .seg,html:not(.dk) header select{background:var(--panel)}
 .mri{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;padding:8px 14px;border-bottom:1px solid var(--line);font-size:14px}.mri b{font-weight:600;color:var(--mut)}.mri a{color:#1c5296;padding:3px 0;text-underline-offset:3px}html.dk .mri a{color:#8fbdf0}
+.tch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.tch[hidden]{display:none}#grid>.tch{grid-column:1/-1;margin:2px 0 4px;max-width:560px}.tch a{--c:#1c5fae;display:block;padding:9px 12px;border:1px solid var(--c);border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none;line-height:1.4}html.dk .tch a{--c:#8fbdf0}.tch b{display:block;font-size:15px;color:var(--c)}.tch span{font-size:13px;color:var(--mut)}.tch a:focus-visible{outline:2px solid var(--c);outline-offset:2px}
 </style>
 <script>try{if(localStorage.getItem("hl_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
@@ -341,6 +342,7 @@ header:not(.ctl) .ctrl{display:none}
   <nav class="big" aria-label="重點筆記、健保給付與國際會議"><a class="hh" href="handbook/heart.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>心臟筆記</span></a><a class="hl2" href="handbook/lung.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>肺臟筆記</span></a><a class="nh" href="nhi.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9.200 9.200l5.600 5.600"/></svg><span>健保給付</span></a><a class="nh" href="meetings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.500h16M8 3.500v4M16 3.500v4"/></svg><span>國際會議</span></a></nav>
   <nav class="orgs" id="orgs" aria-label="心臟或肺臟"></nav>
   <nav class="parts" id="parts" aria-label="科別"></nav>
+  <nav class="tch" id="tch" aria-label="心臟影像教學" hidden></nav>
   <div class="tgl"><button id="chipToggle" type="button"></button><button id="ctlBtn" type="button" aria-expanded="true" aria-controls="ctl">收起篩選 ▴</button></div>
   <div class="bar" id="chips"></div>
   <div class="ctrl" id="ctl">
@@ -380,7 +382,8 @@ header:not(.ctl) .ctrl{display:none}
 <li><b>四區分組</b>：Original 區含 Original、RCT、Clinical Trial、Case Report、Commentary、News；Review 區為 Review；Meta-analysis 區含 Meta-analysis、Systematic Review；Consensus / Guideline 區含 Guideline、Consensus、RADS、Statement、FDA 通報。每區先顯示 2 篇與篇數，點擊展開。</li>
 </ul>
 <h3>小功能</h3><ul>
-<li><b>CT 原理</b>：冠狀動脈 CT 面板與心臟筆記的冠脈 CT 章，有連結通往「心臟 CT 互動學習」。</li>
+<li><b>心臟 MRI 教學</b>：選「心臟放射」就會看到按鍵。從協定、切面、判讀順序到疾病鑑別與報告，分 resident、fellow、年輕 VS 三個程度，有互動圖與 8 題練習。</li>
+      <li><b>CT 原理</b>：冠狀動脈 CT 面板與心臟筆記的冠脈 CT 章，有連結通往「心臟 CT 互動學習」。</li>
       <li><b>MRI 原理</b>：心臟 MRI、心肌病變影像、主動脈影像、食道癌影像面板，以及筆記的相關章節，都有連結通往「MRI 原理互動教室」的對應章節。</li>
       <li><b>📅 國際會議</b>：心臟與肺臟國際會議的日期、地點與投稿截止日，可依器官與科別篩選，每週一自動更新。</li>
       <li><b>📖 重點筆記</b>：心臟、肺臟各一頁英文重點，每一句都附 PubMed 或官方來源，可搜尋、可勾選已熟悉。</li>
@@ -657,8 +660,10 @@ const LINKS={
 const NHI={acs:["h-thr","抗血小板與抗凝血"],ccs:["h-thr","抗血小板與抗凝血"],hf:["h-hf","心衰竭與心肌病變用藥"],af:["h-thr","口服抗凝血劑"],vt:["h-hf","心衰竭與抗心律不整藥"],htn:["h-lip","降血脂藥物"],htx:["h-tx","移植用藥"],asthma:["l-air","氣喘生物製劑與吸入劑"],copd:["l-air","吸入劑與生物製劑"],ild:["l-ild","抗肺纖維化藥物"],cap:["l-inf","抗感染藥物"],tb:["l-inf","結核用藥"],pe:["l-ph","肺動脈高壓用藥"],lcmed:["l-onc","肺癌用藥"],adj:["l-onc","肺癌用藥"],eso:["l-onc","食道癌用藥"],pleura:["l-onc","肺癌與間皮瘤用藥"],ltx:["h-tx","移植用藥"]};
 /* 面板 → MRI 原理互動教室（mri-board）的章節 */
 const MRI={cmr:[["cardiac","心臟 MRI"],["contrast","影像對比"],["flow","血流與血管攝影"],["artifact","假影"],["safety","MRI 安全"]],cmp:[["cardiac","心臟 MRI"],["contrast","影像對比"]],aoct:[["flow","血流與血管攝影"]],esoimg:[["diffusion","擴散影像"]]};
+/* 心臟放射的教學頁 */
+const TEACH=`<a href="teach/cmr.html"><b>心臟 MRI 教學</b><span>協定到報告</span></a><a href="https://cxrfile39-cell.github.io/index.html/"><b>心臟 CT 教學</b><span>pitch 到協定</span></a>`;
 /* 冠狀動脈 CT 面板 → 心臟 CT 互動學習 */
-const mriHTML=s=>s.id==="ccta"?`<div class="mri"><b>CT 原理</b><a href="https://cxrfile39-cell.github.io/index.html/">心臟 CT 互動學習（pitch、ECG gating、掃描協定）</a></div>`:MRI[s.id]?`<div class="mri"><b>MRI 原理</b>${MRI[s.id].map(([h,n])=>`<a href="https://cxrfile39-cell.github.io/mri-board/#${h}">${n}</a>`).join("")}</div>`:"";
+const mriHTML=s=>s.id==="ccta"?`<div class="mri"><b>CT 原理</b><a href="https://cxrfile39-cell.github.io/index.html/">心臟 CT 互動學習（pitch、ECG gating、掃描協定）</a></div>`:MRI[s.id]?`<div class="mri">${s.id==="cmr"||s.id==="cmp"?`<b>教學</b><a href="teach/cmr.html${s.id==="cmp"?"#hcm":""}">心臟 MRI 教學</a>`:""}<b>MRI 原理</b>${MRI[s.id].map(([h,n])=>`<a href="https://cxrfile39-cell.github.io/mri-board/#${h}">${n}</a>`).join("")}</div>`:"";
 /* 從 mri-board 按返回時，回到原本的面板位置 */
 document.addEventListener("click",e=>{const a=e.target.closest(".mri a"); if(a) try{sessionStorage.setItem("hl_mri",JSON.stringify([a.parentNode.parentNode.querySelector("h2").textContent,a.parentNode.getBoundingClientRect().top]))}catch(x){}});
 function backFromMri(){ try{ const v=JSON.parse(sessionStorage.getItem("hl_mri")||"null"); if(!v) return; sessionStorage.removeItem("hl_mri");
@@ -714,9 +719,10 @@ function render(){
   document.getElementById("favBtn").classList.toggle("on",!!state.fav);
   try{ history.replaceState(null,"",hashOf()); }catch(e){}
   document.getElementById("cols").innerHTML = [1,2,3,4].map(c=>`<button class="${state.cols===c?'on':''}" data-c="${c}">${c}</button>`).join("");
+  {const t=document.getElementById("tch"); t.hidden=part!=="hrad"; t.innerHTML=TEACH;}
   const g=document.getElementById("grid"); g.style.setProperty("--cols",state.cols);
   const out=state.fav?[favHTML()]:[]; let last=null;
-  D.panels.filter(s=>state.sel.includes(s.id)).forEach(s=>{ if(s.grp!==last){ out.push(`<div class="gsec g-${s.grp}">${esc((D.groups.find(x=>x[0]===s.grp)||[,""])[1])}</div>`); last=s.grp; } out.push(panelHTML(s,false)); });
+  D.panels.filter(s=>state.sel.includes(s.id)).forEach(s=>{ if(s.grp!==last){ out.push(`<div class="gsec g-${s.grp}">${esc((D.groups.find(x=>x[0]===s.grp)||[,""])[1])}</div>`); if(s.grp==="hrad"&&part!=="hrad") out.push(`<nav class="tch" aria-label="心臟影像教學">${TEACH}</nav>`); last=s.grp; } out.push(panelHTML(s,false)); });
   if(state.custom.length) out.push(`<div class="gsec">Custom</div>`);
   state.custom.forEach(k=>out.push(panelHTML({id:"c_"+keyOf(k),kw:k,name:"★ "+k,q:`(${k})`,j:[],g:[]},true)));
   g.innerHTML = out.join("") || `<div class="empty">選擇上方科別以開啟面板。</div>`;

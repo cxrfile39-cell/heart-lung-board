@@ -15,8 +15,10 @@ MRI = {
 }
 def mri(cid):
     if cid == "hr-ct": return '<div class="ex">CT 原理：<a href="https://cxrfile39-cell.github.io/index.html/">心臟 CT 互動學習（pitch、ECG gating、掃描協定）</a></div>'
+    if cid == "hr-mass": return '<div class="ex">教學：<a href="../teach/cmr.html#mass">心臟 MRI 教學：腫塊、血栓與假腫塊</a></div>'
     if cid not in MRI: return ""
-    return '<div class="ex">MRI 原理：' + "、".join(f'<a href="https://cxrfile39-cell.github.io/mri-board/#{h}">{n}</a>' for h, n in MRI[cid]) + "</div>"
+    t = '教學：<a href="../teach/cmr.html">心臟 MRI 教學</a>。' if cid in ("hr-cmr", "hr-cmp") else ""
+    return '<div class="ex">' + t + 'MRI 原理：' + "、".join(f'<a href="https://cxrfile39-cell.github.io/mri-board/#{h}">{n}</a>' for h, n in MRI[cid]) + "</div>"
 
 def rad_merge(CH, key):
     """併入「放射重點筆記補充」章（rad_<頁>.py，由 rad_sync.py 每週產生），放在最後一個放射章節之後。"""
