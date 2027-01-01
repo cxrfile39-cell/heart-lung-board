@@ -656,7 +656,13 @@ const LINKS={
 const NHI={acs:["h-thr","抗血小板與抗凝血"],ccs:["h-thr","抗血小板與抗凝血"],hf:["h-hf","心衰竭與心肌病變用藥"],af:["h-thr","口服抗凝血劑"],vt:["h-hf","心衰竭與抗心律不整藥"],htn:["h-lip","降血脂藥物"],htx:["h-tx","移植用藥"],asthma:["l-air","氣喘生物製劑與吸入劑"],copd:["l-air","吸入劑與生物製劑"],ild:["l-ild","抗肺纖維化藥物"],cap:["l-inf","抗感染藥物"],tb:["l-inf","結核用藥"],pe:["l-ph","肺動脈高壓用藥"],lcmed:["l-onc","肺癌用藥"],adj:["l-onc","肺癌用藥"],eso:["l-onc","食道癌用藥"],pleura:["l-onc","肺癌與間皮瘤用藥"],ltx:["h-tx","移植用藥"]};
 /* 面板 → MRI 原理互動教室（mri-board）的章節 */
 const MRI={cmr:[["cardiac","心臟 MRI"],["contrast","影像對比"],["flow","血流與血管攝影"],["artifact","假影"],["safety","MRI 安全"]],cmp:[["cardiac","心臟 MRI"],["contrast","影像對比"]],aoct:[["flow","血流與血管攝影"]],esoimg:[["diffusion","擴散影像"]]};
-const mriHTML=s=>MRI[s.id]?`<div class="mri"><b>MRI 原理</b>${MRI[s.id].map(([h,n])=>`<a href="https://cxrfile39-cell.github.io/mri-board/#${h}" target="_blank" rel="noopener">${n}</a>`).join("")}</div>`:"";
+const mriHTML=s=>MRI[s.id]?`<div class="mri"><b>MRI 原理</b>${MRI[s.id].map(([h,n])=>`<a href="https://cxrfile39-cell.github.io/mri-board/#${h}">${n}</a>`).join("")}</div>`:"";
+/* 從 mri-board 按返回時，回到原本的面板位置 */
+document.addEventListener("click",e=>{const a=e.target.closest(".mri a"); if(a) try{sessionStorage.setItem("hl_mri",JSON.stringify([a.parentNode.parentNode.querySelector("h2").textContent,a.parentNode.getBoundingClientRect().top]))}catch(x){}});
+function backFromMri(){ try{ const v=JSON.parse(sessionStorage.getItem("hl_mri")||"null"); if(!v) return; sessionStorage.removeItem("hl_mri");
+  if((performance.getEntriesByType("navigation")[0]||{}).type!=="back_forward") return; let n=0, moved=false; ["touchstart","wheel","keydown"].forEach(t=>addEventListener(t,()=>{moved=true},{once:true,passive:true}));
+  const go=()=>{ if(moved) return; const m=[...document.querySelectorAll(".mri")].find(x=>x.parentNode.querySelector("h2").textContent===v[0]); if(m) window.scrollBy({top:m.getBoundingClientRect().top-v[1],behavior:"instant"}); if(++n<12) setTimeout(go,150); }; go(); }catch(e){} }
+backFromMri();
 function linksHTML(s){
   const latest = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))}${winQ()}`), guide = PM(`${s.q} AND ${IMG} AND ${GUIDE}${winQ()}`), rev = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))} AND review[pt]${winQ()}`);
   const w = state.win ? `近 ${state.win} 天` : "不限期間";

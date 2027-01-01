@@ -15,7 +15,7 @@ MRI = {
 }
 def mri(cid):
     if cid not in MRI: return ""
-    return '<div class="ex">MRI 原理：' + "、".join(f'<a href="https://cxrfile39-cell.github.io/mri-board/#{h}" target="_blank" rel="noopener">{n}</a>' for h, n in MRI[cid]) + "</div>"
+    return '<div class="ex">MRI 原理：' + "、".join(f'<a href="https://cxrfile39-cell.github.io/mri-board/#{h}">{n}</a>' for h, n in MRI[cid]) + "</div>"
 
 def rad_merge(CH, key):
     """併入「放射重點筆記補充」章（rad_<頁>.py，由 rad_sync.py 每週產生），放在最後一個放射章節之後。"""
