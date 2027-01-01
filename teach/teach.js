@@ -9,11 +9,11 @@ const TK=Object.keys(TERMS).sort((a,b)=>b.length-a.length),TX=new RegExp("("+TK.
 const an=(h,seen=new Set(),ab)=>{let dep=0;return String(h).split(/(<[^>]+>|\s*\[\[[^\]]*\]\])/).map((t,i)=>{if(i%2)return t;const at=[];for(const c of t){if(c==="（")dep++;at.push(dep);if(c==="）")dep=Math.max(0,dep-1)}
  return t.replace(TX,(m,zh,p1,k,p2,o)=>{const key=zh||k,p=p1||p2,next=t[o+m.length]||"";
   if(k){if(!ab)return m;if(at[o]){if(t[o-1]==="，"&&next==="）")ab.add(k);return m}if(p&&/[A-Za-z]/.test(next))return m;if(ab.has(k))return m;ab.add(k);return k+"（"+ABBR[k]+(p?"；":"）")}
-  const en=PAGE.terms?.[zh]??TERMS[zh];if(at[o]||!en)return m;if(p&&/[A-Za-z]/.test(next)){seen.add(en);return m}if(seen.has(en))return m;seen.add(en);return zh+"（"+en+(p?"；":"）")})}).join("")};
+  const en=PAGE.terms?.[zh]??TERMS[zh];if(at[o]||!en)return m;if(p&&/[A-Za-z]|\d/.test(next)&&/^[A-Za-z]|^\d-c/.test(t.slice(o+m.length))){seen.add(en);return m}if(seen.has(en))return m;seen.add(en);return zh+"（"+en+(p?"；":"）")})}).join("")};
 /* 縮寫的已出現紀錄：基本內文不能靠進階段落（可能被隱藏）裡補過的 */
 const AB=()=>{const b=new Set(),x=new Set();return{base:{has:k=>b.has(k),add:k=>b.add(k)},deep:{has:k=>b.has(k)||x.has(k),add:k=>x.add(k)}}};let ab=AB();
 const LV={f:"Fellow 進階",v:"年輕 VS 臨床決策"};
-const block=b=>{ if(typeof b==="string")return cite(b.includes('class="mp"')?b:an(b,undefined,ab.base));
+const block=b=>{ if(typeof b==="string")return cite(/class="(mp|rep)"/.test(b)?b:an(b,undefined,ab.base));
  if(b.f||b.v){const k=b.f?"f":"v";return`<div class="L ${k}"><em>${LV[k]}</em>${cite(an(b[k],undefined,ab.deep))}</div>`}
  if(b.th){const sn=new Set(),th=b.th.map(x=>an(x,sn,ab.base)),tr=b.tr.map(r=>r.map((c,i)=>an(c,sn,ab.base)+(b.c&&i===r.length-1&&!r.join("").includes("[[")?" [["+b.c+"]]":"")));b={th,tr};return`<div class="tw"><table class="cd"><thead><tr>${b.th.map(x=>`<th>${cite(x)}</th>`).join("")}</tr></thead><tbody>${b.tr.map(r=>`<tr>${r.map((c,i)=>`<td data-h="${E(b.th[i])}">${cite(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
  if(b.lab)return`<div class="lab" data-lab="${b.lab}"></div>`;
