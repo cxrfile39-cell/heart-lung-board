@@ -380,7 +380,8 @@ header:not(.ctl) .ctrl{display:none}
 <li><b>四區分組</b>：Original 區含 Original、RCT、Clinical Trial、Case Report、Commentary、News；Review 區為 Review；Meta-analysis 區含 Meta-analysis、Systematic Review；Consensus / Guideline 區含 Guideline、Consensus、RADS、Statement、FDA 通報。每區先顯示 2 篇與篇數，點擊展開。</li>
 </ul>
 <h3>小功能</h3><ul>
-<li><b>MRI 原理</b>：心臟 MRI、心肌病變影像、主動脈影像、食道癌影像面板，以及筆記的相關章節，都有連結通往「MRI 原理互動教室」的對應章節。</li>
+<li><b>CT 原理</b>：冠狀動脈 CT 面板與心臟筆記的冠脈 CT 章，有連結通往「心臟 CT 互動學習」。</li>
+      <li><b>MRI 原理</b>：心臟 MRI、心肌病變影像、主動脈影像、食道癌影像面板，以及筆記的相關章節，都有連結通往「MRI 原理互動教室」的對應章節。</li>
       <li><b>📅 國際會議</b>：心臟與肺臟國際會議的日期、地點與投稿截止日，可依器官與科別篩選，每週一自動更新。</li>
       <li><b>📖 重點筆記</b>：心臟、肺臟各一頁英文重點，每一句都附 PubMed 或官方來源，可搜尋、可勾選已熟悉。</li>
 <li><b>⭐ 收藏</b>：點文章右邊的 ☆ 收藏（重點指引與最新文章都可以），收藏存在你的瀏覽器，下次打開還在；點上方「⭐ 收藏」可看全部收藏。收藏的重點指引超過一個月也會一直顯示。</li>
@@ -656,7 +657,8 @@ const LINKS={
 const NHI={acs:["h-thr","抗血小板與抗凝血"],ccs:["h-thr","抗血小板與抗凝血"],hf:["h-hf","心衰竭與心肌病變用藥"],af:["h-thr","口服抗凝血劑"],vt:["h-hf","心衰竭與抗心律不整藥"],htn:["h-lip","降血脂藥物"],htx:["h-tx","移植用藥"],asthma:["l-air","氣喘生物製劑與吸入劑"],copd:["l-air","吸入劑與生物製劑"],ild:["l-ild","抗肺纖維化藥物"],cap:["l-inf","抗感染藥物"],tb:["l-inf","結核用藥"],pe:["l-ph","肺動脈高壓用藥"],lcmed:["l-onc","肺癌用藥"],adj:["l-onc","肺癌用藥"],eso:["l-onc","食道癌用藥"],pleura:["l-onc","肺癌與間皮瘤用藥"],ltx:["h-tx","移植用藥"]};
 /* 面板 → MRI 原理互動教室（mri-board）的章節 */
 const MRI={cmr:[["cardiac","心臟 MRI"],["contrast","影像對比"],["flow","血流與血管攝影"],["artifact","假影"],["safety","MRI 安全"]],cmp:[["cardiac","心臟 MRI"],["contrast","影像對比"]],aoct:[["flow","血流與血管攝影"]],esoimg:[["diffusion","擴散影像"]]};
-const mriHTML=s=>MRI[s.id]?`<div class="mri"><b>MRI 原理</b>${MRI[s.id].map(([h,n])=>`<a href="https://cxrfile39-cell.github.io/mri-board/#${h}">${n}</a>`).join("")}</div>`:"";
+/* 冠狀動脈 CT 面板 → 心臟 CT 互動學習 */
+const mriHTML=s=>s.id==="ccta"?`<div class="mri"><b>CT 原理</b><a href="https://cxrfile39-cell.github.io/index.html/">心臟 CT 互動學習（pitch、ECG gating、掃描協定）</a></div>`:MRI[s.id]?`<div class="mri"><b>MRI 原理</b>${MRI[s.id].map(([h,n])=>`<a href="https://cxrfile39-cell.github.io/mri-board/#${h}">${n}</a>`).join("")}</div>`:"";
 /* 從 mri-board 按返回時，回到原本的面板位置 */
 document.addEventListener("click",e=>{const a=e.target.closest(".mri a"); if(a) try{sessionStorage.setItem("hl_mri",JSON.stringify([a.parentNode.parentNode.querySelector("h2").textContent,a.parentNode.getBoundingClientRect().top]))}catch(x){}});
 function backFromMri(){ try{ const v=JSON.parse(sessionStorage.getItem("hl_mri")||"null"); if(!v) return; sessionStorage.removeItem("hl_mri");

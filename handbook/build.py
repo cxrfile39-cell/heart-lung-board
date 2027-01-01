@@ -14,6 +14,7 @@ MRI = {
     "lr-eso": [("diffusion", "擴散影像")],
 }
 def mri(cid):
+    if cid == "hr-ct": return '<div class="ex">CT 原理：<a href="https://cxrfile39-cell.github.io/index.html/">心臟 CT 互動學習（pitch、ECG gating、掃描協定）</a></div>'
     if cid not in MRI: return ""
     return '<div class="ex">MRI 原理：' + "、".join(f'<a href="https://cxrfile39-cell.github.io/mri-board/#{h}">{n}</a>' for h, n in MRI[cid]) + "</div>"
 
