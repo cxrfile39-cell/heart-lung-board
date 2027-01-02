@@ -25,8 +25,9 @@ JSON.parse(labRefs).flat().forEach(num);
 $("#m").insertAdjacentHTML("beforeend",`<section class="ch" id="refs"><h2>參考文獻</h2><p class="sm">「全文」與「摘要」是撰寫時實際讀到的範圍。標「編」的句子是編者整理的操作經驗或說明，沒有直接文獻。</p><ol class="refs">${order.map(k=>{const r=REFS[k];return`<li id="r-${k}"><a href="${r.u||"https://pubmed.ncbi.nlm.nih.gov/"+k+"/"}" target="_blank" rel="noopener">${E(r.t)}</a> ${E(r.s)}${r.lv?`（${r.lv}）`:""}</li>`}).join("")}</ol></section>`);
 $("#toc").innerHTML=toc+'<b>其他</b><a href="#refs">參考文獻</a>';$("#jump").innerHTML=jump+'</optgroup><option value="refs">參考文獻</option>';
 $("#jump").onchange=e=>{location.hash="#"+e.target.value};
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;document.querySelectorAll("#toc a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+id));$("#jump").value=id}})},{rootMargin:"-70px 0px -75% 0px"});document.querySelectorAll("section.ch").forEach(s=>io.observe(s));
-addEventListener("scroll",()=>{if(scrollY<120)document.querySelectorAll("#toc a").forEach((a,i)=>a.classList.toggle("on",!i))},{passive:true});
+/* 目前章節：用位置計算，往回捲也不會停在上一章 */
+const SC=[...document.querySelectorAll("section.ch")];let spT=0,spL="";const spy=()=>{spT=0;let c=SC[0];for(const x of SC){if(x.getBoundingClientRect().top<=150)c=x;else break}if(!c||c.id===spL)return;spL=c.id;document.querySelectorAll("#toc a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+spL));$("#jump").value=spL};
+addEventListener("scroll",()=>{if(!spT)spT=requestAnimationFrame(spy)},{passive:true});spy();
 /* 點引用編號：在原處跳出文獻，不離開正在讀的位置 */
 const pop=document.createElement("div");pop.id="cp";pop.hidden=true;pop.setAttribute("role","dialog");pop.setAttribute("aria-label","參考文獻");document.body.append(pop);let from=null;
 const shut=f=>{if(pop.hidden)return;pop.hidden=true;if(f)from?.focus({preventScroll:true});from=null};
